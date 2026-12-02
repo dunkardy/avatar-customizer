@@ -401,6 +401,7 @@ const T = {
     hair: "ทรงผม",
     textures: "Texture / เมคอัพ",
     accessories: "เครื่องประดับ",
+    props: "ของมีลูกเล่น",
     search: "ค้นหา...",
     filterGender: "เพศ",
     all: "ทั้งหมด",
@@ -483,7 +484,7 @@ const T = {
     hair: "Hair",
     textures: "Textures / Makeup",
     accessories: "Accessories",
-    props: "Props",
+    props: "Gimmicks",
     search: "Search...",
     filterGender: "Gender",
     all: "All",
@@ -590,6 +591,7 @@ var PRICING = {
   eyeColorChange: 9,
   texture: 39,
   accessory: 39,
+  gimmick: 59,
   clothToggle: 9,
   polygonReduction: 49,
   pcssShadows: 69,
@@ -1573,7 +1575,7 @@ function startPathA() { state.page = 'pathA'; state.selectedClothFirst = null; r
 function startPathB() { state.page = 'pathB'; state.selectedClothFirst = null; render(); }
 function pickAvatar(id, cloth) {
   if (id !== state.selectedAvatar) {  // the same avatar again (Back, then its card) keeps the build
-    state.selections = { hairs: [], textures: [], clothes: [], accessories: [], eyeColorLeft: '#000000', eyeColorRight: '#000000' };
+    state.selections = { hairs: [], textures: [], clothes: [], accessories: [], props: [], eyeColorLeft: '#000000', eyeColorRight: '#000000' };
     state.tagFilters = {};
     state.tagSearches = {};
   }
@@ -1588,7 +1590,7 @@ function pickAvatar(id, cloth) {
 }
 
 // --- Path A: Avatar Grid ---
-let pathAFilter = { search: '', gender: 'all', sort: 'outfits' };
+let pathAFilter = { search: '', gender: 'all', sort: 'trend' };
 
 function renderPathA(main) {
   currentMain = main;
@@ -1686,7 +1688,7 @@ function renderPathAList() {
 }
 
 // --- Path B: Cloth Gallery ---
-let pathBFilter = { search: '', sort: 'date' };
+let pathBFilter = { search: '', sort: 'trend' };
 
 function renderPathB(main) {
   currentMain = main;
@@ -1838,7 +1840,7 @@ function renderPathBCompat(main) {
 
 // --- Customize Hub ---
 let customTab = 'hairs';
-let customSort = 'date';
+let customSort = 'trend';
 let hideUnknownCompat = true;
 // --- Hair photo search (homelab service, feature-gated on health) ---
 const HAIR_SEARCH_API = 'https://homelab.tailf7e6b7.ts.net';
@@ -2197,6 +2199,7 @@ function renderCustomize(main) {
       <button class="tab ${customTab==='textures'?'active':''}" onclick="switchTab('textures')">${t('textures')} <span class="count">${state.selections.textures.length}</span></button>
       <button class="tab ${customTab==='clothes'?'active':''}" onclick="switchTab('clothes')">${t('outfit')} <span class="count">${state.selections.clothes.length}</span></button>
       <button class="tab ${customTab==='accessories'?'active':''}" onclick="switchTab('accessories')">${t('accessories')} <span class="count">${state.selections.accessories.length}</span></button>
+      <button class="tab ${customTab==='props'?'active':''}" onclick="switchTab('props')">${t('props')} <span class="count">${state.selections.props.length}</span></button>
       <label style="display:flex;align-items:center;gap:4px;font-size:.75rem;cursor:pointer;color:var(--text2);margin-left:auto">
         <input type="checkbox" id="hideUnknown" ${hideUnknownCompat?'checked':''} onchange="hideUnknownCompat=this.checked;renderCustomTabList()">
         ${t('hideUnknown')} <span id="hideUnknownCount"></span>
@@ -2491,6 +2494,7 @@ function renderSelectedStrip() {
     ...state.selections.textures.map(function(s) { s._cat = 'textures'; return s; }),
     ...state.selections.clothes.map(function(s) { s._cat = 'clothes'; return s; }),
     ...state.selections.accessories.map(function(s) { s._cat = 'accessories'; return s; }),
+    ...state.selections.props.map(function(s) { s._cat = 'props'; return s; }),
   ];
 
   // Update counters (always, even with no selections)
@@ -2508,11 +2512,12 @@ function renderSelectedStrip() {
   var priceText = t('estTotal').replace('{n}', calculatePrice().total);
   (currentMain || document).querySelectorAll('#priceEst, #saPrice').forEach(function(el) { el.textContent = priceText; });
   var tabs = (currentMain || document).querySelectorAll('.tab .count');
-  if (tabs.length >= 4) {
+  if (tabs.length >= 5) {
     tabs[0].textContent = state.selections.hairs.length;
     tabs[1].textContent = state.selections.textures.length;
     tabs[2].textContent = state.selections.clothes.length;
     tabs[3].textContent = state.selections.accessories.length;
+    tabs[4].textContent = state.selections.props.length;
   }
   var warnEl = (currentMain || document).querySelector('.warning');
   if (!warnEl && pc > LIMITS.maxPieces) {
@@ -2688,7 +2693,7 @@ function switchTab(tab) {
   renderCustomTabList();
   // Update tab buttons
   document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
-  document.querySelector(`.tab:nth-child(${['hairs','textures','clothes','accessories'].indexOf(tab)+1})`)?.classList.add('active');
+  document.querySelector(`.tab:nth-child(${['hairs','textures','clothes','accessories','props'].indexOf(tab)+1})`)?.classList.add('active');
 }
 
 function goBackFromCustomize() {
@@ -2725,7 +2730,8 @@ function buildTagIndex(tab) {
       if (state.selectedAvatar) items = clothesForAvatar(state.selectedAvatar);
       break;
     case 'accessories':
-      items = (AVATAR_DATA.accessories || []).slice();
+    case 'props':  // gimmicks: same rule as accessories, no list = every avatar
+      items = (AVATAR_DATA[tab] || []).slice();
       if (state.selectedAvatar) {
         var avId2 = state.selectedAvatar;
         items = items.filter(function(acc) {
@@ -3033,7 +3039,8 @@ function renderCustomTabList() {
       }
       break;
     case 'accessories':
-      items = AVATAR_DATA.accessories.slice();
+    case 'props':
+      items = (AVATAR_DATA[customTab] || []).slice();
       // Filter: only show universal (no compat) or compatible with selected avatar
       if (state.selectedAvatar) {
         var avId2 = state.selectedAvatar;
@@ -3181,6 +3188,7 @@ async function buildOrderImage() {
     { label: t('textures'),    items: sel.textures },
     { label: t('outfit'),      items: sel.clothes },
     { label: t('accessories'), items: sel.accessories },
+    { label: t('props'),       items: sel.props },
   ].filter(function(s){ return s.items && s.items.length; });
 
   const allItems = [];
@@ -3369,6 +3377,7 @@ function renderSummary(main) {
     { key: 'textures', label: t('textures'), items: state.selections.textures },
     { key: 'clothes', label: t('outfit'), items: state.selections.clothes },
     { key: 'accessories', label: t('accessories'), items: state.selections.accessories },
+    { key: 'props', label: t('props'), items: state.selections.props },
   ];
 
   for (const sec of sections) {
@@ -3532,6 +3541,11 @@ function calculatePrice() {
     total += ac;
     details.push((lang==='th'?'เครื่องประดับ':'Accessories') + ' x' + state.selections.accessories.length + ': ' + ac);
   }
+  if (state.selections.props.length > 0) {
+    var gc = state.selections.props.length * PRICING.gimmick;
+    total += gc;
+    details.push(t('props') + ' x' + state.selections.props.length + ': ' + gc);
+  }
   // Optional services
   if (state.selections.optPolygon) {
     total += PRICING.polygonReduction;
@@ -3642,6 +3656,12 @@ function generateSummaryText() {
     lines.push(aline);
   }
 
+  for (const gim of state.selections.props) {
+    var gline = (lang==='th' ? '- ของมีลูกเล่น' : '- Gimmick:') + ' ' + gim.name;
+    if (gim.note) gline += ' [' + (lang==='th' ? 'โน้ต' : 'note') + ': ' + gim.note + ']';
+    lines.push(gline);
+  }
+
 
   // Optional services
   if (state.selections.optPolygon) lines.push((lang==='th' ? '- ลด Polygon' : '- Reduce polygons'));
@@ -3676,7 +3696,7 @@ function resetAll() {
     page: 'landing',
     selectedAvatar: null,
     selectedClothFirst: null,
-    selections: { hairs: [], textures: [], clothes: [], accessories: [], eyeColorLeft: '#000000', eyeColorRight: '#000000', baseHairColors: ['#000000'], keepBaseHair: true, keepBaseOutfit: true, isNewAvatar: true, optPolygon: false, optPCSS: false, optDPSHole: 0, optDPSRod: 0, baseHairChanged: false, eyeChanged: false },
+    selections: { hairs: [], textures: [], clothes: [], accessories: [], props: [], eyeColorLeft: '#000000', eyeColorRight: '#000000', baseHairColors: ['#000000'], keepBaseHair: true, keepBaseOutfit: true, isNewAvatar: true, optPolygon: false, optPCSS: false, optDPSHole: 0, optDPSRod: 0, baseHairChanged: false, eyeChanged: false },
     tagFilters: {},
     tagSearches: {},
     customerNotes: '',
@@ -3714,7 +3734,7 @@ function boot() {
 }
 </script>
 <!-- Exact tag: scanner/hidden_store.py render_deploy_html() adds the cache-busting ?v= hash. -->
-<script src="data.js?v=5294faa4d464"></script>
+<script src="data.js?v=ad3982bb9237"></script>
 <script>boot();</script>
 </body>
 </html>
