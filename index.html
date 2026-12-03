@@ -177,6 +177,7 @@ a{color:var(--teal)}
 .tab.active::after{content:'';position:absolute;left:10px;right:10px;bottom:-1px;height:2px;background:var(--teal)}
 .tab .count{font-size:.72rem;background:none;color:var(--text-faint);padding:0;margin-left:5px;font-family:ui-monospace,'Cascadia Code',Consolas,monospace}
 .tab.active .count{color:var(--teal)}
+.tab .opt-price{margin-left:5px;letter-spacing:0}
 
 /* ===== Warnings ===== */
 .warning{background:transparent;border:1px solid var(--orange);border-left:3px solid var(--orange);border-radius:var(--radius);padding:12px 16px;margin:12px 0;font-size:.85rem}
@@ -343,6 +344,7 @@ body.dialog-open{overflow:hidden}
   .step-indicator .step-count{display:inline;font-weight:700;color:var(--teal)}
   .tabs{font-size:.8rem}
   .tab{padding:12px 10px}
+  .tab:not(.active) .opt-price{display:none}  /* five priced tabs wrap to a third row on phones */
   .tag-chip,.tag-clear-btn{min-height:44px;display:inline-flex;align-items:center}
   .share-modal{padding:20px}
   .share-modal .url-row{flex-direction:column}
@@ -2195,11 +2197,11 @@ function renderCustomize(main) {
     <div class="customize-library">
 
     <div class="tabs" style="align-items:center">
-      <button class="tab ${customTab==='hairs'?'active':''}" onclick="switchTab('hairs')">${t('hair')} <span class="count">${state.selections.hairs.length}</span></button>
-      <button class="tab ${customTab==='textures'?'active':''}" onclick="switchTab('textures')">${t('textures')} <span class="count">${state.selections.textures.length}</span></button>
-      <button class="tab ${customTab==='clothes'?'active':''}" onclick="switchTab('clothes')">${t('outfit')} <span class="count">${state.selections.clothes.length}</span></button>
-      <button class="tab ${customTab==='accessories'?'active':''}" onclick="switchTab('accessories')">${t('accessories')} <span class="count">${state.selections.accessories.length}</span></button>
-      <button class="tab ${customTab==='props'?'active':''}" onclick="switchTab('props')">${t('props')} <span class="count">${state.selections.props.length}</span></button>
+      <button class="tab ${customTab==='hairs'?'active':''}" onclick="switchTab('hairs')">${t('hair')} <span class="count">${state.selections.hairs.length}</span><span class="opt-price">+${PRICING.hair}</span></button>
+      <button class="tab ${customTab==='textures'?'active':''}" onclick="switchTab('textures')">${t('textures')} <span class="count">${state.selections.textures.length}</span><span class="opt-price">+${PRICING.texture}</span></button>
+      <button class="tab ${customTab==='clothes'?'active':''}" onclick="switchTab('clothes')">${t('outfit')} <span class="count">${state.selections.clothes.length}</span><span class="opt-price">+${PRICING.cloth}</span></button>
+      <button class="tab ${customTab==='accessories'?'active':''}" onclick="switchTab('accessories')">${t('accessories')} <span class="count">${state.selections.accessories.length}</span><span class="opt-price">+${PRICING.accessory}</span></button>
+      <button class="tab ${customTab==='props'?'active':''}" onclick="switchTab('props')">${t('props')} <span class="count">${state.selections.props.length}</span><span class="opt-price">+${PRICING.gimmick}</span></button>
       <label style="display:flex;align-items:center;gap:4px;font-size:.75rem;cursor:pointer;color:var(--text2);margin-left:auto">
         <input type="checkbox" id="hideUnknown" ${hideUnknownCompat?'checked':''} onchange="hideUnknownCompat=this.checked;renderCustomTabList()">
         ${t('hideUnknown')} <span id="hideUnknownCount"></span>
@@ -3734,7 +3736,7 @@ function boot() {
 }
 </script>
 <!-- Exact tag: scanner/hidden_store.py render_deploy_html() adds the cache-busting ?v= hash. -->
-<script src="data.js?v=6dd326e995b3"></script>
+<script src="data.js?v=89b74e7a8751"></script>
 <script>boot();</script>
 </body>
 </html>
