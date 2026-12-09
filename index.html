@@ -1373,7 +1373,7 @@ function renderCard(item, onClick, badges = []) {
     booth.target = '_blank';
     booth.rel = 'noopener';
     booth.title = lang === 'th' ? 'ค้นหาใน Booth.pm' : 'Search on Booth.pm';
-    booth.textContent = 'B';
+    booth.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.8" r=".6" fill="currentColor"/></svg>';
     booth.onclick = function(e) { e.stopPropagation(); };
     card.appendChild(booth);
   }
