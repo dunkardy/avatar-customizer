@@ -260235,7 +260235,7 @@ const AVATAR_DATA = {
     {
       "name": "Real Sweat System Universal Avatar Compatible Set",
       "preview": "images/ของมีลูกเล่น_Real_Sweat_System_Universal_Avatar_Compatible_Set.jpg",
-      "sourceFile": "ของมีลูกเล่น/Real Sweat System Universal Avatar Compatible Set.unitypackage",
+      "sourceFile": "ของมีลูกเล่น/Real Sweat System Universal Avatar Compatible Set.zip",
       "dateAdded": 1796318446,
       "boothSearch": "https://booth.pm/en/items/8645678",
       "trend": 69.14,
