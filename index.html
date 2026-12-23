@@ -256,6 +256,13 @@ a{color:var(--teal)}
 .referral-box label{display:block;font-size:.85rem;font-weight:600;margin-bottom:6px}
 .referral-box input{width:100%;box-sizing:border-box;font-size:.9rem;padding:9px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text);font-family:inherit}
 .referral-box .cb-note{display:block;margin-bottom:8px}
+.promo-banner{display:flex;flex-direction:column;gap:3px;border:1px solid var(--teal-dim);border-left:3px solid var(--teal);border-radius:var(--radius);padding:10px 14px;margin-bottom:18px;font-size:.88rem;line-height:1.5}
+.promo-banner b{color:var(--teal)}
+.promo-box{border:1px solid var(--teal-dim);border-radius:var(--radius);padding:8px 14px;min-width:0}
+.promo-box legend{font-size:.85rem;font-weight:700;color:var(--teal);padding:0 6px}
+.promo-box label{display:flex;gap:9px;align-items:flex-start;padding:6px 0;font-size:.85rem;font-weight:600;cursor:pointer}
+.promo-box input{accent-color:var(--teal);margin-top:4px;flex:none}
+.promo-box .cb-note{display:block;font-weight:400;line-height:1.5}
 .price-table{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:12px 16px;font-size:.85rem;line-height:2}
 .price-row{display:flex;justify-content:space-between;gap:12px}
 .price-row .unit{color:var(--text-muted)}
@@ -435,6 +442,18 @@ const T = {
     referralLabel: "โปรแนะนำเพื่อน: ลดทันที 50 บาท",
     referralHint: "มีเพื่อนแนะนำร้านมา? ใส่ username Discord ของเพื่อนคนนั้น คุณลด 50 บาท และเพื่อนได้เครดิต 50 บาท · เฉพาะออเดอร์อวตาร์ตัวใหม่ · ถูกแนะนำได้ครั้งเดียว",
     referralDiscount: "ส่วนลดโปรแนะนำเพื่อน",
+    promoTitle: "โปรปีใหม่ ถึง 3 ม.ค.",
+    promo_old: "ลูกค้าเก่า: ลด 20% ทุกออเดอร์ · เพิ่มของใส่ตัวเดิม การันตีส่งใน 24 ชม. ไม่ทันคืนเงิน 50%",
+    promoNote_old: "24 ชม. เริ่มนับเมื่อส่งบรีฟให้ร้านทาง Discord ไม่จำกัดจำนวนชิ้น ไม่รวมเวลาแก้<br>การันตีครั้งละ 1 ออเดอร์ต่อคน ออเดอร์ที่ 2 เริ่มนับเมื่อร้านส่งงาน<wbr>ออเดอร์แรกแล้ว",
+    promo_new: "ลูกค้าใหม่: ออเดอร์แรกลด 50%",
+    promoNote_new: "ลดสูงสุด 300 บาท<br>ต้องเป็น Discord ที่ไม่เคยสั่งกับร้าน และบัญชี VRChat ที่ร้านไม่เคยอัปโหลดอวตาร์ให้",
+    promoNone: "ไม่ใช้โปร",
+    promoPay: "ใช้ร่วมกับโปรแนะนำเพื่อนได้ · ชำระเงินภายใน 3 ม.ค. เวลา 23:59 น.",
+    promoOff_old: "ส่วนลดลูกค้าเก่า 20%",
+    promoOff_new: "ส่วนลดออเดอร์แรก 50%",
+    promoOrder_old: "- โปรปีใหม่: ลูกค้าเก่า ลด 20%",
+    promoOrder_new: "- โปรปีใหม่: ลูกค้าใหม่ ออเดอร์แรกลด 50%",
+    promoRush: " การันตีส่งงานใน 24 ชั่วโมง",
     referralLine: "- โปรแนะนำเพื่อน ผู้แนะนำ (Discord):",
     copyImage: "คัดลอกรูป",
     downloadImage: "ดาวน์โหลดรูป",
@@ -530,6 +549,18 @@ const T = {
     referralLabel: "Referral promo: 50 baht off",
     referralHint: "Did a friend refer you? Enter their Discord username: you get 50 baht off and they get 50 baht credit · New avatar orders only · Once per customer",
     referralDiscount: "Referral promo discount",
+    promoTitle: "New Year promo, until 3 January",
+    promo_old: "Returning customers: 20% off every order · Add to Existing orders in 24 hours guaranteed, or 50% back",
+    promoNote_old: "The 24 hours start when you send your brief to the shop on Discord. Any number of items, revisions not included<br>Guaranteed for one order at a time per customer: a second order's 24 hours start when the first is delivered",
+    promo_new: "New customers: 50% off your first order",
+    promoNote_new: "Up to 300 baht off<br>Both must be new to us: a Discord account that has never ordered, and a VRChat account we have never uploaded an avatar to",
+    promoNone: "No promo",
+    promoPay: "Works together with the referral promo · Pay by 3 January, 23:59 (Thai time)",
+    promoOff_old: "Returning customer 20% off",
+    promoOff_new: "First order 50% off",
+    promoOrder_old: "- New Year promo: returning customer, 20% off",
+    promoOrder_new: "- New Year promo: new customer, first order 50% off",
+    promoRush: ", 24-hour delivery guarantee",
     referralLine: "- Referral promo, referred by (Discord):",
     copyImage: "Copy image",
     downloadImage: "Download image",
@@ -707,6 +738,7 @@ function emptyState() {
     tagSearches: {},          // { tab: string } per-tab tag search input
     customerNotes: '',        // free-text notes for the share URL and the order text
     referrer: '',             // Discord username of whoever referred the customer (referral promo)
+    promo: '',                // New Year promo the customer picked: 'old' | 'new' | ''
   };
 }
 let state = emptyState();
@@ -739,6 +771,15 @@ var PRICING = {
   dpsRod: 29,
   referralDiscount: 50
 };
+// New Year promo. It switches itself off at the end of 3 January 2027, Bangkok time; after that delete everything named promo.
+var PROMO = {
+  end: Date.parse('2027-01-04T00:00+07:00'),
+  maxOff: 300  // on a first order's 50%
+};
+function promosOpen() { return Date.now() < PROMO.end ? ['old', 'new'] : []; }
+function activePromo() { return promosOpen().includes(state.promo) ? state.promo : ''; }
+// A page left open past the end redraws, so the price on screen stays the one that gets copied.
+if (promosOpen().length) setTimeout(render, PROMO.end - Date.now() + 1000);
 var LIMITS = {
   maxPieces: 8,
   maxNotesChars: 500,
@@ -896,6 +937,7 @@ function compactState() {
   }
   if (state.customerNotes) compact.n = state.customerNotes;
   if (state.referrer) compact.rf = state.referrer;
+  if (state.promo) compact.pm = state.promo;
   // Tag filter state (only save non-empty tabs)
   var f = {};
   for (var tab in state.tagFilters) {
@@ -921,7 +963,7 @@ function compactState() {
 function buildKey(compact) {
   var c = Object.assign({}, compact);
   ['p', 'l', 'f', 's', 'cf'].forEach(function(k) { delete c[k]; });
-  return Object.keys(c).some(function(k) { return k !== 'a' && k !== 'rf'; }) ? JSON.stringify(c) : '';
+  return Object.keys(c).some(function(k) { return k !== 'a' && k !== 'rf' && k !== 'pm'; }) ? JSON.stringify(c) : '';
 }
 
 function encodeStateToHash() { return encodeCompact(compactState()); }
@@ -1131,6 +1173,7 @@ function decodeAndRestore(hash) {
   state.selections = sel;
   state.customerNotes = typeof compact.n === 'string' ? compact.n.slice(0, LIMITS.maxNotesChars) : '';
   state.referrer = typeof compact.rf === 'string' ? compact.rf.slice(0, 32) : '';
+  state.promo = ['old', 'new'].includes(compact.pm) ? compact.pm : '';
   state.tagFilters = tagFilters;
   state.tagSearches = tagSearches;
   customQuery = '';
@@ -1670,6 +1713,7 @@ function renderLanding(main) {
         <div class="page-eyebrow">${lang==='th' ? 'รับแต่งอวตาร์ VRChat' : 'Custom VRChat avatars'}</div>
         <div class="landing-headline">${lang==='th' ? 'แต่งอวตาร์ในแบบที่ชอบ' : 'Build your own avatar'}</div>
         <p class="landing-lede">${lang==='th' ? 'เลือกตัวเบส ทรงผม และชุด ดูราคาระหว่างแต่ง แล้วส่งสรุปให้ร้าน' : 'Pick a base, hair and outfits, see the price as you build, then send the summary to the shop.'}</p>
+        ${promosOpen().length ? `<div class="promo-banner"><b>${t('promoTitle')}</b>${promosOpen().map(who => `<span>${t('promo_' + who)}</span>`).join('')}</div>` : ''}
         <div class="hero-stats">
           <div class="hero-stat"><b></b><span>${lang==='th' ? 'อวตาร์' : 'avatars'}</span></div>
           <div class="hero-stat"><b></b><span>${lang==='th' ? 'ชุด' : 'outfits'}</span></div>
@@ -3437,6 +3481,12 @@ function renderSummary(main) {
     <div class="summary-layout">
       <div id="summaryContent"></div>
       <aside class="summary-aside">
+        ${promosOpen().length ? `<fieldset class="promo-box">
+          <legend>${t('promoTitle')}</legend>
+          ${promosOpen().map(who => `<label><input type="radio" name="promo" value="${who}"${state.promo === who ? ' checked' : ''} onchange="setPromo(this.value)"><span>${t('promo_' + who)}<span class="cb-note">${t('promoNote_' + who)}</span></span></label>`).join('')}
+          <label><input type="radio" name="promo" value=""${activePromo() ? '' : ' checked'} onchange="setPromo(this.value)"><span>${t('promoNone')}</span></label>
+          <span class="cb-note">${t('promoPay')}</span>
+        </fieldset>` : ''}
         ${state.selections.isNewAvatar !== false ? `<div class="referral-box">
           <label for="referralInput">${t('referralLabel')}</label>
           <span class="cb-note">${t('referralHint')}</span>
@@ -3530,6 +3580,12 @@ function setReferrer(value) {
   saveProgress();
 }
 
+function setPromo(who) {
+  state.promo = who;
+  refreshSummary();
+  saveProgress();
+}
+
 function calculatePrice() {
   var total = 0;
   var details = [];
@@ -3616,6 +3672,14 @@ function calculatePrice() {
   if (dpsRod > 0) {
     total += dpsRod * PRICING.dpsRod;
     details.push((lang==='th'?'DPS แท่ง':'DPS rods') + ' x' + dpsRod + ': ' + (dpsRod * PRICING.dpsRod));
+  }
+  // New Year promo: 20% off for returning customers, 50% off a first order
+  var promo = activePromo(), promoOff = 0;
+  if (promo === 'old') promoOff = Math.floor(total * 20 / 100);
+  if (promo === 'new') promoOff = Math.min(Math.floor(total / 2), PROMO.maxOff);
+  if (promoOff) {
+    total -= promoOff;
+    details.push(t('promoOff_' + promo) + ': -' + promoOff);
   }
   // Referral promo: the referred customer gets 50 baht off, new avatar orders only
   if (isNew && state.referrer) {
@@ -3727,6 +3791,7 @@ function generateSummaryText(withLink = true) {
   if (dpsH > 0) lines.push((lang==='th' ? '- DPS รู' : '- DPS holes') + ' x' + dpsH);
   if (dpsR > 0) lines.push((lang==='th' ? '- DPS แท่ง' : '- DPS rods') + ' x' + dpsR);
   if (state.selections.isNewAvatar !== false && state.referrer) lines.push(t('referralLine') + ' ' + state.referrer);
+  if (activePromo()) lines.push(t('promoOrder_' + activePromo()) + (activePromo() === 'old' && state.selections.isNewAvatar === false ? t('promoRush') : ''));
   if (state.customerNotes.trim()) lines.push('- ' + t('notes') + ': ' + state.customerNotes.trim());
 
   // Add price
