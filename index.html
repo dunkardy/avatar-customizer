@@ -443,17 +443,16 @@ const T = {
     referralHint: "มีเพื่อนแนะนำร้านมา? ใส่ username Discord ของเพื่อนคนนั้น คุณลด 50 บาท และเพื่อนได้เครดิต 50 บาท · เฉพาะออเดอร์อวตาร์ตัวใหม่ · ถูกแนะนำได้ครั้งเดียว",
     referralDiscount: "ส่วนลดโปรแนะนำเพื่อน",
     promoTitle: "โปรปีใหม่ ถึง 3 ม.ค.",
-    promo_old: "ลูกค้าเก่า: ลด 20% ทุกออเดอร์ · เพิ่มของใส่ตัวเดิม การันตีส่งใน 24 ชม. ไม่ทันคืนเงิน 50%",
-    promoNote_old: "24 ชม. เริ่มนับเมื่อส่งบรีฟให้ร้านทาง Discord ไม่จำกัดจำนวนชิ้น ไม่รวมเวลาแก้<br>การันตีครั้งละ 1 ออเดอร์ต่อคน ออเดอร์ที่ 2 เริ่มนับเมื่อร้านส่งงาน<wbr>ออเดอร์แรกแล้ว",
+    promo_old: "ลูกค้าเก่า: ลด 20% ทุกออเดอร์ · การันตีส่งงานใน 24 ชม. ไม่ทันคืนเงิน 50%",
+    promoNote_old: "24 ชม. เริ่มนับเมื่อชำระเงิน ไม่รวมเวลาแก้งาน<br>การันตีครั้งละ 1 ออเดอร์ต่อคน ออเดอร์ที่ 2 เริ่มนับเมื่อร้านส่งงาน<wbr>ออเดอร์แรกแล้ว",
     promo_new: "ลูกค้าใหม่: ออเดอร์แรกลด 50%",
     promoNote_new: "ลดสูงสุด 300 บาท<br>ต้องเป็น Discord ที่ไม่เคยสั่งกับร้าน และบัญชี VRChat ที่ร้านไม่เคยอัปโหลดอวตาร์ให้",
     promoNone: "ไม่ใช้โปร",
     promoPay: "ใช้ร่วมกับโปรแนะนำเพื่อนได้ · ชำระเงินภายใน 3 ม.ค. เวลา 23:59 น.",
     promoOff_old: "ส่วนลดลูกค้าเก่า 20%",
     promoOff_new: "ส่วนลดออเดอร์แรก 50%",
-    promoOrder_old: "- โปรปีใหม่: ลูกค้าเก่า ลด 20%",
+    promoOrder_old: "- โปรปีใหม่: ลูกค้าเก่า ลด 20% การันตีส่งงานใน 24 ชั่วโมง",
     promoOrder_new: "- โปรปีใหม่: ลูกค้าใหม่ ออเดอร์แรกลด 50%",
-    promoRush: " การันตีส่งงานใน 24 ชั่วโมง",
     referralLine: "- โปรแนะนำเพื่อน ผู้แนะนำ (Discord):",
     copyImage: "คัดลอกรูป",
     downloadImage: "ดาวน์โหลดรูป",
@@ -550,17 +549,16 @@ const T = {
     referralHint: "Did a friend refer you? Enter their Discord username: you get 50 baht off and they get 50 baht credit · New avatar orders only · Once per customer",
     referralDiscount: "Referral promo discount",
     promoTitle: "New Year promo, until 3 January",
-    promo_old: "Returning customers: 20% off every order · Add to Existing orders in 24 hours guaranteed, or 50% back",
-    promoNote_old: "The 24 hours start when you send your brief to the shop on Discord. Any number of items, revisions not included<br>Guaranteed for one order at a time per customer: a second order's 24 hours start when the first is delivered",
+    promo_old: "Returning customers: 20% off every order · Delivery in 24 hours guaranteed, or 50% back",
+    promoNote_old: "The 24 hours start when you pay, revisions not included<br>Guaranteed for one order at a time per customer: a second order's 24 hours start when the first is delivered",
     promo_new: "New customers: 50% off your first order",
     promoNote_new: "Up to 300 baht off<br>Both must be new to us: a Discord account that has never ordered, and a VRChat account we have never uploaded an avatar to",
     promoNone: "No promo",
     promoPay: "Works together with the referral promo · Pay by 3 January, 23:59 (Thai time)",
     promoOff_old: "Returning customer 20% off",
     promoOff_new: "First order 50% off",
-    promoOrder_old: "- New Year promo: returning customer, 20% off",
+    promoOrder_old: "- New Year promo: returning customer, 20% off, 24-hour delivery guarantee",
     promoOrder_new: "- New Year promo: new customer, first order 50% off",
-    promoRush: ", 24-hour delivery guarantee",
     referralLine: "- Referral promo, referred by (Discord):",
     copyImage: "Copy image",
     downloadImage: "Download image",
@@ -3791,7 +3789,7 @@ function generateSummaryText(withLink = true) {
   if (dpsH > 0) lines.push((lang==='th' ? '- DPS รู' : '- DPS holes') + ' x' + dpsH);
   if (dpsR > 0) lines.push((lang==='th' ? '- DPS แท่ง' : '- DPS rods') + ' x' + dpsR);
   if (state.selections.isNewAvatar !== false && state.referrer) lines.push(t('referralLine') + ' ' + state.referrer);
-  if (activePromo()) lines.push(t('promoOrder_' + activePromo()) + (activePromo() === 'old' && state.selections.isNewAvatar === false ? t('promoRush') : ''));
+  if (activePromo()) lines.push(t('promoOrder_' + activePromo()));
   if (state.customerNotes.trim()) lines.push('- ' + t('notes') + ': ' + state.customerNotes.trim());
 
   // Add price
