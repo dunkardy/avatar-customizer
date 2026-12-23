@@ -67,7 +67,7 @@ a{color:var(--teal)}
 .card{position:relative;background:var(--surface);border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);transition:border-color .15s ease,transform .15s ease;cursor:pointer}
 @media(hover:hover){.card:hover{transform:translateY(-2px);border-color:var(--border-strong)}}
 .card.selected{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal),0 0 0 3px rgba(155,128,255,.3)}
-.card-img{aspect-ratio:3/4;overflow:hidden;background:var(--surface-raised);display:flex;align-items:center;justify-content:center;position:relative}
+.card-img{aspect-ratio:3/4;content-visibility:auto;overflow:hidden;background:var(--surface-raised);display:flex;align-items:center;justify-content:center;position:relative}
 .card-img img{width:100%;height:100%;object-fit:cover;position:absolute;top:0;left:0;z-index:2}
 .card-img .placeholder{color:var(--text-faint);font-size:.72rem;text-align:center;padding:8px;word-break:break-word;position:relative;z-index:1}
 .card-img.loading::before{content:'';position:absolute;inset:0;background:var(--surface-soft);animation:pulse 1.2s ease-in-out infinite}
@@ -171,10 +171,11 @@ a{color:var(--teal)}
 .tag-no-match{color:var(--text-muted);font-size:.8rem;padding:4px 0}
 
 /* ===== Tabs ===== */
-.tabs{display:flex;gap:2px;border-bottom:1px solid var(--border);margin-bottom:16px;flex-wrap:wrap}
-.tab{padding:11px 14px;background:none;color:var(--text-muted);border-radius:0;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;position:relative}
+.tabs{position:sticky;top:var(--header-h);z-index:40;display:flex;align-items:center;gap:2px;border-bottom:1px solid var(--border);margin-bottom:16px;overflow-x:auto;scrollbar-width:none;background:var(--bg)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;padding:11px 14px;background:none;color:var(--text-muted);border-radius:0;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;position:relative}
 .tab.active{color:var(--text)}
-.tab.active::after{content:'';position:absolute;left:10px;right:10px;bottom:-1px;height:2px;background:var(--teal)}
+.tab.active::after{content:'';position:absolute;left:10px;right:10px;bottom:0;height:2px;background:var(--teal)}
 .tab .count{font-size:.72rem;background:none;color:var(--text-faint);padding:0;margin-left:5px;font-family:ui-monospace,'Cascadia Code',Consolas,monospace}
 .tab.active .count{color:var(--teal)}
 .tab .opt-price{margin-left:5px;letter-spacing:0}
@@ -205,8 +206,9 @@ a{color:var(--teal)}
 .mini-btn.warn{color:var(--orange);border-color:var(--orange-dim)}
 .mini-btn.ok{color:var(--green);border-color:rgba(99,211,155,.45)}
 .mini-btn.sq{width:28px;height:28px;padding:0;font-size:.95rem;display:inline-flex;align-items:center;justify-content:center}
-.x-btn{background:none;color:var(--red);border:0;padding:0 4px;font-size:.8rem;line-height:1}
-.tog-tag{font-size:.68rem;color:var(--orange);border:1px solid var(--orange-dim);border-radius:var(--radius);padding:1px 2px 1px 6px;display:inline-flex;align-items:center;gap:2px;max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.x-btn{flex:none;background:none;color:var(--red);border:0;padding:0 4px;font-size:.8rem;line-height:1}
+.tog-tag{font-size:.68rem;color:var(--orange);border:1px solid var(--orange-dim);border-radius:var(--radius);padding:1px 2px 1px 6px;display:inline-flex;align-items:center;gap:2px;max-width:120px;white-space:nowrap}
+.tog-tag>span{overflow:hidden;text-overflow:ellipsis}
 .cb-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid var(--border)}
 .cb-label{flex:0 0 92px;font-size:.8rem;font-weight:600;color:var(--text-muted)}
 .cb-state{font-size:.78rem;color:var(--text)}
@@ -278,7 +280,7 @@ a{color:var(--teal)}
 .ql-close{margin:10px 12px 14px;background:var(--surface-soft);color:var(--text);border:1px solid var(--border-strong);align-self:stretch}
 
 /* ===== Toast ===== */
-.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--surface-raised);border:1px solid var(--border-strong);color:var(--text);padding:12px 22px;border-radius:var(--radius);font-weight:600;z-index:1000;box-shadow:var(--shadow);animation:fadeIn .25s}
+.toast{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;position:fixed;bottom:24px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 28px);background:var(--surface-raised);border:1px solid var(--border-strong);color:var(--text);padding:12px 22px;border-radius:var(--radius);font-weight:600;z-index:1300;box-shadow:var(--shadow);animation:fadeIn .25s}
 @keyframes fadeIn{from{opacity:0;transform:translateX(-50%) translateY(10px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
 /* Share modal */
 .share-modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:1100;display:flex;align-items:center;justify-content:center}
@@ -322,7 +324,7 @@ body.dialog-open{overflow:hidden}
   #advOptions.collapsed{display:none}
   .sticky-actions{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:#0a0a0a;border-top:1px solid var(--border)}
   .sticky-actions .btn-primary{padding:11px 22px}
-  .customize-shell{flex-direction:column;gap:0}
+  .customize-shell{flex-direction:column;align-items:stretch;gap:0}
   .customize-inspector{position:static;flex:none;width:100%;max-height:none;overflow:visible;overscroll-behavior:auto;padding-right:0}
   .landing{gap:18px;margin-top:12px}
   .landing-headline{font-size:2rem;margin-bottom:10px}
@@ -344,12 +346,14 @@ body.dialog-open{overflow:hidden}
   .step-indicator .step-count{display:inline;font-weight:700;color:var(--teal)}
   .tabs{font-size:.8rem}
   .tab{padding:12px 10px}
-  .tab:not(.active) .opt-price{display:none}  /* five priced tabs wrap to a third row on phones */
+  .tab:not(.active) .opt-price{display:none}  /* shorter tabs: more of them in view at once */
+  .toast{bottom:84px}  /* above the piece count bar */
   .tag-chip,.tag-clear-btn{min-height:44px;display:inline-flex;align-items:center}
   .share-modal{padding:20px}
   .share-modal .url-row{flex-direction:column}
 }
 @media(max-width:420px){#app{padding:0 12px 78px}.route-index{display:none}.landing-picks .card-badge{text-transform:none;letter-spacing:0;padding:2px 5px;margin:0 8px 8px}}
+@media(pointer:coarse){input,select,textarea{font-size:16px!important}}  /* below 16px iPhones zoom in on every tap */
 .empty-state{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;color:var(--text-muted);padding:40px 16px}
 .unknown-pill{grid-column:1/-1;padding:12px 14px;border:1px dashed var(--border-strong);border-radius:var(--radius);background:transparent;color:var(--text-muted);font-size:.8rem;cursor:pointer;text-align:center}
 .unknown-pill:hover{color:var(--text);border-color:var(--teal)}
@@ -405,6 +409,7 @@ const T = {
     accessories: "เครื่องประดับ",
     props: "ของมีลูกเล่น",
     search: "ค้นหา...",
+    searchItems: "ค้นหาชื่อหรือลักษณะ เช่น หูแมว",
     filterGender: "เพศ",
     all: "ทั้งหมด",
     selectAvatar: "เลือกอวตาร์",
@@ -451,23 +456,34 @@ const T = {
     share: "แชร์",
     shareTitle: "แชร์การปรับแต่ง",
     shareInstructions: "คัดลอกลิงก์นี้เพื่อแชร์:",
-    shareNotes: "หมายเหตุ (ส่งไปพร้อมกับลิงก์):",
+    shareNotes: "หมายเหตุ (ส่งไปพร้อมกับลิงก์และสรุปออเดอร์):",
+    notes: "หมายเหตุ",
     copyLinkNotes: "คัดลอกลิงก์ + หมายเหตุ",
     copyLinkOnly: "คัดลอกลิงก์เท่านั้น",
     shareUrlLong: "URL ค่อนข้างยาว — อาจถูกตัดในบางแอป",
     charsRemaining: "เหลืออีก {n} ตัวอักษร",
-    textCopied: "คัดลอกแล้ว!",
+    copyFailed: "คัดลอกอัตโนมัติไม่ได้ กดค้างที่ข้อความแล้วเลือกคัดลอกเอง",
     quickLookClose: "ปิด",
     quickLookHint: "แตะเพื่อดูภาพใหญ่",
     moreOptions: "ตัวเลือกเพิ่มเติม",
     clearFilters: "ล้างตัวกรอง",
     noMatchFilters: "ไม่พบรายการที่ตรงกับตัวกรอง",
     progressRestored: "กู้คืนการปรับแต่งล่าสุดแล้ว",
-    confirmReset: "เริ่มใหม่ทั้งหมด? การเลือกทั้งหมดจะถูกลบ",
+    startedOver: "เริ่มใหม่แล้ว",
+    buildKept: "เก็บตัวก่อนหน้าไว้ให้แล้ว",
+    undo: "กลับไปตัวเดิม",
+    linkOpened: "เปิดตัวจากลิงก์แล้ว",
+    backToMine: "กลับไปตัวของฉัน",
+    cantOpen: "เปิดไม่ได้: ลิงก์ไม่ครบ หรืออวตาร์ตัวนี้ไม่มีในเว็บแล้ว",
+    itemsGone: "ไม่มีให้เลือกแล้ว: {n}",
+    continueBuild: "แต่งต่อจากเดิม",
+    previousBuild: "ตัวก่อนหน้า",
     estTotal: "ราคาประมาณ {n} บาท",
     errorToast: "เกิดข้อผิดพลาด ลองรีเฟรชหน้านี้",
     baht: "บาท",
     loadingCatalog: "กำลังโหลดแคตตาล็อก…",
+    catalogFailed: "โหลดแคตตาล็อกไม่สำเร็จ",
+    reload: "โหลดใหม่",
   },
   en: {
     appTitle: "Avatar Customizer",
@@ -488,6 +504,7 @@ const T = {
     accessories: "Accessories",
     props: "Gimmicks",
     search: "Search...",
+    searchItems: "Search a name or look, e.g. cat ears",
     filterGender: "Gender",
     all: "All",
     selectAvatar: "Select Avatar",
@@ -534,46 +551,167 @@ const T = {
     share: "Share",
     shareTitle: "Share Build",
     shareInstructions: "Copy this link to share:",
-    shareNotes: "Notes (sent with the link):",
+    shareNotes: "Notes (sent with the link and the order summary):",
+    notes: "Notes",
     copyLinkNotes: "Copy Link + Notes",
     copyLinkOnly: "Copy Link Only",
     shareUrlLong: "URL is getting long — it may be truncated in some apps",
     charsRemaining: "{n} characters remaining",
-    textCopied: "Copied!",
+    copyFailed: "Couldn't copy automatically. Press and hold the text to copy it yourself.",
     quickLookClose: "Close",
     quickLookHint: "Tap to enlarge",
     moreOptions: "More options",
     clearFilters: "Clear filters",
     noMatchFilters: "Nothing matches your filters",
     progressRestored: "Restored your last session",
-    confirmReset: "Start over? All selections will be cleared.",
+    startedOver: "Started over",
+    buildKept: "Your previous build is kept",
+    undo: "Go back to it",
+    linkOpened: "Opened the shared build",
+    backToMine: "Back to mine",
+    cantOpen: "Can't open this build: the link is incomplete or the avatar is no longer on the site",
+    itemsGone: "No longer available: {n}",
+    continueBuild: "Continue your build",
+    previousBuild: "Previous build",
     estTotal: "Est. {n} baht",
     errorToast: "Something went wrong. Try refreshing the page.",
     baht: "baht",
     loadingCatalog: "Loading catalog…",
+    catalogFailed: "The catalog didn't load",
+    reload: "Try again",
   }
 };
+
+// Thai labels for the scanner's picture tags. Only tags listed here are offered as filters and shown on
+// previews; the rest are found by typing. '|' separates other words people search for, the first one is shown.
+const TAG_TH = {
+  long_hair: 'ผมยาว', very_long_hair: 'ผมยาวมาก', medium_hair: 'ผมประบ่า', short_hair: 'ผมสั้น',
+  twintails: 'ผมแกละ|ทวินเทล', low_twintails: 'ผมแกละต่ำ', two_side_up: 'มัดผมครึ่งหัวสองข้าง', ponytail: 'ผมหางม้า|โพนี่เทล', side_ponytail: 'ผมหางม้าข้าง',
+  braid: 'ผมเปีย|ถักเปีย', twin_braids: 'เปียคู่', single_braid: 'เปียเดี่ยว', side_braid: 'เปียข้าง', hair_bun: 'ผมดังโงะ|มวยผม', double_bun: 'ดังโงะคู่|ซาลาเปาคู่', single_hair_bun: 'ดังโงะเดี่ยว',
+  drill_hair: 'ผมเกลียว|ผมสว่าน', twin_drills: 'ผมเกลียวคู่', wavy_hair: 'ผมลอน|ผมหยักศก', blunt_bangs: 'หน้าม้าตรง|หน้าม้า', parted_bangs: 'ผมแสก|หน้าม้าแสก', hair_over_one_eye: 'ผมปิดตาข้างเดียว', hair_flaps: 'ผมปีก',
+  ahoge: 'ผมชี้|อาโฮเกะ', multicolored_hair: 'ผมหลายสี', streaked_hair: 'ผมไฮไลท์', 'two-tone_hair': 'ผมสองสี', gradient_hair: 'ผมไล่สี',
+  animal_ears: 'หูสัตว์', cat_ears: 'หูแมว', fox_ears: 'หูจิ้งจอก', rabbit_ears: 'หูกระต่าย', dog_ears: 'หูหมา|หูสุนัข', bear_ears: 'หูหมี', wolf_ears: 'หูหมาป่า', cow_ears: 'หูวัว', pointy_ears: 'หูเอลฟ์|หูแหลม',
+  tail: 'หาง', cat_tail: 'หางแมว', fox_tail: 'หางจิ้งจอก', dog_tail: 'หางหมา', demon_tail: 'หางปีศาจ',
+  horns: 'เขา', demon_horns: 'เขาปีศาจ', cow_horns: 'เขาวัว', wings: 'ปีก', angel_wings: 'ปีกนางฟ้า|ปีกเทวดา', demon_wings: 'ปีกปีศาจ', bat_wings: 'ปีกค้างคาว', head_wings: 'ปีกบนหัว', halo: 'วงแหวนนางฟ้า|ฮาโล',
+  hat: 'หมวก', baseball_cap: 'หมวกแก๊ป', beret: 'หมวกเบเร่ต์', beanie: 'หมวกไหมพรม|บีนนี่', witch_hat: 'หมวกแม่มด', animal_hat: 'หมวกสัตว์', hood: 'ฮู้ด', animal_hood: 'ฮู้ดหูสัตว์', crown: 'มงกุฎ', veil: 'เวลคลุมผม',
+  maid_headdress: 'คาดผมเมด', hairband: 'ที่คาดผม', hair_ornament: 'เครื่องประดับผม', hairclip: 'กิ๊บ|กิ๊บติดผม', hair_ribbon: 'ริบบิ้นผูกผม', hair_bow: 'โบว์ผม', hair_flower: 'ดอกไม้ติดผม', heart_hair_ornament: 'กิ๊บหัวใจ', x_hair_ornament: 'กิ๊บกากบาท',
+  headphones: 'หูฟัง', glasses: 'แว่น|แว่นตา', round_eyewear: 'แว่นกลม', sunglasses: 'แว่นกันแดด', goggles: 'แว่นก็อกเกิล', eyepatch: 'ผ้าปิดตา', mask: 'หน้ากาก', mouth_mask: 'แมสก์|ผ้าปิดปาก',
+  jewelry: 'เครื่องประดับ', earrings: 'ต่างหู', ear_piercing: 'เจาะหู', piercing: 'เจาะ|จิว', necklace: 'สร้อยคอ', cross_necklace: 'สร้อยไม้กางเขน', choker: 'โชคเกอร์', collar: 'ปลอกคอ', neck_bell: 'กระดิ่งคอ', bell: 'กระดิ่ง', bracelet: 'กำไล', ring: 'แหวน', chain: 'โซ่', cross: 'ไม้กางเขน', heart: 'หัวใจ', spikes: 'หนาม',
+  bow: 'โบว์', ribbon: 'ริบบิ้น', bowtie: 'โบว์ไท|โบว์หูกระต่าย', necktie: 'เนคไท', neck_ribbon: 'ริบบิ้นคอ', flower: 'ดอกไม้', rose: 'กุหลาบ', cherry_blossoms: 'ซากุระ', butterfly: 'ผีเสื้อ', snowflakes: 'เกล็ดหิมะ',
+  shirt: 'เสื้อ', 't-shirt': 'เสื้อยืด', collared_shirt: 'เสื้อเชิ้ต|เชิ้ต', tank_top: 'เสื้อกล้าม', camisole: 'สายเดี่ยว', crop_top: 'เสื้อครอป|ครอป|เอวลอย', sweater: 'สเวตเตอร์|ไหมพรม', turtleneck: 'คอเต่า', hoodie: 'ฮู้ดดี้|เสื้อฮู้ด', cardigan: 'คาร์ดิแกน', jacket: 'แจ็กเก็ต|แจ็คเก็ต|เสื้อคลุม', cropped_jacket: 'แจ็กเก็ตครอป', coat: 'เสื้อโค้ท|โค้ท', vest: 'เสื้อกั๊ก', cape: 'ผ้าคลุม', capelet: 'ผ้าคลุมไหล่', halterneck: 'คล้องคอ', corset: 'คอร์เซ็ต',
+  sleeveless: 'แขนกุด', short_sleeves: 'แขนสั้น', long_sleeves: 'แขนยาว', puffy_sleeves: 'แขนพอง|แขนตุ๊กตา', wide_sleeves: 'แขนกว้าง', detached_sleeves: 'แขนแยก', arm_warmers: 'ปลอกแขน', off_shoulder: 'เปิดไหล่', strapless: 'เกาะอก',
+  dress: 'เดรส|กระโปรงชุด', short_dress: 'เดรสสั้น', sleeveless_dress: 'เดรสแขนกุด', skirt: 'กระโปรง', miniskirt: 'กระโปรงสั้น|มินิสเกิร์ต', pleated_skirt: 'กระโปรงพลีท', plaid_skirt: 'กระโปรงลายสก็อต', 'high-waist_skirt': 'กระโปรงเอวสูง', pants: 'กางเกง|กางเกงขายาว', shorts: 'กางเกงขาสั้น', jeans: 'กางเกงยีนส์', denim: 'ยีนส์', denim_shorts: 'ยีนส์ขาสั้น', suspenders: 'สายเอี๊ยม', overalls: 'เอี๊ยม',
+  bodysuit: 'บอดี้สูท', leotard: 'ลีโอทาร์ด', swimsuit: 'ชุดว่ายน้ำ', 'one-piece_swimsuit': 'ชุดว่ายน้ำวันพีซ', bikini: 'บิกินี่', lingerie: 'ชุดชั้นใน', pajamas: 'ชุดนอน',
+  maid: 'ชุดเมด|แม่บ้าน', apron: 'ผ้ากันเปื้อน', school_uniform: 'ชุดนักเรียน', serafuku: 'ชุดกะลาสี|เซเลอร์', sailor_collar: 'ปกกะลาสี', japanese_clothes: 'ชุดญี่ปุ่น', kimono: 'กิโมโน|ยูกาตะ', chinese_clothes: 'ชุดจีน', china_dress: 'กี่เพ้า', lolita_fashion: 'โลลิต้า', gothic_lolita: 'โกธิคโลลิต้า', goth_fashion: 'โกธิค|กอธ', playboy_bunny: 'ชุดบันนี่|บันนี่เกิร์ล', nun: 'ชุดแม่ชี', nurse: 'ชุดพยาบาล', police: 'ชุดตำรวจ', military_uniform: 'ชุดทหาร', suit: 'ชุดสูท', armor: 'ชุดเกราะ', animal_costume: 'ชุดสัตว์|มาสคอต', wedding_dress: 'ชุดแต่งงาน|ชุดเจ้าสาว', christmas: 'คริสต์มาส', halloween: 'ฮาโลวีน', science_fiction: 'ไซไฟ|ไซเบอร์', robot: 'หุ่นยนต์',
+  thighhighs: 'ถุงน่องยาวเหนือเข่า|ถุงน่อง', pantyhose: 'ถุงน่องเต็มตัว', fishnets: 'ตาข่าย|ถุงน่องตาข่าย', socks: 'ถุงเท้า', kneehighs: 'ถุงเท้ายาว', loose_socks: 'ถุงเท้าย่น', leg_warmers: 'เลกวอร์มเมอร์|ปลอกขา', garter_straps: 'สายรัดถุงน่อง', thigh_strap: 'สายรัดขา',
+  shoes: 'รองเท้า', boots: 'บูท|รองเท้าบูท', thigh_boots: 'บูทยาว', high_heels: 'ส้นสูง|รองเท้าส้นสูง', sneakers: 'รองเท้าผ้าใบ|สนีกเกอร์', sandals: 'รองเท้าแตะ', platform_footwear: 'รองเท้าส้นตึก',
+  gloves: 'ถุงมือ', fingerless_gloves: 'ถุงมือเปิดนิ้ว', elbow_gloves: 'ถุงมือยาว', paw_gloves: 'ถุงมืออุ้งเท้า', animal_hands: 'มือสัตว์', belt: 'เข็มขัด', scarf: 'ผ้าพันคอ', bag: 'กระเป๋า', backpack: 'กระเป๋าเป้|เป้', shoulder_bag: 'กระเป๋าสะพาย', bandages: 'ผ้าพันแผล',
+  frills: 'ระบาย', lace_trim: 'ลูกไม้', fur_trim: 'ขนเฟอร์', plaid: 'ลายสก็อต', striped_clothes: 'ลายทาง', floral_print: 'ลายดอก', cow_print: 'ลายวัว', animal_print: 'ลายสัตว์', 'see-through': 'ซีทรู', bandaid: 'พลาสเตอร์',
+  tattoo: 'รอยสัก|แทททู', facial_mark: 'ลายบนหน้า', nail_polish: 'เล็บ|ทาเล็บ', makeup: 'เมคอัพ|แต่งหน้า', heterochromia: 'ตาสองสี', 'symbol-shaped_pupils': 'ตาลายพิเศษ', mole: 'ไฝ', fangs: 'เขี้ยว', dark_skin: 'ผิวเข้ม', colored_skin: 'ผิวสีแฟนตาซี',
+  weapon: 'อาวุธ', gun: 'ปืน', sword: 'ดาบ', stuffed_toy: 'ตุ๊กตา', food: 'อาหาร|ขนม', phone: 'โทรศัพท์|มือถือ', male_focus: 'ผู้ชาย',
+};
+// Thai spellings of the most used avatars, for the avatar search (Japanese ones come from the scanner as `aka`).
+const AVATAR_TH = {
+  Manuka: 'มานูก้า', Chocolat: 'ช็อกโกลา โชโกลา ช็อกโกแลต', Lime: 'ไลม์ ไลม', Chiffon: 'ชิฟฟ่อน ชิฟอน', Plum: 'พลัม', Salt: 'ซอลท์ โซลท์', Shinano: 'ชินาโนะ', Milltina: 'มิลติน่า มิลทิน่า', Selestia: 'เซเลสเทีย เซเลสเตีย',
+  Airi: 'ไอริ', Kaguya: 'คางุยะ คากุยะ', Mizuki: 'มิซึกิ มิสึกิ', Rurune: 'รูรุเนะ', Shinra: 'ชินระ', Suara: 'ซูอาร่า', Sio: 'ชิโอะ ซิโอะ', Eku: 'เอคุ เอกุ', Milfy: 'มิลฟี่', Moe: 'โมเอะ', Kikyo: 'คิเคียว คิเกียว', Lumina: 'ลูมิน่า', MAYO: 'มาโย มาโยะ', KUMALY: 'คุมาลี่',
+  Kipfel: 'คิปเฟล', Mamehinata: 'มาเมะฮินาตะ', Ichigo: 'อิจิโกะ', Maya: 'มายะ', Ramune: 'รามุเนะ', Lasyusha: 'ลาชูช่า ลาซูช่า', Misaki: 'มิซากิ', Karin: 'คาริน', Minase: 'มินาเสะ', Lapwing: 'แลปวิง', Komano: 'โคมาโนะ', Marycia: 'มาริเซีย มาริเชีย', Rindo: 'รินโด', Haruka: 'ฮารุกะ', Yuri: 'ยูริ', Kanata: 'คานาตะ', Chiyu: 'จิยุ',
+  ririka: 'ริริกะ', Hanka: 'ฮันกะ', Mafuyu: 'มาฟุยุ', Cian: 'เชียน เซียน', Alue: 'อาลูเอะ', mint: 'มิ้นท์', Leefa: 'ลีฟา', Nagi: 'นากิ', Milk: 'มิลค์', Rusk: 'รัสค์', Soraha: 'โซราฮะ', nayu: 'นายุ', platinum: 'แพลทินัม', Ash: 'แอช', Hakka: 'ฮักกะ', sapphy: 'แซฟฟี่', Kuroki: 'คุโรกิ', Wolferia: 'วูล์ฟเฟเรีย', Zome: 'โซเมะ', Nozomi: 'โนโซมิ', koyuki: 'โคยูกิ',
+};
+
+function tagLabel(tag) {
+  return lang === 'th' && TAG_TH[tag] ? TAG_TH[tag].split('|')[0] : tag.replace(/_/g, ' ');
+}
+// Preview captions: the listed tags only, as text
+function tagLabels(item) { return (item.autoTags || []).filter(function(x) { return TAG_TH[x]; }).map(tagLabel); }
+
+// Typed search -> words; an item has to match every one, in any order.
+function searchWords(q) { return q.toLowerCase().split(/[\s_,]+/).filter(function(w) { return w && w !== 'ชุด'; }); }
+
+// Tags whose Thai label fits a typed word: the same label plus longer ones starting with it ("หมวก" -> หมวกแก๊ป, but
+// "หาง" not ผมหางม้า), else labels containing it ("แมว" -> หูแมว), else the longest label inside it ("กระโปรงสั้นสีดำ"
+// -> กระโปรงสั้น). "ชุด" (outfit) in front is ignored on both sides.
+function thaiTags(word) {
+  var bare = function(s) { return s.replace(/^ชุด(?=.)/, ''); }, w = bare(word), same = [], start = [], part = [], inside = [], longest = 0;
+  Object.keys(TAG_TH).forEach(function(tag) {
+    TAG_TH[tag].split('|').map(bare).forEach(function(label) {
+      if (label === w) same.push(tag);
+      else if (label.includes(w)) (label.startsWith(w) ? start : part).push(tag);
+      else if (w.includes(label) && label.length >= longest) {
+        if (label.length > longest) { longest = label.length; inside = []; }
+        inside.push(tag);
+      }
+    });
+  });
+  if (same.length) return new Set(same.concat(start));
+  return new Set(start.length + part.length ? start.concat(part) : inside);
+}
+
+// One test per typed word: does a tag fit it? English matches from the start of a tag's word ("ear" -> cat_ears, not beard).
+function tagTests(words) {
+  return words.map(function(word) {
+    var thai = /[\u0E00-\u0E7F]/.test(word) ? thaiTags(word) : null, seen = new Map();
+    return function(tag) {
+      if (!seen.has(tag)) seen.set(tag, thai ? thai.has(tag) : ('_' + tag).includes('_' + word));
+      return seen.get(tag);
+    };
+  });
+}
+
+// Items matching the typed text by name or by picture tags; name matches go first unless `keepOrder`.
+function searchItems(items, query, keepOrder) {
+  var words = searchWords(query);
+  if (!words.length) return items;
+  var tests = tagTests(words), byName = [], byTag = [], all = [];
+  items.forEach(function(it) {
+    var name = it.name.toLowerCase(), inName = 0;
+    var ok = words.every(function(w, i) {
+      if (name.includes(w)) { inName++; return true; }
+      return (it.autoTags || []).some(tests[i]);
+    });
+    if (!ok) return;
+    all.push(it);
+    (inName === words.length ? byName : byTag).push(it);
+  });
+  return keepOrder ? all : byName.concat(byTag);
+}
+
+// Avatar names compared without tone marks and vowel length, so มานูกะ finds มานูก้า.
+function foldName(s) {
+  return s.toLowerCase().replace(/[\u0E47-\u0E4E]/g, '').replace(/า/g, 'ะ').replace(/ี/g, 'ิ').replace(/ื/g, 'ึ').replace(/ู/g, 'ุ');
+}
+
+var _laterTimer = null;
+// Long lists wait for a pause in typing.
+function later(fn) { clearTimeout(_laterTimer); _laterTimer = setTimeout(fn, 200); }
 
 // --- State ---
 let lang = localStorage.getItem('avatar-lang') || 'th';
 let currentMain = null;  // set by each render function before DOM queries
 let dataReady = false;   // flips when data.js has run (see boot())
-let state = {
-  page: 'landing',       // landing | pathA | pathB | pathBcompat | customize | summary
-  selectedAvatar: null,  // avatar id
-  selectedClothFirst: null, // cloth object (for path B)
-  selections: {
-    hairs: [],           // [{name, preview, sourceFile}]
-    textures: [],        // [{name, preview, sourceFile}]
-    clothes: [],         // [{name, preview, sourceFile}]
-    accessories: [],     // [{name, preview, sourceFile}]
-    props: [],           // [{name, preview, sourceFile}]
-  },
-  tagFilters: {},         // { tab: Set } per-tab selected tag strings
-  tagSearches: {},        // { tab: string } per-tab tag search input
-  customerNotes: '',      // free-text notes for share URL
-  referrer: ''            // Discord username of whoever referred the customer (referral promo)
-};
+function emptySelections() {
+  return {
+    hairs: [], textures: [], clothes: [], accessories: [], props: [],  // [{name, preview, sourceFile}]
+    eyeColorLeft: '', eyeColorRight: '',  // '' = not changed
+    keepBaseHair: true, baseHairChanged: false, baseHairColors: ['#000000'],
+    keepBaseOutfit: true, isNewAvatar: true,
+    optPolygon: false, optPCSS: false, optDPSHole: 0, optDPSRod: 0,
+  };
+}
+function emptyState() {
+  return {
+    page: 'landing',          // a PAGE_DEPTH key
+    selectedAvatar: null,     // avatar id
+    selectedClothFirst: null, // cloth object (for path B)
+    selections: emptySelections(),
+    tagFilters: {},           // { tab: Set } per-tab selected tag strings
+    tagSearches: {},          // { tab: string } per-tab tag search input
+    customerNotes: '',        // free-text notes for the share URL and the order text
+    referrer: '',             // Discord username of whoever referred the customer (referral promo)
+  };
+}
+let state = emptyState();
+// How far along each page is: going deeper starts at the top, going back returns to where the reader was.
+const PAGE_DEPTH = { landing: 0, newArrivals: 1, pathA: 1, pathB: 1, pathBcompat: 2, customize: 3, summary: 4 };
 
 // Per-tab tag filter helpers — each tab keeps its own filter state
 function _tf(tab) {
@@ -608,6 +746,7 @@ var LIMITS = {
   toastDuration: 2000,
   hoverDelay: 400,
   maxTagChips: 40,
+  maxOrderText: 2000,  // one Discord message
   shareDebounce: 300
 };
 
@@ -636,19 +775,45 @@ function clothesForAvatar(avatarId) {
   return allClothes;
 }
 
+// Everything a customize tab (or the outfit gallery, 'pathB') can offer for the chosen avatar.
+function itemsForTab(tab, id = state.selectedAvatar) {
+  const sets = avatarById('Sets') || {};
+  if (tab === 'hairs') return AVATAR_DATA.hairs || [];
+  if (tab === 'pathB') return sets.clothes || [];
+  if (tab === 'clothes') return clothesForAvatar(id);
+  if (tab === 'textures') {
+    return (avatarById(id)?.textures || []).concat((sets.textures || []).filter(x => (x.compatibleAvatars || []).includes(id)));
+  }
+  // Accessories and gimmicks: no list = fits every avatar
+  return (AVATAR_DATA[tab] || []).filter(x => !(x.compatibleAvatars || []).length || x.compatibleAvatars.includes(id));
+}
+
 function pieceCount() {
   return state.selections.hairs.length + state.selections.clothes.length;
 }
 
-function isOverLimit() { return pieceCount() > 8; }
+function isOverLimit() { return pieceCount() > LIMITS.maxPieces; }
 
 function hasHairClipConflict() {
   return state.selections.hairs.length > 1 &&
-    state.selections.accessories.some(a =>
-      a.name.toLowerCase().includes('clip') ||
-      a.name.toLowerCase().includes('hairpin') ||
-      a.name.toLowerCase().includes('กิ๊บ')
-    );
+    state.selections.accessories.some(a => /(^|[^a-z])clips?([^a-z]|$)|hair\s?clip|hairpin|กิ๊บ/i.test(a.name));  // not "Eclipse"
+}
+
+// Whole number 0-5: the DPS fields take typed text, and a link can hold anything.
+function dpsCount(v) { return Math.min(5, Math.max(0, parseInt(v, 10) || 0)); }
+function setDps(key, input) {
+  state.selections[key] = dpsCount(input.value);
+  if (input.value !== '') input.value = state.selections[key];
+  renderSelectedStrip();
+}
+
+// Toggles for things worn on the head are free. Whole English words, so "cape", "rainbow belt" and "elbow pads" are
+// charged; so are a whole hoodie and a bow or ribbon that isn't on the head. Thai has no word gaps: words that only
+// contain "head" or "ear" (belt buckle, shoulder, drawstring...) are taken out first.
+var HEAD_EN = /(^|[^a-z])(hats?|caps?|hoods?|hair[a-z]*|[a-z]*head[a-z]*|(cat|bunny|rabbit|fox|dog|wolf|animal)?ears?|ear(ring|phone)s?|masks?|(sun|eye)?glasses|helmets?|crowns?|veils?|beanies?|berets?|visors?|tiaras?|clips?)(?![a-z])/i;
+function isHeadToggle(name) {
+  name = name.replace(/หัว(เข็มขัด|ไหล่|เข่า|ใจ|นม|รองเท้า|แม่มือ|ซิป)|หู(รูด|กระเป๋า|หิ้ว)|โบว์หูกระต่าย|cap[ -]?sleeves?|belt[ -]?clips?/gi, '');
+  return HEAD_EN.test(name) || /หมวก|หู|หัว|ผม|มงกุฎ|แว่น|หน้ากาก|กิ๊บ/.test(name);
 }
 
 // --- Source File Map (for share URL restore) ---
@@ -656,23 +821,34 @@ function hasHairClipConflict() {
 // archive (57 today) have sourceFile null; their preview path is unique too.
 function itemKey(it) { return it.sourceFile || it.preview; }
 
-var _sourceFileMap = null;
-function buildSourceFileMap() {
-  if (_sourceFileMap) return _sourceFileMap;
-  _sourceFileMap = {};
-  function add(it) { var k = itemKey(it); if (k) _sourceFileMap[k] = it; }
-  ['hairs', 'accessories', 'props'].forEach(function(cat) { (AVATAR_DATA[cat] || []).forEach(add); });
-  // Scan textures and clothes inside each avatar + Sets
-  var avatars = AVATAR_DATA.avatars;
-  for (var avId in avatars) {
-    (avatars[avId].textures || []).forEach(add);
-    (avatars[avId].clothes || []).forEach(add);
+function fileStem(key) { return key.split('/').pop().replace(/\.[^.]*$/, '').toLowerCase(); }
+
+var _sourceFileMap = null, _stemMap = null;
+// { item, cat } for an item key. An item the shop moved to another folder or repacked is still found by its file
+// name, when only one item has that name.
+function findItem(key) {
+  if (!_sourceFileMap) {
+    _sourceFileMap = new Map(); _stemMap = new Map();
+    var add = function(cat) {
+      return function(it) {
+        var k = itemKey(it), stem = fileStem(k);
+        if (_sourceFileMap.has(k)) return;  // shared folders list one item under several avatars
+        var found = { item: it, cat: cat };
+        _sourceFileMap.set(k, found);
+        _stemMap.set(stem, _stemMap.has(stem) ? null : found);
+      };
+    };
+    ['hairs', 'accessories', 'props'].forEach(function(cat) { (AVATAR_DATA[cat] || []).forEach(add(cat)); });
+    Object.values(AVATAR_DATA.avatars).forEach(function(av) {
+      (av.textures || []).forEach(add('textures'));
+      (av.clothes || []).forEach(add('clothes'));
+    });
   }
-  return _sourceFileMap;
+  return _sourceFileMap.get(key) || _stemMap.get(fileStem(key)) || null;
 }
 
 // --- Share URL encode/decode ---
-function encodeStateToHash() {
+function compactState() {
   var compact = { p: state.page, a: state.selectedAvatar || undefined };
   var sel = state.selections;
   if (sel.hairs.length) compact.h = sel.hairs.map(itemKey);
@@ -689,11 +865,9 @@ function encodeStateToHash() {
     }
   });
   if (Object.keys(itemNotes).length > 0) compact.no = itemNotes;
-  // Eye colors — only encode if customer changed them
-  if (sel.eyeChanged) {
-    if (sel.eyeColorLeft) compact.el = sel.eyeColorLeft;
-    if (sel.eyeColorRight) compact.er = sel.eyeColorRight;
-  }
+  // Eye colors — only a changed eye has one
+  if (sel.eyeColorLeft) compact.el = sel.eyeColorLeft;
+  if (sel.eyeColorRight) compact.er = sel.eyeColorRight;
   // New Avatar vs Add to Existing (only encode non-default)
   if (sel.isNewAvatar === false) compact.nv = false;
   // Keep-base flags and paid options (only encode non-default)
@@ -740,6 +914,18 @@ function encodeStateToHash() {
   if (state.selectedClothFirst && itemKey(state.selectedClothFirst)) {
     compact.cf = itemKey(state.selectedClothFirst);
   }
+  return compact;
+}
+
+// What makes two builds the same: the choices, not the page, language or filters. '' = nothing chosen yet.
+function buildKey(compact) {
+  var c = Object.assign({}, compact);
+  ['p', 'l', 'f', 's', 'cf'].forEach(function(k) { delete c[k]; });
+  return Object.keys(c).some(function(k) { return k !== 'a' && k !== 'rf'; }) ? JSON.stringify(c) : '';
+}
+
+function encodeStateToHash() { return encodeCompact(compactState()); }
+function encodeCompact(compact) {
   var json = JSON.stringify(compact);
   // For short payloads, plain base64 is shorter than LZString (no dictionary overhead)
   if (json.length < 120) {
@@ -777,6 +963,7 @@ function syncHistory() {
   else history.replaceState({ page: state.page }, '');
 }
 window.addEventListener('popstate', function(e) {
+  if (!e.state && location.hash) return;  // a shared link opened in this tab: hashchange handles it
   var p = (e.state && e.state.page) || 'landing';
   if ((p === 'customize' || p === 'summary') && !state.selectedAvatar) p = 'landing';
   if (p === 'pathBcompat' && !state.selectedClothFirst) p = 'pathB';
@@ -787,29 +974,80 @@ window.addEventListener('popstate', function(e) {
   render();
 });
 
-function tryRestoreFromHash() {
-  var hash = location.hash.slice(1);
-  if (!hash) return false;
-  if (!restoreFromEncoded(hash)) return false;
-  // Drop the link's state from the URL so a reload restores the latest saved edits, not the original link.
-  history.replaceState(history.state, '', location.pathname + location.search);
+// One earlier build is kept when another avatar, "Start over" or a shared link replaces it, so a wrong tap loses nothing.
+const PREV_KEY = 'avatar-progress-prev', LINKS_KEY = 'avatar-progress-links';
+var _prevBuild = '';
+function store(key, value) {
+  try { if (value) localStorage.setItem(key, value); else localStorage.removeItem(key); } catch(e) {}
+}
+function setPreviousBuild(encoded) { _prevBuild = encoded; store(PREV_KEY, encoded); }
+// Build keys of the links opened on this device, newest first. Read from storage each time: every tab may have opened its own.
+function openedLinks() { try { return JSON.parse(localStorage.getItem(LINKS_KEY)) || []; } catch(e) { return []; } }
+// Is the build on screen a shared link's, unedited? The link still exists, so it never pushes out the kept build.
+function isLinkBuild() { return openedLinks().includes(buildKey(compactState())); }
+// The build on screen, encoded; '' when nothing is chosen yet.
+function currentBuild() {
+  var c = state.selectedAvatar ? compactState() : null;
+  return c && buildKey(c) ? encodeCompact(c) : '';
+}
+function keepBuild() {
+  var cur = currentBuild();
+  if (!cur || (_prevBuild && isLinkBuild())) return false;
+  setPreviousBuild(cur);
   return true;
 }
-
-function tryRestoreFromStorage() {
-  var saved = null;
-  try { saved = localStorage.getItem('avatar-progress'); } catch(e) {}
-  if (!saved) return false;
-  return restoreFromEncoded(saved);
+// Brings the previous build back; the one on screen becomes the previous one.
+function swapBuild() {
+  closeShareModal();
+  closeQuickLook();
+  var cur = currentBuild(), prev = _prevBuild, ok = restoreFromEncoded(prev);
+  setPreviousBuild(ok ? cur : '');
+  if (ok) state.page = 'customize';
+  render();
+  showNote(restoreNote(ok, ''));
 }
+
+// What to tell the reader after opening a build: why it failed, or what is missing from it.
+function restoreNote(ok, msg, action) {
+  if (!ok) return { msg: t('cantOpen') };
+  var gone = _restoreGone.length ? t('itemsGone').replace('{n}', _restoreGone.slice(0, 3).join(', ') + (_restoreGone.length > 3 ? ' +' + (_restoreGone.length - 3) : '')) : '';
+  return { msg: [msg, gone].filter(Boolean).join(' · '), action: action };
+}
+function showNote(note) { if (note && note.msg) showToast(note.msg, note.action, 6000); }
+
+// Opens the build in the URL, if there is one. The reader's own build is kept as the previous one.
+function openSharedLink() {
+  var hash = location.hash.slice(1);
+  if (!hash) return null;
+  // Drop the link's state from the URL so a reload restores the latest saved edits, not the original link.
+  history.replaceState(history.state, '', location.pathname + location.search);
+  var own = currentBuild(), ownKey = own && buildKey(compactState()), kept = _prevBuild && isLinkBuild() ? _prevBuild : own;
+  if (!restoreFromEncoded(hash)) return restoreNote(false);
+  var key = buildKey(compactState());
+  if (key === ownKey) return restoreNote(true, '');
+  store(LINKS_KEY, JSON.stringify([key].concat(openedLinks()).slice(0, 20)));
+  if (!own) return restoreNote(true, '');
+  setPreviousBuild(kept);
+  return restoreNote(true, t('linkOpened'), { label: t('backToMine'), onClick: swapBuild });
+}
+// A link pasted into a tab that already shows the site changes only the hash: no reload, so open it here.
+window.addEventListener('hashchange', function() {
+  if (!dataReady || !location.hash.slice(1)) return;
+  closeShareModal();
+  closeQuickLook();
+  var note = openSharedLink();
+  render();
+  showNote(note);
+});
 
 // A share link is anyone's input: a wrong type anywhere rejects the link like an unreadable one, instead of
 // throwing inside boot() and leaving the page on "Loading catalog…".
+var _restoreGone = [];  // names of the last restored build's items that can't be chosen any more
 function restoreFromEncoded(hash) {
   try { return decodeAndRestore(hash); } catch (e) { return false; }
 }
 
-function decodeAndRestore(hash) {
+function decodeBuild(hash) {
   function tryParse(json) {
     if (!json) return null;
     try {
@@ -835,66 +1073,48 @@ function decodeAndRestore(hash) {
     } catch(e) {}
   }
 
-  if (!compact) return false;
+  return compact;
+}
 
-  buildSourceFileMap();
+function decodeAndRestore(hash) {
+  var compact = decodeBuild(hash);
+  if (!compact || !avatarList().some(function(a) { return a.id === compact.a; })) return false;
 
-  var sel = {
-    hairs: [], textures: [], clothes: [], accessories: [], props: [],
-    eyeColorLeft: compact.el || '#000000',
-    eyeColorRight: compact.er || '#000000',
-    eyeChanged: !!(compact.el || compact.er),  // true only if eye colors were in the URL
+  function hexes(list) { return (Array.isArray(list) ? list : []).filter(function(c) { return typeof c === 'string' && /^#[0-9a-f]{6}$/i.test(c); }); }
+  var baseHair = hexes(compact.bh), notes = compact.no || {}, gone = [], seen = new Set();
+  var sel = Object.assign(emptySelections(), {
+    eyeColorLeft: hexes([compact.el])[0] || '',
+    eyeColorRight: hexes([compact.er])[0] || '',
     isNewAvatar: compact.nv !== false,          // default true (New Avatar)
-    baseHairColors: Array.isArray(compact.bh) ? compact.bh.slice() : ['#000000'],
-    baseHairChanged: Array.isArray(compact.bh),
+    baseHairColors: baseHair.length ? baseHair : ['#000000'],
+    baseHairChanged: baseHair.length > 0,
     keepBaseHair: compact.kh !== false,
     keepBaseOutfit: compact.ko !== false,
     optPolygon: !!compact.po, optPCSS: !!compact.ps,
-    // Whole numbers 0-5 only: renderCustomize writes these two into its HTML
-    optDPSHole: Math.min(5, Math.max(0, compact.dh | 0)), optDPSRod: Math.min(5, Math.max(0, compact.dr | 0))
-  };
-  ['h','c','t','x','r'].forEach(function(key, idx) {
-    var arr = compact[key];
-    if (!arr || !arr.length) return;
-    var catKeys = ['hairs','clothes','textures','accessories','props'];
-    var cat = catKeys[idx];
-    for (var i = 0; i < arr.length; i++) {
-      var item = _sourceFileMap[arr[i]];
-      if (item) {
-        // Clone items matching toggleSelection() pattern
-        if (cat === 'hairs') {
-          var clone = { name: item.name, preview: item.preview, sourceFile: item.sourceFile };
-          if (compact.hc && Array.isArray(compact.hc[i])) {
-            clone.colors = compact.hc[i].slice();
-            clone.hairChanged = true;
-          } else if (compact.nv === false) {
-            // Add to Existing — use existing colors
-            clone.colors = [];
-            clone.hairChanged = false;
-          } else {
-            // New Avatar — default black
-            clone.colors = ['#000000'];
-          }
-          sel[cat].push(clone);
-        } else {
-          var clone2 = { name: item.name, preview: item.preview, sourceFile: item.sourceFile };
-          if (cat === 'clothes' && compact.tg && Array.isArray(compact.tg[i])) clone2.toggles = compact.tg[i].slice();
-          sel[cat].push(clone2);
-        }
-      }
-    }
+    optDPSHole: dpsCount(compact.dh), optDPSRod: dpsCount(compact.dr)
   });
-
-  // Restore per-item notes
-  if (compact.no) {
-    for (var catIdx = 0; catIdx < ['hairs','clothes','textures','accessories','props'].length; catIdx++) {
-      var catNotes = sel[['hairs','clothes','textures','accessories','props'][catIdx]];
-      for (var ni2 = 0; ni2 < catNotes.length; ni2++) {
-        var note = compact.no[itemKey(catNotes[ni2])];
-        if (note) catNotes[ni2].note = note;
+  ['h','c','t','x','r'].forEach(function(listKey) {
+    (compact[listKey] || []).forEach(function(key, i) {
+      var found = findItem(key);
+      // Found by file name only: another avatar can have a file of that name, so it has to be in this avatar's list
+      if (found && itemKey(found.item) !== key && !itemsForTab(found.cat, compact.a).some(function(i) { return itemKey(i) === itemKey(found.item); })) found = null;
+      if (!found) { gone.push(key.split('/').pop().replace(/\.[^.]*$/, '')); return; }
+      var item = found.item, id = itemKey(item);
+      if (seen.has(id)) return;
+      seen.add(id);
+      // A copy, like toggleSelection(). `cat` is where the item is now, which can differ from the link's list.
+      var clone = { name: item.name, preview: item.preview, sourceFile: item.sourceFile };
+      if (found.cat === 'hairs') {
+        clone.colors = listKey === 'h' ? hexes((compact.hc || [])[i]) : [];
+        clone.hairChanged = clone.colors.length > 0;
       }
-    }
-  }
+      if (found.cat === 'clothes' && listKey === 'c' && Array.isArray((compact.tg || [])[i])) {
+        clone.toggles = compact.tg[i].filter(function(x) { return typeof x === 'string'; });
+      }
+      if (typeof notes[key] === 'string') clone.note = notes[key];
+      sel[found.cat].push(clone);
+    });
+  });
 
   // Tag filters before any state change: new Set() throws on a bad value, and a rejected link must leave state alone.
   var tagFilters = {}, tagSearches = {};
@@ -903,21 +1123,20 @@ function decodeAndRestore(hash) {
     if (typeof compact.s[ts] === 'string') tagSearches[ts] = compact.s[ts];
   }
 
-  state.page = compact.p;
+  var first = compact.cf ? findItem(compact.cf) : null;
+  _restoreGone = gone;
+  state.selectedClothFirst = first && first.cat === 'clothes' && itemKey(first.item) === compact.cf ? first.item : null;
+  state.page = Object.keys(PAGE_DEPTH).includes(compact.p) && (compact.p !== 'pathBcompat' || state.selectedClothFirst) ? compact.p : 'customize';
   state.selectedAvatar = compact.a;
   state.selections = sel;
-  if (compact.n) state.customerNotes = compact.n;
-  if (compact.rf) state.referrer = compact.rf;
+  state.customerNotes = typeof compact.n === 'string' ? compact.n.slice(0, LIMITS.maxNotesChars) : '';
+  state.referrer = typeof compact.rf === 'string' ? compact.rf.slice(0, 32) : '';
   state.tagFilters = tagFilters;
   state.tagSearches = tagSearches;
+  customQuery = '';
 
-  // Restore selectedClothFirst
-  if (compact.cf && _sourceFileMap[compact.cf]) {
-    state.selectedClothFirst = _sourceFileMap[compact.cf];
-  }
-
-  // Restore language
-  if (compact.l) {
+  // The link's language is only for a reader who hasn't picked one
+  if (!localStorage.getItem('avatar-lang') && ['th', 'en'].includes(compact.l)) {
     lang = compact.l;
     localStorage.setItem('avatar-lang', lang);
   }
@@ -963,7 +1182,7 @@ function showToast(msg, action, duration) {
   if (action) {
     var btn = document.createElement('button');
     btn.className = 'btn-secondary';
-    btn.style.cssText = 'margin-left:12px;padding:5px 12px;font-size:.8rem';
+    btn.style.cssText = 'padding:5px 12px;font-size:.8rem';
     btn.textContent = action.label;
     btn.onclick = function() { toast.remove(); if (_shareToast === toast) _shareToast = null; action.onClick(); };
     toast.appendChild(btn);
@@ -1034,6 +1253,7 @@ function openShareModal() {
 
   notesInput.addEventListener('input', function() {
     state.customerNotes = this.value;
+    refreshSummary();
     clearTimeout(debounceTimer);
     debounceTimer = setTimeout(updateUrl, LIMITS.shareDebounce);
   });
@@ -1055,46 +1275,52 @@ function closeShareModal() {
   _shareReturnFocus = null;
 }
 
-function getShareUrl() {
+function getShareUrl(compact) {
   var path = window.location.pathname;
   if (path.slice(-1) === '/') path += 'index.html';
-  return window.location.origin + path + '#' + encodeStateToHash();
+  return window.location.origin + path + '#' + encodeCompact(compact || compactState());
 }
 
-function copyShareUrl() {
-  // Sync notes to state before encoding (bypasses debounce)
-  var notesInput = document.getElementById('shareNotesInput');
-  if (notesInput) state.customerNotes = notesInput.value;
-  var url = getShareUrl();
-  var input = document.getElementById('shareUrlInput');
-  if (!input) return;
-  input.value = url;
-  input.select();
-  navigator.clipboard.writeText(url).then(function() {
-    showToast(t('textCopied') || 'Copied!');
+// Copies and says how it went; in-app browsers often refuse the clipboard API. Resolves true when copied.
+function copyText(text) {
+  var tried = navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject();
+  return tried.then(function() { return true; }, function() {
+    var back = document.activeElement, ta = document.createElement('textarea'), ok = false;
+    ta.value = text;
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, text.length);  // select() alone isn't enough on some iPhones
+    try { ok = document.execCommand('copy'); } catch(e) {}
+    ta.remove();
+    if (back) back.focus({ preventScroll: true });
+    return ok;
+  }).then(function(ok) {
+    showToast(t(ok ? 'copied' : 'copyFailed'), null, ok ? 0 : 6000);
+    return ok;
   });
+}
+
+// The address box is refilled first: it trails the notes field by the typing delay.
+function copyShareUrl() {
+  var input = document.getElementById('shareUrlInput');
+  input.value = getShareUrl();
+  input.select();
+  copyText(input.value);
 }
 
 function copyShareAll() {
-  // Sync notes to state before encoding (bypasses debounce)
-  var notesInput = document.getElementById('shareNotesInput');
-  if (notesInput) state.customerNotes = notesInput.value;
-  var url = getShareUrl();
-  var input = document.getElementById('shareUrlInput');
-  if (!input) return;
-  input.value = url;
-  var text = url;
-  if (notesInput && notesInput.value.trim()) {
-    text += '\n\n' + t('shareNotes') + ':\n' + notesInput.value.trim();
-  }
-  navigator.clipboard.writeText(text).then(function() {
-    showToast(t('textCopied') || 'Copied!');
-  });
-  closeShareModal();
+  var notes = state.customerNotes.trim(), text = getShareUrl();
+  document.getElementById('shareUrlInput').value = text;
+  if (notes) text += '\n\n' + t('notes') + ':\n' + notes;
+  copyText(text).then(function(ok) { if (ok) closeShareModal(); });
 }
 
 // --- Render ---
+history.scrollRestoration = 'manual';  // the browser would jump before the page it belongs to is drawn
+var _shownPage = null, _scrollAt = {};
 function render() {
+  if (_shownPage) _scrollAt[_shownPage] = window.scrollY;
   document.documentElement.lang = lang;
   document.title = t('appTitle');
   hideHoverPreview();
@@ -1120,8 +1346,18 @@ function render() {
   app.appendChild(main);
   saveProgress();
   if (dataReady) syncHistory();
+  sizeHeader();
+  showActiveTab();
+  window.scrollTo(0, _shownPage && PAGE_DEPTH[state.page] <= PAGE_DEPTH[_shownPage] ? _scrollAt[state.page] || 0 : 0);
+  _shownPage = state.page;
   sizeInspector();
 }
+
+// The tab row sticks right below the header, which wraps on narrow screens.
+function sizeHeader() {
+  document.documentElement.style.setProperty('--header-h', document.querySelector('.header').offsetHeight + 'px');
+}
+window.addEventListener('resize', sizeHeader);
 
 function sizeInspector() {
   const insp = document.querySelector('.customize-inspector');
@@ -1231,11 +1467,11 @@ function showHoverPreview(item, evt) {
   var img = hoverPreview.querySelector('img');
   img.src = imgSrc(item.preview);
   var tagsDiv = hoverPreview.querySelector('.hover-tags');
-  var tags = item.autoTags || [];
+  var tags = tagLabels(item);
   if (tags.length > 0) {
     tagsDiv.style.display = 'flex';
     tagsDiv.innerHTML = tags.map(function(t) {
-      return '<span class="hover-tag">' + t.replace(/_/g, ' ') + '</span>';
+      return '<span class="hover-tag">' + escapeHTML(t) + '</span>';
     }).join('');
   } else {
     tagsDiv.style.display = 'none';
@@ -1282,13 +1518,13 @@ function openQuickLook(item) {
     qlOverlay.addEventListener('keydown', trapDialogFocus);
     document.body.appendChild(qlOverlay);
   }
-  var tags = item.autoTags || [];
+  var tags = tagLabels(item);
   var name = item.name ? String(item.name) : '';
   qlOverlay.innerHTML =
     '<div class="ql-sheet" role="dialog" aria-modal="true"' + (name ? ' aria-labelledby="quickLookTitle"' : '') + '>' +
       '<img src="' + imgSrc(item.preview) + '" alt="">' +
       (name ? '<div class="ql-name" id="quickLookTitle">' + escapeHTML(name) + '</div>' : '') +
-      (tags.length ? '<div class="ql-tags">' + tags.map(function(x){return '<span class="ql-tag">' + escapeHTML(x.replace(/_/g,' ')) + '</span>';}).join('') + '</div>' : '') +
+      (tags.length ? '<div class="ql-tags">' + tags.map(function(x){return '<span class="ql-tag">' + escapeHTML(x) + '</span>';}).join('') + '</div>' : '') +
       '<button class="ql-close" type="button">' + t('quickLookClose') + '</button>' +
     '</div>';
   var sheet = qlOverlay.querySelector('.ql-sheet');
@@ -1441,6 +1677,7 @@ function renderLanding(main) {
         </div>
         <div class="page-eyebrow">${lang==='th' ? 'เลือกวิธีเริ่มต้น' : 'Choose how to start'}</div>
         <div class="landing-options">
+          <button class="landing-card" type="button" id="landingContinue" style="display:none" onclick="state.page='customize';render()"></button>
           <button class="landing-card" type="button" onclick="startPathA()">
             <span class="route-index" aria-hidden="true">01</span>
             <span class="route-body">
@@ -1459,6 +1696,7 @@ function renderLanding(main) {
             <span class="route-thumbs" id="routeThumbsB" aria-hidden="true">${thumbs}</span>
             <span class="route-marker" aria-hidden="true">${lang==='th' ? 'เปิด' : 'Open'}</span>
           </button>
+          <button class="landing-card" type="button" id="landingPrevious" style="display:none" onclick="swapBuild()"></button>
         </div>
       </div>
       <div class="hero-wall" aria-hidden="true">${wall}</div>
@@ -1472,8 +1710,21 @@ function renderLanding(main) {
   if (dataReady) fillLanding(main);
 }
 
+// Landing button for a build the customer already started: its avatar and number of items.
+function fillBuildButton(btn, title, compact) {
+  const av = compact && avatarList().find(a => a.id === compact.a);
+  if (!av) return;
+  const n = ['h', 'c', 't', 'x', 'r'].reduce((sum, k) => sum + (compact[k] || []).length, 0);
+  btn.innerHTML = '<span class="route-body"><span class="landing-title"></span><span class="landing-copy"></span></span>';
+  btn.querySelector('.landing-title').textContent = title;
+  btn.querySelector('.landing-copy').textContent = av.name + ' · ' + n + ' ' + t('pieces');
+  btn.style.display = '';
+}
+
 // Real counts and art; boot() also calls this in place when data.js lands after the first paint.
 function fillLanding(main) {
+  fillBuildButton(main.querySelector('#landingContinue'), t('continueBuild'), state.selectedAvatar && compactState());
+  fillBuildButton(main.querySelector('#landingPrevious'), t('previousBuild'), _prevBuild && decodeBuild(_prevBuild));
   const all = Object.values(AVATAR_DATA.avatars);
   const counts = [avatarList().length, all.reduce((n, a) => n + (a.clothes || []).length, 0), (AVATAR_DATA.hairs || []).length];
   main.querySelectorAll('.hero-stat b').forEach((b, i) => { b.textContent = counts[i].toLocaleString('en-US'); });
@@ -1524,6 +1775,7 @@ function addedLabel(seconds) {
 
 // Shareable page (Discord link /new/ -> ?new): changelog of every item, one block per day
 // (newest first) split by type; more days load as the reader nears the bottom.
+var _newDaysShown = 0;
 function renderNewArrivals(main) {
   currentMain = main;
   const pools = newArrivalPools(), types = Object.keys(pools);
@@ -1532,7 +1784,7 @@ function renderNewArrivals(main) {
     const day = new Date((n.item.dateAdded || 0) * 1000).toDateString();
     (days.get(day) || days.set(day, []).get(day)).push(n);
   });
-  const queue = [...days.values()];
+  const queue = [...days.values()], total = queue.length;
   main.innerHTML = `
     <button class="btn-back" onclick="state.page='landing';render()">← ${t('back')}</button>
     <div class="page-title">${t('newArrivals')}</div>
@@ -1554,8 +1806,10 @@ function renderNewArrivals(main) {
         shown += list.length;
       }
     }
+    _newDaysShown = Math.max(_newDaysShown, total - queue.length);
   };
-  loadMore();
+  // Coming back: as many days as before, so the reader's place still exists
+  do loadMore(); while (queue.length && total - queue.length < _newDaysShown);
   // Re-observing after each batch re-checks the sentinel, so a short batch on a tall screen keeps filling.
   const io = new IntersectionObserver(entries => {
     if (!more.isConnected || !queue.length) return io.disconnect();
@@ -1575,12 +1829,17 @@ function openNewArrival(n) {
 }
 
 function startPathA() { state.page = 'pathA'; state.selectedClothFirst = null; render(); }
-function startPathB() { state.page = 'pathB'; state.selectedClothFirst = null; render(); }
+function startPathB() { clearTagFilter('pathB'); state.page = 'pathB'; state.selectedClothFirst = null; render(); }
+function clearTagFilter(tab) { state.tagFilters[tab] = new Set(); state.tagSearches[tab] = ''; }
 function pickAvatar(id, cloth) {
+  var kept = false;
   if (id !== state.selectedAvatar) {  // the same avatar again (Back, then its card) keeps the build
-    state.selections = { hairs: [], textures: [], clothes: [], accessories: [], props: [], eyeColorLeft: '#000000', eyeColorRight: '#000000' };
-    state.tagFilters = {};
-    state.tagSearches = {};
+    kept = keepBuild();
+    state.selections = emptySelections();
+    state.customerNotes = '';
+    state.tagFilters = { pathB: _tf('pathB') };  // the outfit gallery's own filter: Back returns to it
+    state.tagSearches = { pathB: _ts('pathB') };
+    customQuery = '';
   }
   state.selectedAvatar = id;
   state.selectedClothFirst = cloth || null;
@@ -1590,6 +1849,7 @@ function pickAvatar(id, cloth) {
   }
   state.page = 'customize';
   render();
+  if (kept) showToast(t('buildKept'), { label: t('undo'), onClick: swapBuild }, 6000);
 }
 
 // --- Path A: Avatar Grid ---
@@ -1624,14 +1884,18 @@ function renderPathA(main) {
 function renderPathAList() {
   const grid = (currentMain || document).querySelector('#avatarGrid');
   if (!grid) return;
+  hideHoverPreview();
   grid.innerHTML = '';
 
   let avatars = avatarList();
 
   // Filter
   if (pathAFilter.search) {
-    const q = pathAFilter.search.toLowerCase();
-    avatars = avatars.filter(a => a.name.toLowerCase().includes(q));
+    const words = foldName(pathAFilter.search).split(/\s+/);
+    avatars = avatars.filter(a => {
+      const names = foldName([a.name, a.aka, AVATAR_TH[a.name]].join(' '));
+      return words.every(w => names.includes(w));
+    });
   }
   if (pathAFilter.gender === 'female') avatars = avatars.filter(a => a.gender === 'female');
   if (pathAFilter.gender === 'male') avatars = avatars.filter(a => a.gender === 'male');
@@ -1695,14 +1959,12 @@ let pathBFilter = { search: '', sort: 'trend' };
 
 function renderPathB(main) {
   currentMain = main;
-  state.tagFilters = {};
-  state.tagSearches = {};
   main.innerHTML = `
     <button class="btn-back" onclick="state.page='landing';render()">← ${t('back')}</button>
     <div class="page-eyebrow">${lang==='th' ? 'แคตตาล็อก' : 'Catalog'}</div>
     <div class="page-title">${t('pathBTitle')}</div>
     <div class="search-bar">
-      <input type="text" id="searchB" placeholder="${t('search')}" value="${escapeHTML(pathBFilter.search)}" oninput="pathBFilter.search=this.value;renderPathBList()">
+      <input type="text" id="searchB" placeholder="${t('searchItems')}" value="${escapeHTML(pathBFilter.search)}" oninput="pathBFilter.search=this.value;later(renderPathBList)">
       <select id="sortB" onchange="pathBFilter.sort=this.value;renderPathBList()">
         <option value="date" ${pathBFilter.sort==='date'?'selected':''}>${lang==='th'?'ล่าสุด':'Latest'}</option>
         <option value="alpha" ${pathBFilter.sort==='alpha'?'selected':''}>A-Z</option>
@@ -1718,6 +1980,7 @@ function renderPathB(main) {
 function renderPathBList() {
   const grid = (currentMain || document).querySelector('#clothGrid');
   if (!grid) return;
+  hideHoverPreview();
   var scrollY = window.scrollY;
   grid.innerHTML = '';
 
@@ -1730,11 +1993,6 @@ function renderPathBList() {
   if (!sets) { grid.innerHTML = '<p>No clothes found</p>'; return; }
 
   let clothes = [...sets.clothes];
-
-  if (pathBFilter.search) {
-    const q = pathBFilter.search.toLowerCase();
-    clothes = clothes.filter(c => c.name.toLowerCase().includes(q));
-  }
 
   // Tag filter (AND logic)
   var pathBTags = _tf('pathB');
@@ -1756,9 +2014,10 @@ function renderPathBList() {
   } else {
     clothes.sort(function(a,b) { return (b.dateAdded || 0) - (a.dateAdded || 0); });
   }
+  clothes = searchItems(clothes, pathBFilter.search, outfitSearchState.active);
 
   for (const c of clothes) {
-    const compat = c.compatibleAvatars.length;
+    const compat = c.compatibleAvatars.filter(avatarById).length;  // some fit avatars that aren't on the site
     const badges = [];
     if (compat === 0) badges.push({text: t('unknownCompat'), cls: 'badge-unknown'});
     else badges.push({text: `${compat} ${t('avatar').toLowerCase()}`, cls: 'badge-rec'});
@@ -1775,7 +2034,8 @@ function renderPathBList() {
   if (clothes.length === 0) {
     renderEmptyState(grid, !!(pathBFilter.search || _tf('pathB').size), function() {
       pathBFilter.search = '';
-      renderPathB(currentMain);  // resets tag filters wholesale
+      clearTagFilter('pathB');
+      renderPathB(currentMain);
     });
   }
 
@@ -1844,6 +2104,7 @@ function renderPathBCompat(main) {
 // --- Customize Hub ---
 let customTab = 'hairs';
 let customSort = 'trend';
+let customQuery = '';  // search text, kept while the page is redrawn
 let hideUnknownCompat = true;
 // --- Hair photo search (homelab service, feature-gated on health) ---
 const HAIR_SEARCH_API = 'https://homelab.tailf7e6b7.ts.net';
@@ -2134,10 +2395,6 @@ function renderCustomize(main) {
   const av = avatarById(state.selectedAvatar);
   if (!av) { state.page = 'landing'; render(); return; }
 
-  const pc = pieceCount();
-  const over = isOverLimit();
-  const clipConflict = hasHairClipConflict();
-
   main.innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:12px">
       <div class="page-title" style="margin:0;display:flex;align-items:center;gap:12px">
@@ -2154,11 +2411,11 @@ function renderCustomize(main) {
     <div class="customize-inspector">
     <div class="page-eyebrow">${lang==='th' ? 'ปรับแต่ง' : 'Build'}</div>
     <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px">
-      <span class="counter ${over?'warn':'ok'}">${t('pieceCount')}: ${pc}/8</span>
+      <span class="counter"></span>
       <span class="price-est" id="priceEst"></span>
-      ${over ? `<span style="color:var(--red);font-size:.85rem">${t('maxWarning')}</span>` : ''}
     </div>
-    ${clipConflict ? `<div class="warning"><strong>!</strong> ${t('hairClipWarning')}</div>` : ''}
+    <div class="warning" id="overWarn" hidden><strong>!</strong> ${t('maxWarning')}</div>
+    <div class="warning" id="clipWarn" hidden><strong>!</strong> ${t('hairClipWarning')}</div>
 
     <button class="adv-toggle" type="button" id="advToggle" onclick="toggleAdvancedOptions()">${t('moreOptions')} <span id="advCaret">▾</span></button>
     <div id="advOptions" class="${isTouchDevice ? 'collapsed' : ''}">
@@ -2186,8 +2443,8 @@ function renderCustomize(main) {
     <div class="opt-row">
       <span class="opt-label">DPS (18+)</span>
       <div class="opt-ctl">
-        <label><input type="number" id="optDPSHole" class="opt-num" value="${state.selections.optDPSHole || 0}" min="0" max="5" onchange="state.selections.optDPSHole=parseInt(this.value)||0;renderSelectedStrip()"> ${lang==='th' ? 'รู' : 'holes'} <span class="opt-price">+${PRICING.dpsHole}</span></label>
-        <label><input type="number" id="optDPSRod" class="opt-num" value="${state.selections.optDPSRod || 0}" min="0" max="5" onchange="state.selections.optDPSRod=parseInt(this.value)||0;renderSelectedStrip()"> ${lang==='th' ? 'แท่ง' : 'rods'} <span class="opt-price">+${PRICING.dpsRod}</span></label>
+        <label><input type="number" id="optDPSHole" class="opt-num" value="${state.selections.optDPSHole || 0}" min="0" max="5" oninput="setDps('optDPSHole',this)"> ${lang==='th' ? 'รู' : 'holes'} <span class="opt-price">+${PRICING.dpsHole}</span></label>
+        <label><input type="number" id="optDPSRod" class="opt-num" value="${state.selections.optDPSRod || 0}" min="0" max="5" oninput="setDps('optDPSRod',this)"> ${lang==='th' ? 'แท่ง' : 'rods'} <span class="opt-price">+${PRICING.dpsRod}</span></label>
       </div>
     </div>
     </div>
@@ -2197,20 +2454,16 @@ function renderCustomize(main) {
     </div>
     <div class="customize-library">
 
-    <div class="tabs" style="align-items:center">
+    <div class="tabs">
       <button class="tab ${customTab==='hairs'?'active':''}" onclick="switchTab('hairs')">${t('hair')} <span class="count">${state.selections.hairs.length}</span><span class="opt-price">+${PRICING.hair}</span></button>
       <button class="tab ${customTab==='textures'?'active':''}" onclick="switchTab('textures')">${t('textures')} <span class="count">${state.selections.textures.length}</span><span class="opt-price">+${PRICING.texture}</span></button>
       <button class="tab ${customTab==='clothes'?'active':''}" onclick="switchTab('clothes')">${t('outfit')} <span class="count">${state.selections.clothes.length}</span><span class="opt-price">+${PRICING.cloth}</span></button>
       <button class="tab ${customTab==='accessories'?'active':''}" onclick="switchTab('accessories')">${t('accessories')} <span class="count">${state.selections.accessories.length}</span><span class="opt-price">+${PRICING.accessory}</span></button>
       <button class="tab ${customTab==='props'?'active':''}" onclick="switchTab('props')">${t('props')} <span class="count">${state.selections.props.length}</span><span class="opt-price">+${PRICING.gimmick}</span></button>
-      <label style="display:flex;align-items:center;gap:4px;font-size:.75rem;cursor:pointer;color:var(--text2);margin-left:auto">
-        <input type="checkbox" id="hideUnknown" ${hideUnknownCompat?'checked':''} onchange="hideUnknownCompat=this.checked;renderCustomTabList()">
-        ${t('hideUnknown')} <span id="hideUnknownCount"></span>
-      </label>
     </div>
 
     <div class="search-bar">
-      <input type="text" id="customSearch" placeholder="${t('search')}" oninput="renderCustomTabList()">
+      <input type="text" id="customSearch" placeholder="${t('searchItems')}" value="${escapeHTML(customQuery)}" oninput="customQuery=this.value;later(renderCustomTabList)">
       <select id="customSortSel" onchange="customSort=this.value;renderCustomTabList()">
         <option value="date" ${customSort==='date'?'selected':''}>${lang==='th'?'ล่าสุด':'Latest'}</option>
         <option value="alpha" ${customSort==='alpha'?'selected':''}>A-Z</option>
@@ -2219,12 +2472,16 @@ function renderCustomize(main) {
     </div>
 
     <div id="tagFilterArea" class="tag-filter-area"></div>
+    <label id="hideUnknownRow" style="display:none;align-items:center;gap:6px;font-size:.78rem;cursor:pointer;color:var(--text2);margin-bottom:12px">
+      <input type="checkbox" id="hideUnknown" ${hideUnknownCompat?'checked':''} onchange="hideUnknownCompat=this.checked;renderCustomTabList()">
+      ${t('hideUnknown')} <span id="hideUnknownCount"></span>
+    </label>
 
     <div class="card-grid" id="customGrid"></div>
     </div>
     </div>
     <div class="sticky-actions">
-      <div><span class="sa-count ${over?'over':''}">${t('pieceCount')}: ${pc}/8</span><span class="sa-price" id="saPrice"></span></div>
+      <div><span class="sa-count"></span><span class="sa-price" id="saPrice"></span></div>
       <button class="btn-primary" onclick="state.page='summary';render()">${t('summary')} &rarr;</button>
     </div>
   `;
@@ -2248,232 +2505,118 @@ function toggleAdvancedOptions() {
   if (caret) caret.textContent = box.classList.contains('collapsed') ? '▾' : '▴';
 }
 
+// Colour swatch with its code. The value is stored without a re-render, which would close the picker on phones.
+function colorInput(value, set) {
+  var box = document.createElement('span'), input = document.createElement('input'), hex = document.createElement('span');
+  box.className = 'cb-swatch';
+  hex.className = 'cb-hex';
+  hex.textContent = value.toUpperCase();
+  input.type = 'color';
+  input.value = value;
+  input.oninput = function() { set(this.value); hex.textContent = this.value.toUpperCase(); };
+  box.append(input, hex);
+  return box;
+}
+
+// Every colour starts as it is (cover picture, or the customer's existing avatar) and is ordered, shared and priced
+// only after its Change button.
 function renderColorBar() {
   var colorBar = (currentMain || document).querySelector('#colorBar');
   if (!colorBar) return;
   colorBar.innerHTML = '';
 
-  var isExisting = state.selections.isNewAvatar === false;
+  var sel = state.selections, th = lang === 'th', isExisting = sel.isNewAvatar === false, keepsHair = sel.keepBaseHair !== false;
+  var asIs = isExisting ? (th ? 'สีเดิม' : 'Existing') : (th ? 'เหมือนรูปปก' : 'As thumbnail');
 
-  // Base hair color
-  if (state.selections.keepBaseHair !== false) {
-    if (!state.selections.baseHairColors) state.selections.baseHairColors = ['#000000'];
-    if (state.selections.baseHairChanged === undefined) state.selections.baseHairChanged = false;
-    var bcolors = state.selections.baseHairColors;
-    var hairBase = document.createElement('div');
-    hairBase.className = 'cb-row';
-    hairBase.innerHTML = '<span class="cb-label">' + (lang==='th'?'สีผมตัวเบส':'Base hair color') + '</span>';
-    if (!state.selections.baseHairChanged) {
-      hairBase.innerHTML += '<span class="cb-state">' + (isExisting ? (lang==='th'?'สีเดิม':'Existing') : (lang==='th'?'เหมือนรูปปก':'As thumbnail')) + '</span>';
-      var hchg = document.createElement('button');
-      var hcost = isExisting ? (lang==='th'?'เปลี่ยน (' + PRICING.hairColorChange + ' บาท)':'Change (' + PRICING.hairColorChange + ' baht)') : (lang==='th'?'เปลี่ยน':'Change');
-      hchg.textContent = hcost;
-      hchg.className = 'mini-btn warn';
-      hchg.onclick = function() { state.selections.baseHairChanged = true; renderSelectedStrip(); };
-      hairBase.appendChild(hchg);
-    } else {
-      for (var bci = 0; bci < bcolors.length; bci++) {
-        var bcw = document.createElement('span');
-        bcw.className = 'cb-swatch';
-        var bi = document.createElement('input');
-        bi.type = 'color'; bi.value = bcolors[bci];
-        bi.onchange = (function(idx) { return function() { state.selections.baseHairColors[idx] = this.value; /* no re-render: keeps color picker open on mobile */ }; })(bci);
-        bcw.appendChild(bi);
-        if (bcolors.length > 1) {
-          var bx = document.createElement('button');
-          bx.textContent = 'x'; bx.className = 'x-btn';
-          bx.onclick = (function(idx) { return function() {
-            state.selections.baseHairColors.splice(idx, 1);
-            if (state.selections.baseHairColors.length === 0) state.selections.baseHairColors = ['#000000'];
-            renderSelectedStrip();
-          }; })(bci);
-          bcw.appendChild(bx);
-        }
-        hairBase.appendChild(bcw);
-      }
-      var badd = document.createElement('button');
-      badd.textContent = '+'; badd.title = lang==='th'?'เพิ่มสีสลับ':'Add toggle color';
-      badd.className = 'mini-btn accent sq';
-      badd.onclick = function() { state.selections.baseHairColors.push('#000000'); renderSelectedStrip(); };
-      hairBase.appendChild(badd);
-      if (isExisting) {
-        var hrev = document.createElement('button');
-        hrev.textContent = isExisting ? (lang==='th'?'สีเดิม':'Revert') : (lang==='th'?'รูปปก':'Thumbnail');
-        hrev.title = isExisting ? (lang==='th'?'กลับไปใช้สีเดิม':'Revert to existing color') : (lang==='th'?'กลับไปใช้สีตามรูปปก':'Revert to thumbnail color');
-        hrev.className = 'mini-btn';
-        hrev.onclick = function() { state.selections.baseHairChanged = false; state.selections.baseHairColors = ['#000000']; renderSelectedStrip(); };
-        hairBase.appendChild(hrev);
-      }
-      if (state.selections.hairs.length > 0) {
-        var ball = document.createElement('button');
-        ball.textContent = lang==='th'?'ใช้ทั้งหมด':'All'; ball.title = lang==='th'?'ใช้สีนี้กับทุกผม':'Apply to all hairs';
-        ball.className = 'mini-btn';
-        ball.onclick = applyBaseHairColorToAll;
-        hairBase.appendChild(ball);
-      }
-    }
-    colorBar.appendChild(hairBase);
+  function span(cls, text) {
+    var s = document.createElement('span');
+    s.className = cls;
+    s.textContent = text;
+    return s;
   }
-
-  // Eye colors
-  if (!state.selections.eyeColorLeft) state.selections.eyeColorLeft = '#000000';
-  if (!state.selections.eyeColorRight) state.selections.eyeColorRight = '#000000';
-  if (state.selections.eyeChanged === undefined) state.selections.eyeChanged = false;
-
-  function renderOneEye(side, colorVal, otherColorVal) {
-    var label = side === 'left' ? (lang==='th'?'สีตาซ้าย':'Left eye') : (lang==='th'?'สีตาขวา':'Right eye');
+  function row(label) {
     var div = document.createElement('div');
     div.className = 'cb-row';
-    div.innerHTML = '<span class="cb-label">' + label + '</span>';
-    if (!state.selections.eyeChanged) {
-      div.innerHTML += '<span class="cb-state">' + (isExisting ? (lang==='th'?'สีเดิม':'Existing') : (lang==='th'?'เหมือนรูปปก':'As thumbnail')) + '</span>';
-      if (side === 'left') {
-        var echg2 = document.createElement('button');
-        var eyeCost;
-        if (isExisting && state.selections.textures.length === 0) {
-          eyeCost = lang==='th'?'เปลี่ยน (' + PRICING.eyeColorChange + ' บาท)':'Change (' + PRICING.eyeColorChange + ' baht)';
-        } else if (isExisting && state.selections.textures.length > 0) {
-          eyeCost = lang==='th'?'เปลี่ยน (ฟรี)':'Change (free)';
-        } else {
-          eyeCost = lang==='th'?'เปลี่ยน':'Change';
-        }
-        echg2.textContent = eyeCost;
-        echg2.className = 'mini-btn ' + (isExisting && state.selections.textures.length > 0 ? 'ok' : 'warn');
-        echg2.onclick = function() { state.selections.eyeChanged = true; renderSelectedStrip(); };
-        div.appendChild(echg2);
-      }
-    } else {
-      var inp = document.createElement('input');
-      inp.type = 'color'; inp.value = colorVal;
-      inp.onchange = function() {
-        if (side === 'left') state.selections.eyeColorLeft = this.value;
-        else state.selections.eyeColorRight = this.value;
-        // No re-render: keeps color picker open on mobile
-      };
-      div.appendChild(inp);
-      var hexSpan = document.createElement('span');
-      hexSpan.className = 'cb-hex';
-      hexSpan.textContent = colorVal.toUpperCase();
-      div.appendChild(hexSpan);
-      var revertBtn = document.createElement('button');
-      revertBtn.textContent = isExisting ? (lang==='th'?'สีเดิม':'Revert') : (lang==='th'?'รูปปก':'Thumbnail');
-      revertBtn.title = lang==='th'?'กลับไปใช้สีเดิม':'Revert to existing color';
-      revertBtn.className = 'mini-btn';
-      revertBtn.onclick = function() { state.selections.eyeChanged = false; renderSelectedStrip(); };
-      div.appendChild(revertBtn);
-      if (side === 'left') {
-        var bothBtn = document.createElement('button');
-        bothBtn.textContent = lang==='th'?'ทั้งสองข้าง':'Both';
-        bothBtn.title = lang==='th'?'ใช้สีเดียวกันทั้งสองข้าง':'Apply to both eyes';
-        bothBtn.className = 'mini-btn';
-        bothBtn.onclick = function() { state.selections.eyeColorRight = state.selections.eyeColorLeft; renderSelectedStrip(); };
-        div.appendChild(bothBtn);
-      }
-    }
+    div.appendChild(span('cb-label', label));
+    colorBar.appendChild(div);
     return div;
   }
-
-  colorBar.appendChild(renderOneEye('left', state.selections.eyeColorLeft, state.selections.eyeColorRight));
-  colorBar.appendChild(renderOneEye('right', state.selections.eyeColorRight, state.selections.eyeColorLeft));
-
-  // Toggle note
-  var hasClothToggles = false;
-  for (var cti = 0; cti < state.selections.clothes.length; cti++) {
-    if ((state.selections.clothes[cti].toggles || []).length > 0) { hasClothToggles = true; break; }
+  function button(text, cls, onClick, title) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = text;
+    b.className = cls;
+    if (title) b.title = title;
+    b.onclick = function() { onClick(); renderSelectedStrip(); };
+    return b;
   }
-  if (hasClothToggles) {
+  function changeButton(price, onClick) {  // price: null = nothing to say about it, 0 = free
+    var cost = price === null ? '' : price ? ' (' + price + ' ' + t('baht') + ')' : (th ? ' (ฟรี)' : ' (free)');
+    return button((th ? 'เปลี่ยน' : 'Change') + cost, 'mini-btn ' + (price === 0 ? 'ok' : 'warn'), onClick);
+  }
+  function revertButton(onClick) {
+    return button(isExisting ? (th ? 'สีเดิม' : 'Revert') : (th ? 'รูปปก' : 'Thumbnail'), 'mini-btn', onClick,
+      isExisting ? (th ? 'กลับไปใช้สีเดิม' : 'Revert to existing color') : (th ? 'กลับไปใช้สีตามรูปปก' : 'Revert to thumbnail color'));
+  }
+  // Base hair and added hairs work the same; `set(null)` goes back to the hair's own colour.
+  function hairControls(box, colors, changed, set, others) {
+    if (!changed) {
+      box.append(span('cb-state', asIs), changeButton(isExisting ? PRICING.hairColorChange : null, function() { set(['#000000']); }));
+      return;
+    }
+    colors.forEach(function(c, i) {
+      var swatch = colorInput(c, function(v) { colors[i] = v; });
+      if (colors.length > 1) swatch.appendChild(button('x', 'x-btn', function() { colors.splice(i, 1); }));
+      box.appendChild(swatch);
+    });
+    box.append(
+      button('+', 'mini-btn accent sq', function() { colors.push('#000000'); }, (th ? 'เพิ่มสีสลับ' : 'Add toggle color') + ' (+' + PRICING.hairColorChange + ')'),
+      revertButton(function() { set(null); }));
+    if (others) box.appendChild(button(th ? 'ใช้ทั้งหมด' : 'All', 'mini-btn', function() { applyColorsToAll(colors); }, th ? 'ใช้สีนี้กับทุกผม' : 'Apply to all hairs'));
+  }
+
+  if (keepsHair) {
+    hairControls(row(th ? 'สีผมตัวเบส' : 'Base hair color'), sel.baseHairColors, sel.baseHairChanged, function(colors) {
+      sel.baseHairChanged = !!colors;
+      sel.baseHairColors = colors || ['#000000'];
+    }, sel.hairs.length > 0);
+  }
+
+  // One eye colour change covers both eyes, and is free with a texture
+  var eyePrice = !isExisting || sel.eyeColorLeft || sel.eyeColorRight ? null : sel.textures.length ? 0 : PRICING.eyeColorChange;
+  [['eyeColorLeft', th ? 'สีตาซ้าย' : 'Left eye'], ['eyeColorRight', th ? 'สีตาขวา' : 'Right eye']].forEach(function(eye) {
+    var key = eye[0], box = row(eye[1]);
+    if (!sel[key]) {
+      box.append(span('cb-state', asIs), changeButton(eyePrice, function() { sel[key] = '#000000'; }));
+      return;
+    }
+    box.append(colorInput(sel[key], function(v) { sel[key] = v; }), revertButton(function() { sel[key] = ''; }));
+    if (key === 'eyeColorLeft') box.appendChild(button(th ? 'ทั้งสองข้าง' : 'Both', 'mini-btn', function() { sel.eyeColorRight = sel.eyeColorLeft; }, th ? 'ใช้สีเดียวกันทั้งสองข้าง' : 'Apply to both eyes'));
+  });
+
+  if (sel.clothes.some(function(c) { return (c.toggles || []).length; })) {
     var togNote = document.createElement('div');
     togNote.className = 'cb-hint';
-    togNote.textContent = lang==='th' ? '* ของบนหัว (หมวก หูฟัง หูแมว ฯลฯ) ทำปุ่มเปิดปิดให้ฟรีอยู่แล้ว ไม่ต้องเพิ่มในช่องปุ่ม' : '* Head items (hats, headphones, cat ears, etc.) already get free toggles - no need to add them';
+    togNote.textContent = th ? '* ของบนหัว (หมวก หูฟัง หูแมว ฯลฯ) ทำปุ่มเปิดปิดให้ฟรีอยู่แล้ว ไม่ต้องเพิ่มในช่องปุ่ม' : '* Head items (hats, headphones, cat ears, etc.) already get free toggles - no need to add them';
     colorBar.appendChild(togNote);
   }
 
-  // Hair item colors
-  var hairItems = state.selections.hairs;
-  if (hairItems.length > 0) {
-    var hairDiv = document.createElement('div');
-    hairDiv.className = 'cb-row';
-    hairDiv.innerHTML = '<span class="cb-label">' + (lang==='th'?'สีผม':'Hair colors') + '</span>';
-    // Multi-color hint
-    var hasMultiColor = false;
-    for (var hi2 = 0; hi2 < hairItems.length; hi2++) {
-      if ((hairItems[hi2].colors || []).length > 1) { hasMultiColor = true; break; }
+  if (sel.hairs.length) {
+    var hairDiv = row(th ? 'สีผม' : 'Hair colors');
+    if (sel.hairs.some(function(h) { return h.colors.length > 1; })) {
+      hairDiv.appendChild(span('cb-note', '\u21BB ' + (th ? 'สีสลับ: เปลี่ยนสีตามลำดับเมื่อกด Toggle' : 'Color toggle')));
     }
-    if (hasMultiColor) {
-      hairDiv.innerHTML += '<span class="cb-note">&#8635; ' + (lang==='th'?'สีสลับ: เปลี่ยนสีตามลำดับเมื่อกด Toggle':'Color toggle') + '</span>';
-    }
-    colorBar.appendChild(hairDiv);
-    for (var hi = 0; hi < hairItems.length; hi++) {
-      var hitem = hairItems[hi];
-      if (hitem.hairChanged === undefined) hitem.hairChanged = false;
-      if (!hitem.colors) hitem.colors = hitem.color ? [hitem.color] : (isExisting ? [] : ['#000000']);
-      var colors = hitem.colors;
-      var wrapper = document.createElement('span');
-      wrapper.className = 'cb-hair';
-      var nameSpan = document.createElement('span');
-      nameSpan.className = 'cb-hair-name';
-      nameSpan.textContent = hitem.name.length > 18 ? hitem.name.slice(0,16) + '..' : hitem.name;
-      nameSpan.title = hitem.name;
-      wrapper.appendChild(nameSpan);
-      if (isExisting && !hitem.hairChanged) {
-        var hstat = document.createElement('span');
-        hstat.className = 'cb-state';
-        hstat.textContent = lang==='th'?'สีเดิม':'Existing';
-        wrapper.appendChild(hstat);
-        var hchg2 = document.createElement('button');
-        hchg2.textContent = lang==='th'?'เปลี่ยน':'Change';
-        hchg2.className = 'mini-btn accent';
-        hchg2.onclick = (function(hIdx) { return function() {
-          state.selections.hairs[hIdx].hairChanged = true;
-          state.selections.hairs[hIdx].colors = ['#000000'];
-          renderSelectedStrip();
-        }; })(hi);
-        wrapper.appendChild(hchg2);
-      } else {
-        for (var ci = 0; ci < colors.length; ci++) {
-          var cw = document.createElement('span');
-          cw.className = 'cb-swatch';
-          var inp = document.createElement('input');
-          inp.type = 'color'; inp.value = colors[ci];
-          inp.onchange = (function(hIdx, cIdx) { return function() { setHairColor(hIdx, cIdx, this.value); }; })(hi, ci);
-          cw.appendChild(inp);
-          if (colors.length > 1) {
-            var rmv = document.createElement('button');
-            rmv.textContent = 'x';
-            rmv.className = 'x-btn';
-            rmv.onclick = (function(hIdx, cIdx) { return function() { removeHairColor(hIdx, cIdx); }; })(hi, ci);
-            cw.appendChild(rmv);
-          }
-          wrapper.appendChild(cw);
-        }
-        var addBtn = document.createElement('button');
-        addBtn.textContent = '+'; addBtn.title = lang==='th'?'เพิ่มสีสลับ':'Add toggle color';
-        addBtn.className = 'mini-btn accent sq';
-        addBtn.onclick = (function(hIdx) { return function() { addHairColor(hIdx); }; })(hi);
-        wrapper.appendChild(addBtn);
-        if (isExisting) {
-          var hrev2 = document.createElement('button');
-          hrev2.textContent = lang==='th'?'สีเดิม':'Revert';
-          hrev2.className = 'mini-btn';
-          hrev2.onclick = (function(hIdx) { return function() {
-            state.selections.hairs[hIdx].hairChanged = false;
-            state.selections.hairs[hIdx].colors = [];
-            renderSelectedStrip();
-          }; })(hi);
-          wrapper.appendChild(hrev2);
-        }
-      }
-      if (hairItems.length >= 1) {
-        var allBtn = document.createElement('button');
-        allBtn.textContent = lang==='th'?'ใช้ทั้งหมด':'All'; allBtn.title = lang==='th'?'ใช้สีนี้กับทุกผม':'Apply to all hairs';
-        allBtn.className = 'mini-btn';
-        allBtn.onclick = (function(hIdx) { return function() { applyColorsToAll(hIdx); }; })(hi);
-        wrapper.appendChild(allBtn);
-      }
-      hairDiv.appendChild(wrapper);
-    }
+    sel.hairs.forEach(function(hair) {
+      var box = span('cb-hair', ''), name = span('cb-hair-name', hair.name);
+      name.title = hair.name;
+      box.appendChild(name);
+      hairControls(box, hair.colors, hair.hairChanged, function(colors) {
+        hair.hairChanged = !!colors;
+        hair.colors = colors || [];
+      }, sel.hairs.length > 1 || keepsHair);
+      hairDiv.appendChild(box);
+    });
   }
-
 }
 
 function updateOrderTypeButtons() {
@@ -2483,13 +2626,13 @@ function updateOrderTypeButtons() {
   var isNew = state.selections.isNewAvatar !== false;
   newBtn.classList.toggle('active-new', isNew);
   addBtn.classList.toggle('active-add', !isNew);
-  renderColorBar();
   renderSelectedStrip();
 }
 
 function renderSelectedStrip() {
   const strip = (currentMain || document).querySelector('#selectedStrip');
   if (!strip) return;
+  hideHoverPreview();  // its row may be the one that goes away
   strip.innerHTML = '';
 
   const allItems = [
@@ -2504,14 +2647,16 @@ function renderSelectedStrip() {
   var pc = pieceCount();
   var counterEl = (currentMain || document).querySelector('.counter');
   if (counterEl) {
-    counterEl.textContent = t('pieceCount') + ': ' + pc + '/8';
-    counterEl.className = 'counter ' + (pc > 8 ? 'warn' : 'ok');
+    counterEl.textContent = t('pieceCount') + ': ' + pc + '/' + LIMITS.maxPieces;
+    counterEl.className = 'counter ' + (isOverLimit() ? 'warn' : 'ok');
   }
   var saCount = (currentMain || document).querySelector('.sa-count');
   if (saCount) {
     saCount.textContent = t('pieceCount') + ': ' + pc + '/' + LIMITS.maxPieces;
-    saCount.classList.toggle('over', pc > LIMITS.maxPieces);
+    saCount.classList.toggle('over', isOverLimit());
   }
+  (currentMain || document).querySelector('#overWarn').hidden = !isOverLimit();
+  (currentMain || document).querySelector('#clipWarn').hidden = !hasHairClipConflict();
   var priceText = t('estTotal').replace('{n}', calculatePrice().total);
   (currentMain || document).querySelectorAll('#priceEst, #saPrice').forEach(function(el) { el.textContent = priceText; });
   var tabs = (currentMain || document).querySelectorAll('.tab .count');
@@ -2521,15 +2666,6 @@ function renderSelectedStrip() {
     tabs[2].textContent = state.selections.clothes.length;
     tabs[3].textContent = state.selections.accessories.length;
     tabs[4].textContent = state.selections.props.length;
-  }
-  var warnEl = (currentMain || document).querySelector('.warning');
-  if (!warnEl && pc > LIMITS.maxPieces) {
-    warnEl = document.createElement('div');
-    warnEl.className = 'warning';
-    warnEl.innerHTML = '<strong>!</strong> ' + t('maxWarning');
-    if (counterEl) counterEl.parentElement.appendChild(warnEl);
-  } else if (warnEl && pc <= 8) {
-    warnEl.parentElement.removeChild(warnEl);
   }
 
   if (allItems.length === 0) {
@@ -2574,14 +2710,16 @@ function renderSelectedStrip() {
         var tgSpan = document.createElement('span');
         tgSpan.className = 'tog-tag';
         tgSpan.title = togs[tgi];
-        tgSpan.textContent = togs[tgi];
+        var tgName = document.createElement('span');
+        tgName.textContent = togs[tgi];
+        tgSpan.appendChild(tgName);
         var tgX = document.createElement('button');
         tgX.textContent = 'x';
         tgX.className = 'x-btn';
         tgX.onclick = (function(it, idx) {
           return function(e) { e.stopPropagation();
             if (it.toggles) it.toggles.splice(idx, 1);
-            renderCustomTabList(); renderSelectedStrip();
+            renderSelectedStrip();
           };
         })(item, tgi);
         tgSpan.appendChild(tgX);
@@ -2606,7 +2744,7 @@ function renderSelectedStrip() {
       return function() {
         var idx = state.selections[cat].indexOf(it);
         if (idx >= 0) state.selections[cat].splice(idx, 1);
-        renderCustomTabList();
+        markSelectedCards();
         renderSelectedStrip();
       };
     })(item._cat, item);
@@ -2617,29 +2755,6 @@ function renderSelectedStrip() {
   renderColorBar();
 }
 
-function setHairColor(hairIdx, colorIdx, color) {
-  if (!state.selections.hairs[hairIdx].colors) state.selections.hairs[hairIdx].colors = ['#000000'];
-  state.selections.hairs[hairIdx].colors[colorIdx] = color;
-  state.selections.hairs[hairIdx].hairChanged = true;  // only changed colours are saved, shared and priced
-  // Don't re-render: destroys the color input on mobile, dismissing picker
-}
-
-function addHairColor(hairIdx) {
-  if (!state.selections.hairs[hairIdx].colors) state.selections.hairs[hairIdx].colors = ['#000000'];
-  state.selections.hairs[hairIdx].colors.push('#000000');
-  state.selections.hairs[hairIdx].hairChanged = true;
-  renderSelectedStrip();
-}
-
-function removeHairColor(hairIdx, colorIdx) {
-  state.selections.hairs[hairIdx].colors.splice(colorIdx, 1);
-  state.selections.hairs[hairIdx].hairChanged = true;
-  if (state.selections.hairs[hairIdx].colors.length === 0) {
-    state.selections.hairs[hairIdx].colors = ['#000000'];
-  }
-  renderSelectedStrip();
-}
-
 function showToggleDialog(item) {
   if (!item.toggles) item.toggles = [];
   var input = prompt(
@@ -2648,7 +2763,6 @@ function showToggleDialog(item) {
   );
   if (input !== null && input.trim() !== '') {
     item.toggles.push(input.trim());
-    renderCustomTabList();
     renderSelectedStrip();
   }
 }
@@ -2665,38 +2779,34 @@ function showNoteDialog(item) {
     } else {
       item.note = note.trim();
     }
-    renderCustomTabList();
     renderSelectedStrip();
   }
 }
 
-function applyBaseHairColorToAll() {
-  var colors = (state.selections.baseHairColors || ['#000000']).slice();
-  for (var i = 0; i < state.selections.hairs.length; i++) {
-    state.selections.hairs[i].colors = colors.slice();
-    state.selections.hairs[i].hairChanged = true;
-  }
-  renderSelectedStrip();
-}
-
-function applyColorsToAll(idx) {
-  var colors = (state.selections.hairs[idx].colors || ['#000000']).slice();
-  for (var i = 0; i < state.selections.hairs.length; i++) {
-    state.selections.hairs[i].colors = colors.slice();
-    state.selections.hairs[i].hairChanged = true;
-  }
-  state.selections.baseHairColors = colors.slice();
-  renderSelectedStrip();
+function applyColorsToAll(colors) {
+  var sel = state.selections;
+  sel.hairs.forEach(function(h) { h.colors = colors.slice(); h.hairChanged = true; });
+  if (sel.keepBaseHair !== false) { sel.baseHairColors = colors.slice(); sel.baseHairChanged = true; }
 }
 
 function switchTab(tab) {
   customTab = tab;
-  var searchEl = (currentMain || document).querySelector('#customSearch');
-  if (searchEl) searchEl.value = '';
+  customQuery = '';
+  document.querySelector('#customSearch').value = '';
   renderCustomTabList();
   // Update tab buttons
   document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
   document.querySelector(`.tab:nth-child(${['hairs','textures','clothes','accessories','props'].indexOf(tab)+1})`)?.classList.add('active');
+  showActiveTab();
+  // The new list starts at its top, right below the stuck tab row
+  const top = document.querySelector('.customize-library').getBoundingClientRect().top + window.scrollY - document.querySelector('.header').offsetHeight;
+  if (window.scrollY > top) window.scrollTo(0, top);
+}
+
+// Five tabs don't fit a phone: the row scrolls sideways, with the open tab in view.
+function showActiveTab() {
+  const row = document.querySelector('.tabs'), tab = row && row.querySelector('.tab.active');
+  if (tab) row.scrollLeft = tab.offsetLeft - (row.clientWidth - tab.offsetWidth) / 2;
 }
 
 function goBackFromCustomize() {
@@ -2715,40 +2825,7 @@ function buildTagIndex(tab) {
   // (i.e. "how many items would match if I also add this tag?").
   // Tags that exist in the full set but have 0 in the filtered set are still
   // included so they appear during search.
-  var items = [];
-  switch (tab) {
-    case 'hairs': items = AVATAR_DATA.hairs || []; break;
-    case 'textures':
-      if (state.selectedAvatar) {
-        items = (avatarById(state.selectedAvatar)?.textures || []).slice();
-        var setsTex = avatarById('Sets')?.textures || [];
-        for (var ti = 0; ti < setsTex.length; ti++) {
-          var st = setsTex[ti];
-          var compat = st.compatibleAvatars || [];
-          if (compat.length > 0 && compat.indexOf(state.selectedAvatar) >= 0) items.push(st);
-        }
-      }
-      break;
-    case 'clothes':
-      if (state.selectedAvatar) items = clothesForAvatar(state.selectedAvatar);
-      break;
-    case 'accessories':
-    case 'props':  // gimmicks: same rule as accessories, no list = every avatar
-      items = (AVATAR_DATA[tab] || []).slice();
-      if (state.selectedAvatar) {
-        var avId2 = state.selectedAvatar;
-        items = items.filter(function(acc) {
-          var compat = acc.compatibleAvatars;
-          if (!compat || compat.length === 0) return true;
-          return compat.indexOf(avId2) >= 0;
-        });
-      }
-      break;
-    case 'pathB':
-      var setsB = avatarById('Sets');
-      if (setsB) items = setsB.clothes || [];
-      break;
-  }
+  var items = itemsForTab(tab);
 
   // Build full tag frequency from ALL items (unfiltered)
   var fullFreq = {};
@@ -2801,7 +2878,7 @@ function renderTagFilter(optTab, refreshFn) {
   var refresh = refreshFn || renderCustomTabList;
   var tagData = buildTagIndex(tab);
   var selected = _tf(tab);
-  var search = _ts(tab).toLowerCase();
+  var search = tagTests(searchWords(_ts(tab)));
 
   // Store context on area so event handlers can read current values
   // (avoids stale closure captures when tabs are switched)
@@ -2857,16 +2934,12 @@ function renderTagFilter(optTab, refreshFn) {
   if (!chipsArea) return;
   chipsArea.innerHTML = '';
 
-  // Filter by search — when searching, show all tags including rare ones (count 1)
-  // When not searching, only show tags with fullCount >= 2 to keep the default view tidy
-  var filtered = tagData;
-  if (search) {
-    filtered = tagData.filter(function(td) { return td.tag.toLowerCase().indexOf(search) >= 0; });
-  } else {
-    filtered = tagData.filter(function(td) { return td.fullCount >= 2; });
-  }
+  // Searching finds every tag, including rare ones; the default view offers only the useful ones (TAG_TH)
+  var filtered = tagData.filter(function(td) {
+    return search.length ? search.every(function(fits) { return fits(td.tag); }) : td.fullCount >= 2 && TAG_TH[td.tag];
+  });
 
-  var maxShow = search ? filtered.length : Math.min(filtered.length, 40);
+  var maxShow = search.length ? filtered.length : Math.min(filtered.length, LIMITS.maxTagChips);
   var display = filtered.slice(0, maxShow);
 
   // Always show selected tags even if they don't match the search
@@ -2909,7 +2982,7 @@ function renderTagFilter(optTab, refreshFn) {
     var chip = document.createElement('button');
     chip.type = 'button';
     chip.className = 'tag-chip' + (selected.has(td.tag) ? ' selected' : '') + (isZero ? ' zero' : '');
-    chip.appendChild(document.createTextNode(td.tag.replace(/_/g, ' ')));
+    chip.appendChild(document.createTextNode(tagLabel(td.tag)));
     var count = document.createElement('span');
     count.className = 'tag-count';
     count.textContent = td.count;
@@ -2936,6 +3009,7 @@ function renderTagFilter(optTab, refreshFn) {
 function renderCustomTabList() {
   const grid = (currentMain || document).querySelector('#customGrid');
   if (!grid) return;
+  hideHoverPreview();
   var scrollY = window.scrollY;
   grid.innerHTML = '';
 
@@ -3011,70 +3085,10 @@ function renderCustomTabList() {
     if (staleOutfitPill) staleOutfitPill.remove();
   }
 
-  const searchEl = (currentMain || document).querySelector('#customSearch');
-  const query = searchEl ? searchEl.value.toLowerCase() : '';
-
-  let items = [];
-  const sel = state.selections;
-
-  switch (customTab) {
-    case 'hairs':
-      items = [...AVATAR_DATA.hairs];
-      break;
-    case 'textures':
-      if (state.selectedAvatar) {
-        items = (avatarById(state.selectedAvatar)?.textures || []).slice();
-        // Include Sets textures compatible with selected avatar (or unknown compat)
-        const setsTex = avatarById('Sets')?.textures || [];
-        const avId = state.selectedAvatar;
-        for (var ti = 0; ti < setsTex.length; ti++) {
-          var st = setsTex[ti];
-          var compat = st.compatibleAvatars || [];
-          if (compat.length > 0 && compat.indexOf(avId) >= 0) {
-            items.push(st);
-          }
-        }
-      }
-      break;
-    case 'clothes':
-      if (state.selectedAvatar) {
-        items = clothesForAvatar(state.selectedAvatar);
-      }
-      break;
-    case 'accessories':
-    case 'props':
-      items = (AVATAR_DATA[customTab] || []).slice();
-      // Filter: only show universal (no compat) or compatible with selected avatar
-      if (state.selectedAvatar) {
-        var avId2 = state.selectedAvatar;
-        items = items.filter(function(acc) {
-          var compat = acc.compatibleAvatars;
-          if (!compat || compat.length === 0) return true; // universal
-          return compat.indexOf(avId2) >= 0;
-        });
-      }
-      break;
-  }
-
-  const selSet = new Set(sel[customTab].map(itemKey));
-
-  // Filter
-  if (query) {
-    items = items.filter(i => i.name.toLowerCase().includes(query));
-  }
-
-  // Hide unknown compatibility items when checkbox is checked
-  var hiddenUnknownCount = 0;
-  if (hideUnknownCompat) {
-    var _beforeUnknown = items.length;
-    items = items.filter(function(i) {
-      var compat = i.compatibleAvatars;
-      // Items without compat field (hairs, avatar textures) always pass
-      // Items with empty compat (unknown) are hidden
-      return compat === undefined || compat.length > 0;
-    });
-    hiddenUnknownCount = _beforeUnknown - items.length;
-  }
+  const byPhoto = (customTab === 'hairs' && hairSearchState.active) || (customTab === 'clothes' && outfitSearchState.active);
+  let items = itemsForTab(customTab).slice();
+  const hasUnknown = customTab === 'clothes' && items.some(i => i.compatibleAvatars && !i.compatibleAvatars.length);
+  (currentMain || document).querySelector('#hideUnknownRow').style.display = hasUnknown ? 'flex' : 'none';
 
   // Tag filter (AND logic: item must have ALL selected tags)
   var ctFilter = _tf(customTab);
@@ -3103,6 +3117,20 @@ function renderCustomTabList() {
   } else {
     items.sort(function(a,b) { return (b.dateAdded || 0) - (a.dateAdded || 0); });
   }
+  items = searchItems(items, customQuery, byPhoto);
+
+  // Hide unknown compatibility items when checkbox is checked; last, so the count below is what the filters would show
+  var hiddenUnknownCount = 0;
+  if (hideUnknownCompat) {
+    var _beforeUnknown = items.length;
+    items = items.filter(function(i) {
+      var compat = i.compatibleAvatars;
+      // Items without compat field (hairs, avatar textures) always pass
+      // Items with empty compat (unknown) are hidden
+      return compat === undefined || compat.length > 0;
+    });
+    hiddenUnknownCount = _beforeUnknown - items.length;
+  }
 
   // Unknown compat badge
   for (const item of items) {
@@ -3112,20 +3140,24 @@ function renderCustomTabList() {
     }
 
     const card = renderCard(item, (clicked) => {
+      // Only the card and the build list change; on phones the list sits above the grid, so keep the card under the finger.
+      const top = grid.getBoundingClientRect().top;
       toggleSelection(customTab, clicked);
-      renderCustomTabList();
+      markSelectedCards();
+      renderSelectedStrip();
+      window.scrollBy(0, grid.getBoundingClientRect().top - top);
     }, badges);
-    if (selSet.has(itemKey(item))) card.classList.add('selected');
+    card.dataset.key = itemKey(item);
 
     grid.appendChild(card);
   }
+  markSelectedCards();
 
   if (items.length === 0) {
-    renderEmptyState(grid, !!(query || ctFilter.size), function() {
-      var se = (currentMain || document).querySelector('#customSearch');
-      if (se) se.value = '';
-      _tf(customTab).clear();
-      state.tagSearches[customTab] = '';
+    renderEmptyState(grid, !!(customQuery || ctFilter.size), function() {
+      customQuery = '';
+      (currentMain || document).querySelector('#customSearch').value = '';
+      clearTagFilter(customTab);
       renderCustomTabList();
     });
   }
@@ -3148,9 +3180,13 @@ function renderCustomTabList() {
   }
 
   renderSelectedStrip();
-  renderColorBar();
 
   window.scrollTo(0, scrollY);
+}
+
+function markSelectedCards() {
+  const keys = new Set(state.selections[customTab].map(itemKey));
+  (currentMain || document).querySelectorAll('#customGrid .card').forEach(c => c.classList.toggle('selected', keys.has(c.dataset.key)));
 }
 
 function toggleSelection(tab, item) {
@@ -3160,14 +3196,7 @@ function toggleSelection(tab, item) {
     sel.splice(idx, 1);
   } else {
     var entry = { name: item.name, preview: item.preview, sourceFile: item.sourceFile };
-    if (tab === 'hairs') {
-      if (state.selections.isNewAvatar === false) {
-        entry.colors = []; // empty = existing color
-        entry.hairChanged = false;
-      } else {
-        entry.colors = ['#000000'];
-      }
-    }
+    if (tab === 'hairs') { entry.colors = []; entry.hairChanged = false; }  // its own colour until changed
     sel.push(entry);
   }
 }
@@ -3180,6 +3209,21 @@ function _loadImg(src) {
     im.onerror = function() { resolve(null); };
     im.src = src;
   });
+}
+
+// Breaks a line of order text to the image's width. Thai has no spaces, so the browser's word splitter finds the breaks.
+function wrapText(text, width, measure) {
+  var words = text.split(/(#[0-9A-F]{6})/).flatMap(function(part, i) {
+    if (i % 2) return [part];  // a colour code stays in one piece
+    return window.Intl && Intl.Segmenter ? Array.from(new Intl.Segmenter('th', { granularity: 'word' }).segment(part), function(s) { return s.segment; }) : Array.from(part);
+  });
+  var lines = [''];
+  function add(word) {
+    if (lines[lines.length - 1] && measure(lines[lines.length - 1] + word) > width) lines.push('');
+    lines[lines.length - 1] += word;
+  }
+  words.forEach(function(word) { if (measure(word) > width) Array.from(word).forEach(add); else add(word); });
+  return lines;
 }
 
 async function buildOrderImage() {
@@ -3203,8 +3247,7 @@ async function buildOrderImage() {
     return _loadImg(imgSrc(it.preview)).then(function(im){ imgMap.set(it, im); });
   }));
 
-  const DPR = Math.max(2, window.devicePixelRatio || 1);
-  const W = 900, PAD = 28, THUMB = 150, LABEL_H = 26, COL_GAP = 16, ROW_GAP = 10;
+  const W = 900, PAD = 28, THUMB = 150, LABEL_H = 26, COL_GAP = 16, ROW_GAP = 10, LINE_H = 24, SWATCH = 18;
   const perRow = Math.floor((W - PAD * 2 + COL_GAP) / (THUMB + COL_GAP));
   const FONT = "'Manrope','Noto Sans Thai',system-ui,sans-serif";
 
@@ -3213,11 +3256,19 @@ async function buildOrderImage() {
     const rows = Math.ceil(s.items.length / perRow);
     h += 34 + rows * (THUMB + LABEL_H + ROW_GAP);
   });
-  h += PAD;
 
   const canvas = document.createElement('canvas');
-  canvas.width = W * DPR; canvas.height = Math.ceil(h) * DPR;
   const ctx = canvas.getContext('2d');
+  // The whole order in words under the pictures: colours, options, notes and total. A colour square goes before each code.
+  const TEXT_FONT = '16px ' + FONT;
+  ctx.font = TEXT_FONT;
+  const measure = function(s) { return ctx.measureText(s).width + SWATCH * (s.match(/#[0-9A-F]{6}/g) || []).length; };
+  const textLines = generateSummaryText(false).split('\n').flatMap(function(line) { return wrapText(line, W - PAD * 2, measure); });
+  h += 14 + textLines.length * LINE_H + PAD;
+
+  // iPhones draw nothing on a canvas over 16.7 million pixels
+  const DPR = Math.min(Math.max(2, window.devicePixelRatio || 1), Math.sqrt(16e6 / (W * h)));
+  canvas.width = Math.floor(W * DPR); canvas.height = Math.floor(h * DPR);
   ctx.scale(DPR, DPR);
   ctx.textBaseline = 'top';
 
@@ -3232,9 +3283,13 @@ async function buildOrderImage() {
     ctx.arcTo(x, y, x + w, y, r);
     ctx.closePath();
   }
+  function drawSquare(im, x, y, size) {  // the middle of the picture, like the cards
+    const s = Math.min(im.naturalWidth, im.naturalHeight);
+    ctx.drawImage(im, (im.naturalWidth - s) / 2, (im.naturalHeight - s) / 2, s, s, x, y, size, size);
+  }
   function drawThumb(im, name, x, y) {
     roundRect(x, y, THUMB, THUMB, 12); ctx.save(); ctx.clip();
-    if (im) { ctx.drawImage(im, x, y, THUMB, THUMB); }
+    if (im) { drawSquare(im, x, y, THUMB); }
     else { ctx.fillStyle = '#111111'; ctx.fillRect(x, y, THUMB, THUMB); }
     ctx.restore();
     ctx.fillStyle = '#a8a098'; ctx.font = '13px ' + FONT;
@@ -3244,13 +3299,12 @@ async function buildOrderImage() {
 
   let y = PAD;
   roundRect(PAD, y, W - PAD * 2, 88, 8); ctx.fillStyle = '#111111'; ctx.fill();
-  if (av && imgMap.get(av)) { roundRect(PAD + 12, y + 12, 64, 64, 10); ctx.save(); ctx.clip(); ctx.drawImage(imgMap.get(av), PAD + 12, y + 12, 64, 64); ctx.restore(); }
+  if (av && imgMap.get(av)) { roundRect(PAD + 12, y + 12, 64, 64, 10); ctx.save(); ctx.clip(); drawSquare(imgMap.get(av), PAD + 12, y + 12, 64); ctx.restore(); }
   ctx.fillStyle = '#f3eee7'; ctx.font = '700 24px ' + FONT;
   ctx.fillText(av ? av.name : '-', PAD + 90, y + 20);
-  const pc = (typeof pieceCount === 'function') ? pieceCount() : 0;
-  const dateStr = new Date().toISOString().slice(0, 10);
+  const count = sections.reduce(function(n, s) { return n + s.items.length; }, 0);
   ctx.fillStyle = '#a8a098'; ctx.font = '15px ' + FONT;
-  ctx.fillText(pc + ' ' + t('pieces') + '   ·   ' + dateStr, PAD + 90, y + 52);
+  ctx.fillText(count + ' ' + t('pieces') + '   ·   ' + localDate(), PAD + 90, y + 52);
   y += 88 + 18;
 
   sections.forEach(function(s) {
@@ -3266,7 +3320,38 @@ async function buildOrderImage() {
     y = rowY + (col > 0 ? (THUMB + LABEL_H + ROW_GAP) : 0);
   });
 
+  y += 14;
+  ctx.font = TEXT_FONT;
+  textLines.forEach(function(line) {
+    let x = PAD;
+    line.split(/(#[0-9A-F]{6})/).forEach(function(part, i) {
+      if (i % 2) {
+        ctx.fillStyle = part; ctx.fillRect(x, y + 1, 14, 14);
+        ctx.strokeStyle = '#a8a098'; ctx.strokeRect(x, y + 1, 14, 14);
+        x += SWATCH;
+      }
+      ctx.fillStyle = '#f3eee7';
+      ctx.fillText(part, x, y);
+      x += ctx.measureText(part).width;
+    });
+    y += LINE_H;
+  });
+
   return canvas;
+}
+
+function localDate() { return new Date().toLocaleDateString('sv-SE'); }  // YYYY-MM-DD, the customer's day
+
+var _orderVersion = 0;
+// After a change made on the summary page (referrer, notes): new text and price, and the picture made before it goes.
+function refreshSummary() {
+  var text = currentMain && currentMain.querySelector('#summaryText');
+  if (!text) return;
+  text.textContent = generateSummaryText();
+  fillSummaryPrice();
+  _orderVersion++;
+  window._orderCanvas = null;
+  currentMain.querySelector('#orderImageArea').innerHTML = '';
 }
 
 async function showOrderImage() {
@@ -3276,7 +3361,8 @@ async function showOrderImage() {
   var old = btn ? btn.textContent : '';
   if (btn) { btn.disabled = true; btn.textContent = t('generatingImage'); }
   try {
-    var canvas = await buildOrderImage();
+    var canvas, version;
+    do { version = _orderVersion; canvas = await buildOrderImage(); } while (version !== _orderVersion);  // changed meanwhile: draw again
     window._orderCanvas = canvas;
     area.innerHTML = '';
     var img = document.createElement('img');
@@ -3318,7 +3404,7 @@ function wireOrderImageActions(row) {
 function _orderFilename() {
   var av = avatarById(state.selectedAvatar);
   var nm = (av ? av.name : 'order').replace(/[^a-zA-Z0-9_-]/g, '');
-  return 'order-' + (nm || 'avatar') + '-' + new Date().toISOString().slice(0, 10) + '.png';
+  return 'order-' + (nm || 'avatar') + '-' + localDate() + '.png';
 }
 function copyOrderImage() {
   if (!window._orderCanvas) return;
@@ -3437,12 +3523,10 @@ function fillSummaryPrice() {
   box.replaceChildren(priceDiv);
 }
 
-// Typing updates the price and order text in place: a full render() would drop the input's focus.
+// Typing updates the page in place: a full render() would drop the input's focus.
 function setReferrer(value) {
   state.referrer = value.trim().replace(/^@+/, '');
-  var text = currentMain && currentMain.querySelector('#summaryText');
-  if (text) text.textContent = generateSummaryText();
-  fillSummaryPrice();
+  refreshSummary();
   saveProgress();
 }
 
@@ -3464,40 +3548,17 @@ function calculatePrice() {
     total += hc;
     details.push((lang==='th'?'ทรงผม':'Hair') + ' x' + state.selections.hairs.length + ': ' + hc);
   }
-  // Hair color changes and toggle colors
-  var hairToggleCount = 0;
-  if (isNew) {
-    // New avatar: only count extra colors beyond first
-    if (state.selections.baseHairColors && state.selections.baseHairColors.length > 1) {
-      hairToggleCount += state.selections.baseHairColors.length - 1;
-    }
-    for (var hi = 0; hi < state.selections.hairs.length; hi++) {
-      var hcolors = state.selections.hairs[hi].colors || [];
-      if (hcolors.length > 1) hairToggleCount += hcolors.length - 1;
-    }
-  } else {
-    // Existing avatar: first color change costs 9, extras cost 9 each
-    if (state.selections.baseHairChanged) {
-      hairToggleCount += 1;
-      if (state.selections.baseHairColors && state.selections.baseHairColors.length > 1) {
-        hairToggleCount += state.selections.baseHairColors.length - 1;
-      }
-    }
-    for (var hi = 0; hi < state.selections.hairs.length; hi++) {
-      var hcolors2 = state.selections.hairs[hi].colors || [];
-      if (state.selections.hairs[hi].hairChanged && hcolors2.length > 0) {
-        hairToggleCount += 1; // changing from existing
-        if (hcolors2.length > 1) hairToggleCount += hcolors2.length - 1;
-      }
-    }
-  }
+  // Changed hair colors: every color costs on an existing avatar, a new avatar's hair gets its first one free
+  var changedHairs = state.selections.hairs.filter(function(h) { return h.hairChanged; }).map(function(h) { return h.colors; });
+  if (state.selections.keepBaseHair !== false && state.selections.baseHairChanged) changedHairs.push(state.selections.baseHairColors);
+  var hairToggleCount = changedHairs.reduce(function(n, colors) { return n + colors.length - (isNew ? 1 : 0); }, 0);
   if (hairToggleCount > 0) {
     var htc = hairToggleCount * PRICING.hairColorChange;
     total += htc;
     details.push((lang==='th'?'ค่าปรับสีผม':'Hair color change') + ' x' + hairToggleCount + ': ' + htc);
   }
   // Eye color: free for new avatar, priced for existing (unless they added textures)
-  var eyeChanged = state.selections.eyeChanged === true;
+  var eyeChanged = !!(state.selections.eyeColorLeft || state.selections.eyeColorRight);
   if (!isNew && eyeChanged && state.selections.textures.length === 0) {
     total += PRICING.eyeColorChange;
     details.push((lang==='th'?'ค่าปรับสีตา':'Eye color change') + ': ' + PRICING.eyeColorChange);
@@ -3517,20 +3578,8 @@ function calculatePrice() {
     details.push((lang==='th'?'ชุด':'Outfit') + ' x' + state.selections.clothes.length + ': ' + cc);
   }
   // Cloth toggles: priced each, free for head items
-  var headKeywords = ['หมวก','hat','cap','hood','หูฟัง','headphone','earphone','หูแมว','หูกระต่าย','cat ear','bunny ear','rabbit ear','animal ear','helmet','crown','มงกุฎ','headband','ribbon','โบว์','bow','glasses','แว่น','mask','หน้ากาก','veil','hoodie','หู','ears','head','หัว','bean','beanie','beret','visor','tiara','hairpin','hairclip','กิ๊บ','clip'];
-  var paidToggles = 0;
-  var freeToggles = 0;
-  for (var ci = 0; ci < state.selections.clothes.length; ci++) {
-    var ctogs = state.selections.clothes[ci].toggles || [];
-    for (var ti = 0; ti < ctogs.length; ti++) {
-      var tname = ctogs[ti].toLowerCase();
-      var isHead = false;
-      for (var hk = 0; hk < headKeywords.length; hk++) {
-        if (tname.indexOf(headKeywords[hk]) >= 0) { isHead = true; break; }
-      }
-      if (isHead) freeToggles++; else paidToggles++;
-    }
-  }
+  var toggles = state.selections.clothes.flatMap(function(c) { return c.toggles || []; });
+  var freeToggles = toggles.filter(isHeadToggle).length, paidToggles = toggles.length - freeToggles;
   if (paidToggles > 0) {
     total += paidToggles * PRICING.clothToggle;
     details.push((lang==='th'?'ปุ่มเปิดปิดชุด':'Outfit toggles') + ' x' + paidToggles + ': ' + (paidToggles * PRICING.clothToggle));
@@ -3576,7 +3625,15 @@ function calculatePrice() {
   return { total: total, details: details };
 }
 
-function generateSummaryText() {
+// Two items with the same name are told apart for the shop by folder and file name.
+function orderName(tab, item) {
+  const key = itemKey(item);
+  if (!itemsForTab(tab).some(x => x.name === item.name && itemKey(x) !== key)) return item.name;
+  const path = key.split('/');
+  return item.name + ' (' + (path.length > 2 ? path[1] + '/' : '') + path[path.length - 1] + ')';
+}
+
+function generateSummaryText(withLink = true) {
   const lines = [];
   const av = avatarById(state.selectedAvatar);
 
@@ -3607,34 +3664,30 @@ function generateSummaryText() {
   if (state.selections.keepBaseOutfit === false) {
     lines.push(lang==='th' ? '- ไม่เก็บชุดตัวเบส' : '- Remove base outfit');
   }
-  var eyeChanged2 = state.selections.eyeChanged === true;
-  if (!eyeChanged2 && state.selections.isNewAvatar !== false) {
-    lines.push((lang==='th' ? '- สีตา' : '- Eye color:') + ' ' + (lang==='th' ? 'ตามรูปปก' : 'As thumbnail'));
-  } else if (eyeChanged2) {
-    var eyeL = state.selections.eyeColorLeft || '#000000';
-    var eyeR = state.selections.eyeColorRight || '#000000';
-    if (eyeL !== '#000000' || eyeR !== '#000000') {
-      var chgPrefix = (state.selections.isNewAvatar === false) ? (lang==='th' ? 'เปลี่ยน' : 'Change ') : '';
-      if (eyeL === eyeR) {
-        lines.push(chgPrefix + (lang==='th' ? '- สีตา' : '- Eye color:') + ' ' + eyeL.toUpperCase());
-      } else {
-        lines.push(chgPrefix + (lang==='th' ? '- สีตาซ้าย' : '- Left eye:') + ' ' + eyeL.toUpperCase());
-        lines.push(chgPrefix + (lang==='th' ? '- สีตาขวา' : '- Right eye:') + ' ' + eyeR.toUpperCase());
-      }
-    }
+  const eyeL = state.selections.eyeColorLeft, eyeR = state.selections.eyeColorRight, addTo = state.selections.isNewAvatar === false;
+  const eyeLine = function(th, en, color) {
+    const change = addTo && color;
+    lines.push((lang==='th' ? '- ' + (change ? 'เปลี่ยน' : '') + th : '- ' + (change ? 'Change ' + en.toLowerCase() : en) + ':') + ' ' +
+      (color ? color.toUpperCase() : addTo ? (lang==='th' ? 'สีเดิม' : 'existing color') : (lang==='th' ? 'ตามรูปปก' : 'As thumbnail')));
+  };
+  if (eyeL !== eyeR) {
+    eyeLine('สีตาซ้าย', 'Left eye', eyeL);
+    eyeLine('สีตาขวา', 'Right eye', eyeR);
+  } else if (eyeL || !addTo) {
+    eyeLine('สีตา', 'Eye color', eyeL);
   }
 
   for (const tex of state.selections.textures) {
-    var texLine = (lang==='th' ? '- Texture:' : '- Texture:') + ' ' + tex.name;
+    var texLine = '- Texture: ' + orderName('textures', tex);
     if (tex.note) texLine += ' [' + (lang==='th' ? 'โน้ต' : 'note') + ': ' + tex.note + ']';
     lines.push(texLine);
   }
 
   for (const hair of state.selections.hairs) {
-    var hairLine = (lang==='th' ? '- ทรงผม' : '- Hair:') + ' ' + hair.name;
-    if (state.selections.isNewAvatar === false && !hair.hairChanged) {
-      hairLine += ' ' + (lang==='th' ? 'สีเหมือนทรงผมเก่า' : 'existing color');
-    } else if (hair.colors && hair.colors.length > 0) {
+    var hairLine = (lang==='th' ? '- ทรงผม' : '- Hair:') + ' ' + orderName('hairs', hair);
+    if (!hair.hairChanged) {
+      hairLine += ' ' + (addTo ? (lang==='th' ? 'สีเหมือนทรงผมเก่า' : 'existing color') : (lang==='th' ? 'สีตามรูปปก' : 'color: as thumbnail'));
+    } else {
       var colorStr = hair.colors.map(function(c) { return c.toUpperCase(); }).join(', ');
       var isMulti = hair.colors.length > 1;
       hairLine += ' ' + (lang==='th' ? 'สี' : 'color:') + ' ' + colorStr;
@@ -3645,7 +3698,7 @@ function generateSummaryText() {
   }
 
   for (const cloth of state.selections.clothes) {
-    var cline = (lang==='th' ? '- ชุด' : '- Outfit:') + ' ' + cloth.name;
+    var cline = (lang==='th' ? '- ชุด' : '- Outfit:') + ' ' + orderName('clothes', cloth);
     if (cloth.toggles && cloth.toggles.length > 0) {
       cline += ' ' + (lang==='th' ? '[ปุ่ม: ' : '[toggle: ') + cloth.toggles.join(', ') + ']';
     }
@@ -3654,13 +3707,13 @@ function generateSummaryText() {
   }
 
   for (const acc of state.selections.accessories) {
-    var aline = (lang==='th' ? '- เครื่องประดับ' : '- Accessory:') + ' ' + acc.name;
+    var aline = (lang==='th' ? '- เครื่องประดับ' : '- Accessory:') + ' ' + orderName('accessories', acc);
     if (acc.note) aline += ' [' + (lang==='th' ? 'โน้ต' : 'note') + ': ' + acc.note + ']';
     lines.push(aline);
   }
 
   for (const gim of state.selections.props) {
-    var gline = (lang==='th' ? '- ของมีลูกเล่น' : '- Gimmick:') + ' ' + gim.name;
+    var gline = (lang==='th' ? '- ของมีลูกเล่น' : '- Gimmick:') + ' ' + orderName('props', gim);
     if (gim.note) gline += ' [' + (lang==='th' ? 'โน้ต' : 'note') + ': ' + gim.note + ']';
     lines.push(gline);
   }
@@ -3674,6 +3727,7 @@ function generateSummaryText() {
   if (dpsH > 0) lines.push((lang==='th' ? '- DPS รู' : '- DPS holes') + ' x' + dpsH);
   if (dpsR > 0) lines.push((lang==='th' ? '- DPS แท่ง' : '- DPS rods') + ' x' + dpsR);
   if (state.selections.isNewAvatar !== false && state.referrer) lines.push(t('referralLine') + ' ' + state.referrer);
+  if (state.customerNotes.trim()) lines.push('- ' + t('notes') + ': ' + state.customerNotes.trim());
 
   // Add price
   var price = calculatePrice();
@@ -3683,30 +3737,26 @@ function generateSummaryText() {
   lines.push('');
   lines.push((lang==='th' ? '※ ราคานี้เป็นราคาประเมินอัตโนมัติ ร้านจะแจ้งยอดยืนยันอีกครั้ง' : '* Auto-estimated price. Shop will confirm final amount.'));
 
-  return lines.join('\n');
+  // The shop opens this build with one click; left out when it would push the order past one Discord message.
+  let text = lines.join('\n');
+  if (withLink) {
+    const link = '\n\n' + (lang==='th' ? 'ดูตัวที่แต่ง: ' : 'Open this build: ') +
+      getShareUrl(Object.assign(compactState(), { p: 'summary', n: undefined, l: undefined, f: undefined, s: undefined, cf: undefined }));
+    if (text.length + link.length <= LIMITS.maxOrderText) text += link;
+  }
+  return text;
 }
 
-function copySummary() {
-  const text = document.getElementById('summaryText')?.textContent || generateSummaryText();
-  navigator.clipboard.writeText(text).then(() => {
-    showToast(t('copied'));
-  });
-}
+function copySummary() { copyText(generateSummaryText()); }
 
 function resetAll() {
-  if (state.selectedAvatar && !confirm(t('confirmReset'))) return;
-  state = {
-    page: 'landing',
-    selectedAvatar: null,
-    selectedClothFirst: null,
-    selections: { hairs: [], textures: [], clothes: [], accessories: [], props: [], eyeColorLeft: '#000000', eyeColorRight: '#000000', baseHairColors: ['#000000'], keepBaseHair: true, keepBaseOutfit: true, isNewAvatar: true, optPolygon: false, optPCSS: false, optDPSHole: 0, optDPSRod: 0, baseHairChanged: false, eyeChanged: false },
-    tagFilters: {},
-    tagSearches: {},
-    customerNotes: '',
-    referrer: '',
-  };
-  history.replaceState(history.state, '', location.pathname + location.search);
+  closeShareModal();
+  closeQuickLook();
+  const kept = keepBuild();
+  state = emptyState();
+  customQuery = '';
   render();
+  if (kept) showToast(t('startedOver'), { label: t('undo'), onClick: swapBuild }, 6000);
 }
 
 // --- Global Error Handler ---
@@ -3727,17 +3777,31 @@ render();
 
 // Runs from the inline script right after data.js.
 function boot() {
+  if (typeof AVATAR_DATA === 'undefined') {  // data.js didn't arrive: starting without it would overwrite the saved build
+    showToast(t('catalogFailed'), { label: t('reload'), onClick: function() { location.reload(); } }, 1e9);
+    return;
+  }
   dataReady = true;
-  var restoredFromStorage = !tryRestoreFromHash() && tryRestoreFromStorage();
+  var saved = '', note = null;
+  try {
+    saved = localStorage.getItem('avatar-progress') || '';
+    _prevBuild = localStorage.getItem(PREV_KEY) || '';
+  } catch(e) {}
+  if (saved) {
+    var opened = restoreFromEncoded(saved);
+    if (!opened && !_prevBuild) setPreviousBuild(saved);  // its avatar is off the site: offered again if it returns
+    note = restoreNote(opened, t('progressRestored'), { label: t('startOver'), onClick: resetAll });
+  }
+  note = openSharedLink() || note;
   if (_openNew) state.page = 'newArrivals';  // keep any restored selections, but show what the link promised
   var main = document.querySelector('main.page');
   if (state.page === 'landing' && main && main.querySelector('.landing')) { fillLanding(main); syncHistory(); }
   else render();
-  if (restoredFromStorage) showToast(t('progressRestored'), { label: t('startOver'), onClick: resetAll }, 6000);
+  showNote(note);
 }
 </script>
 <!-- Exact tag: scanner/hidden_store.py render_deploy_html() adds the cache-busting ?v= hash. -->
-<script src="data.js?v=a1299eb6caff"></script>
+<script src="data.js?v=cc0063419a3d"></script>
 <script>boot();</script>
 </body>
 </html>
