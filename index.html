@@ -293,6 +293,14 @@ a{color:var(--teal)}
   .promo-ticket span,.promo-ticket p{font-size:1em}
   .promo-ticket br{display:inline}
 }
+.promo-strip{display:flex;align-items:center;gap:.5em;margin:-10px 0 16px;padding:.45em .5em .45em .9em;border:1px solid #4d3c17;border-radius:10px;background:linear-gradient(90deg,rgba(255,140,66,.26),transparent 60%),#0a090c;color:#ffd75e;font:800 clamp(11px,3.3vw,14px)/1.45 Manrope,Mitr,'Noto Sans Thai',sans-serif;white-space:nowrap}
+.promo-strip b{margin-right:auto}
+.promo-strip small{margin-left:.3em;font-size:1em;color:var(--text)}
+.promo-strip span{padding:.12em .7em .18em;border-radius:.6em;background:var(--teal);color:#071d1a}
+.promo-strip span+span{background:#ffd75e;color:#2b1b00}
+.promo-strip em{margin:0 .4em 0 .8em;font:500 .9em Manrope,'Noto Sans Thai',sans-serif;color:var(--text-muted)}
+@media(max-width:899px){.promo-strip em{display:none}}
+@media(max-width:480px){.promo-strip small{display:none}}
 .promo-box{border:1px solid var(--teal-dim);border-radius:var(--radius);padding:8px 14px;min-width:0}
 .promo-box legend{font-size:.85rem;font-weight:700;color:var(--teal);padding:0 6px}
 .promo-box label{display:flex;gap:9px;align-items:flex-start;padding:6px 0;font-size:.85rem;font-weight:600;cursor:pointer}
@@ -1419,6 +1427,7 @@ function render() {
     case 'summary': renderSummary(main); break;
   }
 
+  if (!main.querySelector('.landing')) app.insertAdjacentHTML('beforeend', promoBanner(true));
   app.appendChild(main);
   saveProgress();
   if (dataReady) syncHistory();
@@ -1728,10 +1737,13 @@ function renderEmptyState(grid, canClear, onClear, fallbackMsg) {
   grid.appendChild(wrap);
 }
 
-// Promo banner, the first thing on the landing page
-function promoBanner() {
+// Promo banner: full size on the landing page, one line on every other page (a saved build reopens past the landing page)
+function promoBanner(slim) {
   if (!promosOpen().length) return '';
   const th = lang === 'th';
+  const name = th ? 'โปรปีใหม่' : 'New Year', until = th ? 'ถึง 3 ม.ค.' : 'until 3 Jan';
+  const how = th ? 'เลือกโปรและดูเงื่อนไขได้ที่หน้าสรุป' : 'Pick your offer and see its terms on the summary page';
+  if (slim) return `<div class="promo-strip"><b>${name}<small>${until}</small></b><span>${th ? 'ลูกค้าเก่า ลด 20%' : 'Returning 20% off'}</span><span>${th ? 'ลูกค้าใหม่ ลด 50%' : 'New 50% off'}</span>${state.page === 'summary' ? '' : `<em>${how}</em>`}</div>`;
   const offer = (title, before, big, after, note) => `<div><b>${title}</b><p>${before}<strong>${big}</strong>${after}</p><span>${note}</span></div>`;
   // Confetti: left %, top %, turn, colour. The first four sit on the edge, so narrow screens keep only those.
   const bits = [[.6, 6, 30, '#48dfcc'], [.5, 62, -20, '#ffd75e'], [98.4, 5, -25, '#48dfcc'], [97, 93, 55, '#ff8c42'], [12, 5, -35, '#ff8c42'], [21, 14, 20, '#fdf6dd'], [22, 74, 50, '#48dfcc'], [14, 90, 65, '#fdf6dd'], [5, 91, -40, '#ff8c42'], [45, 1, 60, '#ffd75e'], [71.5, 4, 25, '#ff8c42'], [70, 90, -30, '#fdf6dd']]
@@ -1739,10 +1751,10 @@ function promoBanner() {
   return `
     <section class="promo-banner" aria-label="${t('promoTitle')}">${bits}
       <div class="promo-head">
-        <b class="promo-name">${th ? 'โปรปีใหม่' : 'New Year'}</b>
+        <b class="promo-name">${name}</b>
         <b class="promo-year" role="img" aria-label="2027">2<svg viewBox="0 0 30 34.8"><g transform="translate(0 4.4)"><path d="M15 2c5-2 11 2 12 8 1 5-1 10-5 15-5 5-14 4-18-1C0 19 1 11 6 7c3-3 6-4 9-5z" fill="#fdf6dd"/><circle cx="15" cy="15" r="8.4" fill="#ffd75e"/><path d="M10.6 10.8a6.3 6.3 0 0 0-2 5.2" stroke="#fff" stroke-width="2.2" stroke-linecap="round" fill="none"/></g><g transform="translate(19.4 6.4) rotate(22) scale(.86)"><path d="M0-9 5 2.4Q0 4.4-5 2.4Z" fill="#48dfcc"/><path d="M-1.9-4.7 2.6-3.1M-3.4-1.2 4.1 1.1" stroke="#fdf6dd" stroke-width="1.3" fill="none"/><circle cy="-9.2" r="1.9" fill="#ff8c42"/></g></svg>27</b>
-        <span class="promo-until">${th ? 'ถึง 3 ม.ค.' : 'until 3 Jan'}</span>
-        <span class="promo-how">${th ? 'เลือกโปรและดูเงื่อนไขได้ที่หน้าสรุป' : 'Pick your offer and see its terms on the summary page'}</span>
+        <span class="promo-until">${until}</span>
+        <span class="promo-how">${how}</span>
       </div>
       <div class="promo-ticket promo-old">
         ${th ? offer('ลูกค้าเก่า', 'ลด', '20%', '', 'ทุกออเดอร์') : offer('Returning <br>customers', '', '20%', 'off', 'every order')}
