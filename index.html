@@ -1135,6 +1135,7 @@ function decodeBuild(hash) {
     if (!json) return null;
     try {
       var c = JSON.parse(json);
+      if (c.a === 'milk-re') c.a = 'Milk';  // the same avatar, listed twice until 2026-12-24
       if (c.p && c.a) return c;
     } catch(e) {}
     return null;
@@ -3936,7 +3937,7 @@ function boot() {
 }
 </script>
 <!-- Exact tag: scanner/hidden_store.py render_deploy_html() adds the cache-busting ?v= hash. -->
-<script src="data.js?v=e1b23a78d30a"></script>
+<script src="data.js?v=9aa43437ea7d"></script>
 <script>boot();</script>
 </body>
 </html>
