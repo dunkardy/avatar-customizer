@@ -905,18 +905,19 @@ function itemKey(it) { return it.sourceFile || it.preview; }
 
 function fileStem(key) { return key.split('/').pop().replace(/\.[^.]*$/, '').toLowerCase(); }
 
-var _sourceFileMap = null, _stemMap = null;
-// { item, cat } for an item key. An item the shop moved to another folder or repacked is still found by its file
-// name, when only one item has that name.
+var _sourceFileMap = null, _previewMap = null, _stemMap = null;
+// { item, cat } for an item key. An item that was only a picture when the link was made is found by that picture, and
+// one the shop moved to another folder or repacked by its file name, when only one item has that name.
 function findItem(key) {
   if (!_sourceFileMap) {
-    _sourceFileMap = new Map(); _stemMap = new Map();
+    _sourceFileMap = new Map(); _previewMap = new Map(); _stemMap = new Map();
     var add = function(cat) {
       return function(it) {
         var k = itemKey(it), stem = fileStem(k);
         if (_sourceFileMap.has(k)) return;  // shared folders list one item under several avatars
         var found = { item: it, cat: cat };
         _sourceFileMap.set(k, found);
+        _previewMap.set(it.preview, found);
         _stemMap.set(stem, _stemMap.has(stem) ? null : found);
       };
     };
@@ -926,7 +927,7 @@ function findItem(key) {
       (av.clothes || []).forEach(add('clothes'));
     });
   }
-  return _sourceFileMap.get(key) || _stemMap.get(fileStem(key)) || null;
+  return _sourceFileMap.get(key) || _previewMap.get(key) || _stemMap.get(fileStem(key)) || null;
 }
 
 // --- Share URL encode/decode ---
@@ -1209,7 +1210,7 @@ function decodeAndRestore(hash) {
 
   var first = compact.cf ? findItem(compact.cf) : null;
   _restoreGone = gone;
-  state.selectedClothFirst = first && first.cat === 'clothes' && itemKey(first.item) === compact.cf ? first.item : null;
+  state.selectedClothFirst = first && first.cat === 'clothes' && [first.item.sourceFile, first.item.preview].includes(compact.cf) ? first.item : null;
   state.page = Object.keys(PAGE_DEPTH).includes(compact.p) && (compact.p !== 'pathBcompat' || state.selectedClothFirst) ? compact.p : 'customize';
   state.selectedAvatar = compact.a;
   state.selections = sel;
@@ -3937,7 +3938,7 @@ function boot() {
 }
 </script>
 <!-- Exact tag: scanner/hidden_store.py render_deploy_html() adds the cache-busting ?v= hash. -->
-<script src="data.js?v=9aa43437ea7d"></script>
+<script src="data.js?v=0fb314c70511"></script>
 <script>boot();</script>
 </body>
 </html>
