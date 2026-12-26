@@ -779,7 +779,7 @@ function emptyState() {
     tagSearches: {},          // { tab: string } per-tab tag search input
     customerNotes: '',        // free-text notes for the share URL and the order text
     referrer: '',             // Discord username of whoever referred the customer (referral promo)
-    promo: '',                // New Year promo the customer picked: 'old' | 'new' | ''
+    promo: 'old',             // New Year promo: 'old' (20% off, the default) | 'new' | '' (none)
   };
 }
 let state = emptyState();
@@ -979,7 +979,7 @@ function compactState() {
   }
   if (state.customerNotes) compact.n = state.customerNotes;
   if (state.referrer) compact.rf = state.referrer;
-  if (state.promo) compact.pm = state.promo;
+  compact.pm = state.promo || 'none';
   // Tag filter state (only save non-empty tabs)
   var f = {};
   for (var tab in state.tagFilters) {
@@ -1005,6 +1005,7 @@ function compactState() {
 function buildKey(compact) {
   var c = Object.assign({}, compact);
   ['p', 'l', 'f', 's', 'cf'].forEach(function(k) { delete c[k]; });
+  if (c.pm === 'none') delete c.pm;  // links made before 20% off became the default have no pm
   return Object.keys(c).some(function(k) { return k !== 'a' && k !== 'rf' && k !== 'pm'; }) ? JSON.stringify(c) : '';
 }
 
@@ -1084,7 +1085,7 @@ function keepBuild() {
 function swapBuild() {
   closeShareModal();
   closeQuickLook();
-  var cur = currentBuild(), prev = _prevBuild, ok = restoreFromEncoded(prev);
+  var cur = currentBuild(), prev = _prevBuild, ok = restoreOwnBuild(prev);
   setPreviousBuild(ok ? cur : '');
   if (ok) state.page = 'customize';
   render();
@@ -1129,6 +1130,14 @@ window.addEventListener('hashchange', function() {
 var _restoreGone = [];  // names of the last restored build's items that can't be chosen any more
 function restoreFromEncoded(hash) {
   try { return decodeAndRestore(hash); } catch (e) { return false; }
+}
+
+// The reader's own saved build. One saved before 20% off became the default gets that default;
+// a shared link without a promo stays without, so an order already sent keeps its price.
+function restoreOwnBuild(encoded) {
+  var ok = restoreFromEncoded(encoded);
+  if (ok && decodeBuild(encoded).pm === undefined) state.promo = emptyState().promo;
+  return ok;
 }
 
 function decodeBuild(hash) {
@@ -3925,7 +3934,7 @@ function boot() {
     _prevBuild = localStorage.getItem(PREV_KEY) || '';
   } catch(e) {}
   if (saved) {
-    var opened = restoreFromEncoded(saved);
+    var opened = restoreOwnBuild(saved);
     if (!opened && !_prevBuild) setPreviousBuild(saved);  // its avatar is off the site: offered again if it returns
     note = restoreNote(opened, t('progressRestored'), { label: t('startOver'), onClick: resetAll });
   }
