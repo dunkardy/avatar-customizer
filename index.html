@@ -244,6 +244,9 @@ a{color:var(--teal)}
 .summary-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin:14px 0}
 .summary-grid .card-img{aspect-ratio:1}
 .summary-grid .card-name{font-size:.75rem;padding:7px 9px}
+.summary-grid .card{cursor:default;display:flex;flex-direction:column}
+.summary-booth{margin-top:auto;padding:9px;min-height:40px;font-size:.75rem;font-weight:600;color:var(--teal);text-decoration:none;border-top:1px solid var(--border)}
+.summary-booth:hover{background:var(--teal);color:#050505}
 .summary-section{margin-bottom:24px;padding-top:12px;border-top:1px solid var(--border)}
 .summary-section h3{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:10px;display:inline-block}
 .summary-text{background:var(--surface-raised);border:1px solid var(--border);border-radius:var(--radius);padding:16px;font-size:.88rem;white-space:pre-wrap;overflow-wrap:anywhere;max-height:400px;overflow-y:auto;line-height:1.7}
@@ -484,6 +487,8 @@ const T = {
     unknownCompat: "ไม่ทราบว่าใช้กับอวตาร์ตัวไหน กรุณาสอบถามทางร้าน",
     hideUnknown: "ซ่อนชุดที่ไม่ทราบว่าใช้ได้กับอวตาร์ไหน",
     showUnverified: "+{n} ชุดที่ซ่อนอยู่ (ไม่ทราบว่าใช้กับอวตาร์ตัวไหน) — กดเพื่อแสดง",
+    boothOpen: "ดูใน Booth",
+    boothFind: "ค้นหาใน Booth",
     copyText: "คัดลอกข้อความ",
     copied: "คัดลอกแล้ว!",
     startOver: "เริ่มใหม่",
@@ -595,6 +600,8 @@ const T = {
     unknownCompat: "Compatibility unknown - please verify with shop",
     hideUnknown: "Hide unknown compatibility",
     showUnverified: "+{n} hidden (unknown compatibility) — click to show",
+    boothOpen: "View on Booth",
+    boothFind: "Search Booth",
     copyText: "Copy Text",
     copied: "Copied!",
     startOver: "Start Over",
@@ -3678,6 +3685,19 @@ function renderSummary(main) {
     grid.className = 'summary-grid';
     for (const item of sec.items) {
       const card = renderCard(item, null, []);
+      // Picked items keep only name, picture and file: the link comes from the catalog, for shared builds too
+      const found = item._isAvatar ? { item: av } : findItem(itemKey(item));
+      const url = found && found.item.boothSearch;
+      if (url) {
+        const booth = document.createElement('a');
+        booth.className = 'summary-booth';
+        booth.href = url;
+        booth.target = '_blank';
+        booth.rel = 'noopener';
+        booth.textContent = t(url.includes('/items/') ? 'boothOpen' : 'boothFind') + ' ↗';
+        booth.setAttribute('aria-label', booth.textContent + ' ' + item.name);
+        card.appendChild(booth);
+      }
       grid.appendChild(card);
     }
     div.appendChild(grid);
