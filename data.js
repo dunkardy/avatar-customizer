@@ -212,7 +212,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Airi/Texture/City Cat Makeup for Airi.jpg",
           "dateAdded": 1797438608,
           "boothSearch": "https://booth.pm/en/items/9296625",
-          "trend": 34.69,
+          "trend": 34.65,
           "autoTags": [
             "finger_to_mouth",
             "choker",
@@ -906,7 +906,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798035567,
           "boothSearch": "https://booth.pm/en/items/9038515",
-          "trend": 15.82,
+          "trend": 15.81,
           "autoTags": [
             "overalls",
             "still_life",
@@ -1209,7 +1209,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1794906406,
       "boothSearch": "https://booth.pm/en/items/8942824",
-      "trend": 84.47,
+      "trend": 84.44,
       "autoTags": [
         "animal_ears",
         "dog_ears",
@@ -3091,7 +3091,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1785573950,
       "boothSearch": "https://booth.pm/en/items/7328764",
-      "trend": 63.75,
+      "trend": 63.74,
       "autoTags": [
         "animal_ears",
         "cat_ears",
@@ -3802,7 +3802,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Hanka/Texture/Rice Skin Hanka.jpg",
           "dateAdded": 1794970012,
           "boothSearch": "https://booth.pm/en/items/9123999",
-          "trend": 8.56,
+          "trend": 8.55,
           "autoTags": [
             "male_focus",
             "topless_male",
@@ -3828,7 +3828,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796314512,
           "boothSearch": "https://booth.pm/en/items/8018073",
-          "trend": 2.5,
+          "trend": 2.49,
           "autoTags": [
             "male_focus",
             "jewelry",
@@ -3914,7 +3914,7 @@ const AVATAR_DATA = {
       "gender": "male",
       "dateAdded": 1794906380,
       "boothSearch": "https://booth.pm/en/items/8591283",
-      "trend": 208.08,
+      "trend": 208.0,
       "autoTags": [
         "animal_ears",
         "cat_ears",
@@ -5208,7 +5208,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Kaguya/Texture/Kaguya Makeup & Eye Texture + Blend Shape.jpg",
           "dateAdded": 1795063639,
           "boothSearch": "https://booth.pm/en/items/8618456",
-          "trend": 12.59,
+          "trend": 12.58,
           "autoTags": [
             "collar",
             "animal_ears",
@@ -5235,7 +5235,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Kaguya/Texture/Kaguya Makeup & Eye Texture.jpg",
           "dateAdded": 1795062128,
           "boothSearch": "https://booth.pm/en/items/8615632",
-          "trend": 12.43,
+          "trend": 12.42,
           "autoTags": [
             "hat",
             "sleeves_past_fingers",
@@ -5346,7 +5346,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Kaguya/Texture/Kaguya Textures FullPack.jpg",
           "dateAdded": 1795073351,
           "boothSearch": "https://booth.pm/en/items/8615937",
-          "trend": 10.3,
+          "trend": 10.29,
           "autoTags": [
             "fang",
             "skin_fang",
@@ -5411,7 +5411,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Kaguya/Texture/Vesperdark Eye Texture.jpg",
           "dateAdded": 1798465008,
           "boothSearch": "https://booth.pm/en/items/9470668",
-          "trend": 11.61,
+          "trend": 11.58,
           "autoTags": [
             "portrait",
             "long_hair",
@@ -5790,7 +5790,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1793844583,
       "boothSearch": "https://booth.pm/en/items/8562330",
-      "trend": 135.16,
+      "trend": 135.14,
       "autoTags": [
         "animal_ears",
         "hat",
@@ -11974,7 +11974,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794973339,
           "boothSearch": "https://booth.pm/en/items/9049849",
-          "trend": 6.04,
+          "trend": 6.03,
           "autoTags": [
             "animal_ears",
             "long_hair",
@@ -12325,7 +12325,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907260,
           "boothSearch": "https://booth.pm/en/items/9104420",
-          "trend": 37.4,
+          "trend": 37.38,
           "autoTags": [
             "animal_ears",
             "shirt",
@@ -16668,7 +16668,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/KUMALY/Texture/Koakuma Makeup and Body Material.jpg",
           "dateAdded": 1796992503,
           "boothSearch": "https://booth.pm/en/items/9316175",
-          "trend": 28.36,
+          "trend": 28.32,
           "autoTags": [
             "twintails",
             "heart",
@@ -16924,7 +16924,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/KUMALY/Texture/Kumaly Makeup 1.jpg",
           "dateAdded": 1796993071,
           "boothSearch": "https://booth.pm/en/items/7946815",
-          "trend": 0.92,
+          "trend": 0.91,
           "autoTags": [
             "glasses",
             "zipper",
@@ -17452,7 +17452,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Kuroki/Texture/Kuroki Exclusive LatexMaid Eye & Makeup v1.1.jpg",
           "dateAdded": 1796320881,
           "boothSearch": "https://booth.pm/en/items/9138156",
-          "trend": 5.6,
+          "trend": 5.59,
           "autoTags": [
             "animal_ears",
             "glasses",
@@ -17503,7 +17503,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1796307607,
       "boothSearch": "https://booth.pm/en/items/8822547",
-      "trend": 57.37,
+      "trend": 57.36,
       "autoTags": [
         "animal_ears",
         "glasses",
@@ -18005,7 +18005,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Lasyusha/Texture/Body Normalmap and AOmap.jpg",
           "dateAdded": 1797963338,
           "boothSearch": "https://booth.pm/en/items/9288419",
-          "trend": 46.09,
+          "trend": 46.05,
           "autoTags": [
             "breasts",
             "gun",
@@ -20541,7 +20541,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1738462203,
       "boothSearch": "https://booth.pm/en/items/4876459",
-      "trend": 13.07,
+      "trend": 13.06,
       "autoTags": [
         "animal_ears",
         "shirt",
@@ -22789,7 +22789,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819404,
           "boothSearch": "https://booth.pm/en/items/7625022",
-          "trend": 5.23,
+          "trend": 5.35,
           "autoTags": [
             "breasts",
             "pants",
@@ -22860,7 +22860,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795442988,
           "boothSearch": "https://booth.pm/en/items/9185354",
-          "trend": 37.12,
+          "trend": 43.35,
           "autoTags": [
             "breasts",
             "ass",
@@ -22918,7 +22918,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796243120,
           "boothSearch": "https://booth.pm/en/items/7567952",
-          "trend": 2.72,
+          "trend": 2.71,
           "autoTags": [
             "underwear",
             "panties",
@@ -22994,7 +22994,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1763200843,
       "boothSearch": "https://booth.pm/en/items/7502898",
-      "trend": 56.58,
+      "trend": 56.57,
       "autoTags": [
         "animal_ears",
         "jewelry",
@@ -26196,7 +26196,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794973339,
           "boothSearch": "https://booth.pm/en/items/9049849",
-          "trend": 6.04
+          "trend": 6.03
         },
         {
           "name": "Kipfel Edition Uraran First Prize Narikiri Set",
@@ -26326,7 +26326,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907260,
           "boothSearch": "https://booth.pm/en/items/9104420",
-          "trend": 37.4
+          "trend": 37.38
         }
       ],
       "recommended": false,
@@ -27204,7 +27204,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Manuka/Texture/Manuka - Manuka Jewelry Makeup & Eye Texture.jpg",
           "dateAdded": 1795444752,
           "boothSearch": "https://booth.pm/en/items/8998490",
-          "trend": 12.67,
+          "trend": 12.66,
           "autoTags": [
             "multicolored_hair",
             "animal_ears",
@@ -31722,7 +31722,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1719271846,
           "boothSearch": "https://booth.pm/en/items/5803574",
-          "trend": 8.16,
+          "trend": 8.15,
           "autoTags": [
             "skirt",
             "thighhighs",
@@ -34639,7 +34639,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1709434445,
           "boothSearch": "https://booth.pm/en/items/5537028",
-          "trend": 7.82,
+          "trend": 7.81,
           "autoTags": [
             "thighhighs",
             "wings",
@@ -36960,7 +36960,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Marycia/Texture/Ato no Matsuri Eye and Makeup Texture.jpg",
           "dateAdded": 1796992650,
           "boothSearch": "https://booth.pm/en/items/9052197",
-          "trend": 8.38,
+          "trend": 8.37,
           "autoTags": [
             "petals",
             "ribbon",
@@ -40381,7 +40381,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/MAYO/Texture/Mayo BodyNormalmap+AOmap.jpg",
           "dateAdded": 1795455003,
           "boothSearch": "https://booth.pm/en/items/8147786",
-          "trend": 9.5,
+          "trend": 9.49,
           "autoTags": [
             "animal_ears",
             "breasts",
@@ -40924,7 +40924,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/MAYO/Texture/MAYO Mayo Travel Makeup & Eye Texture.jpg",
           "dateAdded": 1795656247,
           "boothSearch": "https://booth.pm/en/items/8148123",
-          "trend": 7.87,
+          "trend": 7.86,
           "autoTags": [
             "bandaid_on_nose",
             "bandaid_on_face",
@@ -41214,7 +41214,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/MAYO/Texture/SALE Mayo Exclusive Textures FullPack (2 Eyes, MakeUp, Body, Tongue, Sleeve, Bell).jpg",
           "dateAdded": 1796176829,
           "boothSearch": "https://booth.pm/en/items/8148118",
-          "trend": 2.96,
+          "trend": 2.95,
           "autoTags": [
             "portrait",
             "character_name",
@@ -41473,7 +41473,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1785574658,
       "boothSearch": "https://booth.pm/en/items/8122803",
-      "trend": 80.61,
+      "trend": 80.6,
       "autoTags": [
         "animal_ears",
         "hair_ornament",
@@ -41693,7 +41693,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1793787319,
       "boothSearch": "https://booth.pm/en/items/8727844",
-      "trend": 94.72,
+      "trend": 94.71,
       "autoTags": [
         "pointy_ears",
         "horns",
@@ -41746,7 +41746,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milfy/Texture/Abyssal Witch Milfy PoisonThread Makeup & Eye Texture.jpg",
           "dateAdded": 1795658505,
           "boothSearch": "https://booth.pm/en/items/9006921",
-          "trend": 40.06,
+          "trend": 40.04,
           "autoTags": [
             "mole",
             "mole_under_eye",
@@ -41762,7 +41762,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milfy/Texture/Makeup & Eye Texture 01 Milfy.jpg",
           "dateAdded": 1794970924,
           "boothSearch": "https://booth.pm/en/items/8179400",
-          "trend": 17.85,
+          "trend": 17.91,
           "autoTags": [
             "chibi",
             "chibi_inset",
@@ -41783,7 +41783,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milfy/Texture/Milfy-Milfy Makeup & Eye Texture & Face Animation.jpg",
           "dateAdded": 1795450813,
           "boothSearch": "https://booth.pm/en/items/7973526",
-          "trend": 9.68,
+          "trend": 9.71,
           "autoTags": [
             "hair_ornament",
             "twintails",
@@ -41810,7 +41810,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milfy/Texture/Milfy_make_up.jpg",
           "dateAdded": 1789015231,
           "boothSearch": "https://booth.pm/en/items/7104127",
-          "trend": 3.92,
+          "trend": 3.93,
           "autoTags": [
             "bear_ears",
             "crown",
@@ -41834,7 +41834,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milfy/Texture/Moe Moe Makeup & Eyes Glitter! [Milfy Compatible].jpg",
           "dateAdded": 1796320021,
           "boothSearch": "https://booth.pm/en/items/8181667",
-          "trend": 0.99,
+          "trend": 1.0,
           "autoTags": [
             "twintails",
             "glasses",
@@ -41860,7 +41860,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milfy/Texture/Twinkle Twinkle makeup.jpg",
           "dateAdded": 1792664817,
           "boothSearch": "https://booth.pm/en/items/8696212",
-          "trend": 26.34,
+          "trend": 26.52,
           "autoTags": [
             "animal_ears",
             "heart_hands",
@@ -42022,7 +42022,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/[Milltina] City Cat Makeup + BlendShapes 21.jpg",
           "dateAdded": 1795444290,
           "boothSearch": "https://booth.pm/en/items/9098940",
-          "trend": 14.16,
+          "trend": 14.15,
           "autoTags": [
             "animal_ears",
             "jewelry",
@@ -42128,7 +42128,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/BITE ME Makeup Set Milltina.jpg",
           "dateAdded": 1794970513,
           "boothSearch": "https://booth.pm/en/items/8976260",
-          "trend": 18.8,
+          "trend": 18.79,
           "autoTags": [
             "pointy_ears",
             "hair_ornament",
@@ -42155,7 +42155,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/Body Muscle Overlay Textures (6 Colors) Miltina Edition GUILTY Muscle.jpg",
           "dateAdded": 1795443045,
           "boothSearch": "https://booth.pm/en/items/9169060",
-          "trend": 29.25,
+          "trend": 29.78,
           "autoTags": [
             "breasts",
             "head_out_of_frame",
@@ -42206,7 +42206,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/Facade Makeup.jpg",
           "dateAdded": 1794907181,
           "boothSearch": "https://booth.pm/en/items/8991327",
-          "trend": 22.64,
+          "trend": 22.98,
           "autoTags": [
             "twintails",
             "sailor_collar",
@@ -42224,7 +42224,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/Femme Soule Makeup and Eye Texture.jpg",
           "dateAdded": 1797438928,
           "boothSearch": "https://booth.pm/en/items/9274023",
-          "trend": 13.1,
+          "trend": 13.53,
           "autoTags": [
             "heterochromia",
             "horns",
@@ -42266,7 +42266,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/libre milltina bodytexture.jpg",
           "dateAdded": 1792639875,
           "boothSearch": "https://booth.pm/en/items/9001543",
-          "trend": 38.78,
+          "trend": 39.94,
           "autoTags": [
             "breasts",
             "garter_belt",
@@ -42304,7 +42304,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/Mauve Veil Makeup & Eye Texture Milltina.jpg",
           "dateAdded": 1794970379,
           "boothSearch": "https://booth.pm/en/items/8720703",
-          "trend": 13.23,
+          "trend": 13.39,
           "autoTags": [
             "long_hair",
             "ribbon",
@@ -42319,7 +42319,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/Milltina - Milltina BlacKau Makeup & Eye Texture.jpg",
           "dateAdded": 1795449083,
           "boothSearch": "https://booth.pm/en/items/7946695",
-          "trend": 10.25,
+          "trend": 10.27,
           "autoTags": [
             "animal_ears",
             "twintails",
@@ -42340,7 +42340,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/Milltina Ashen Makeup and Face Blendshape.jpg",
           "dateAdded": 1798036384,
           "boothSearch": "https://booth.pm/en/items/8871840",
-          "trend": 3.25,
+          "trend": 3.29,
           "autoTags": [
             "animal_ears",
             "twintails",
@@ -42355,7 +42355,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/Milltina Berry Meow Makeup EyeTexture BlendShapes.jpg",
           "dateAdded": 1795617429,
           "boothSearch": "https://booth.pm/en/items/8744090",
-          "trend": 5.86,
+          "trend": 5.87,
           "autoTags": [
             "animal_hands",
             "choker",
@@ -43183,7 +43183,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/Rose Ego Makeup and Eye Texture.jpg",
           "dateAdded": 1798464687,
           "boothSearch": "https://booth.pm/en/items/9467112",
-          "trend": 131.07,
+          "trend": 130.76,
           "autoTags": [
             "long_hair",
             "bow",
@@ -43240,7 +43240,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Milltina/Texture/Super Ane Milltina Makeup and Eye Texture.jpg",
           "dateAdded": 1798464697,
           "boothSearch": "https://booth.pm/en/items/9478418",
-          "trend": 183.58,
+          "trend": 182.91,
           "autoTags": [
             "portrait",
             "choker",
@@ -43579,7 +43579,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907236,
           "boothSearch": "https://booth.pm/en/items/9001397",
-          "trend": 41.92,
+          "trend": 41.91,
           "autoTags": [
             "ghost_costume",
             "breasts",
@@ -43807,7 +43807,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791822965,
           "boothSearch": "https://booth.pm/en/items/8897752",
-          "trend": 48.04,
+          "trend": 48.03,
           "autoTags": [
             "horns",
             "breasts",
@@ -44005,7 +44005,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819411,
           "boothSearch": "https://booth.pm/en/items/9198616",
-          "trend": 118.18,
+          "trend": 118.08,
           "autoTags": [
             "breasts",
             "cleavage",
@@ -44255,7 +44255,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796308734,
           "boothSearch": "https://booth.pm/en/items/8035878",
-          "trend": 1.35,
+          "trend": 1.34,
           "autoTags": [
             "horns",
             "jacket",
@@ -45824,7 +45824,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795628919,
           "boothSearch": "https://booth.pm/en/items/8919063",
-          "trend": 4.2,
+          "trend": 4.24,
           "autoTags": [
             "male_focus",
             "short_hair",
@@ -45856,7 +45856,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798036623,
           "boothSearch": "https://booth.pm/en/items/8096318",
-          "trend": 4.53,
+          "trend": 4.54,
           "autoTags": [
             "male_focus",
             "hat",
@@ -45943,7 +45943,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1711250242,
           "boothSearch": "https://booth.pm/en/items/5463673",
-          "trend": 3.8,
+          "trend": 3.81,
           "autoTags": [
             "horns",
             "male_focus",
@@ -46002,7 +46002,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1685242508,
           "boothSearch": "https://booth.pm/en/items/4704527",
-          "trend": 1.19,
+          "trend": 1.2,
           "autoTags": [
             "animal_ears",
             "male_focus",
@@ -46513,7 +46513,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Misaki/Texture/Mellow Makeup & Body Texture Misaki.jpg",
           "dateAdded": 1795075773,
           "boothSearch": "https://booth.pm/en/items/8852123",
-          "trend": 12.0,
+          "trend": 11.99,
           "autoTags": [
             "portrait",
             "lips",
@@ -46695,7 +46695,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Misaki/Texture/Misaki Uminaki Exclusive Uruchuya Pure Desire Makeup & Eyes.jpg",
           "dateAdded": 1795634765,
           "boothSearch": "https://booth.pm/en/items/8355383",
-          "trend": 4.47,
+          "trend": 4.46,
           "autoTags": [
             "choker",
             "portrait",
@@ -46775,7 +46775,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1785574418,
       "boothSearch": "https://booth.pm/en/items/8325804",
-      "trend": 87.14,
+      "trend": 87.13,
       "autoTags": [
         "hat",
         "choker",
@@ -54355,7 +54355,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1785574279,
       "boothSearch": "https://booth.pm/en/items/7770415",
-      "trend": 45.39,
+      "trend": 45.38,
       "autoTags": [
         "animal_ears",
         "animal_ear_fluff",
@@ -54687,7 +54687,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Repi/Texture/Repi MAKEUP & EYE & Face Blendshape.jpg",
           "dateAdded": 1796819417,
           "boothSearch": "https://booth.pm/en/items/9109041",
-          "trend": 8.08,
+          "trend": 8.07,
           "autoTags": [
             "animal_ears",
             "cat_ears",
@@ -54715,7 +54715,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1794906471,
       "boothSearch": "https://booth.pm/en/items/9016663",
-      "trend": 164.75,
+      "trend": 164.69,
       "autoTags": [
         "animal_ears",
         "twintails",
@@ -56205,7 +56205,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1796306956,
       "boothSearch": "https://booth.pm/en/items/8062861",
-      "trend": 24.99,
+      "trend": 24.98,
       "autoTags": [
         "animal_ears",
         "hair_ornament",
@@ -56973,7 +56973,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Salt/Texture/Kemo Salt.jpg",
           "dateAdded": 1794907214,
           "boothSearch": "https://booth.pm/en/items/9112226",
-          "trend": 9.64,
+          "trend": 9.63,
           "autoTags": [
             "animal_ears",
             "cat_ears",
@@ -57039,7 +57039,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Salt/Texture/Salt Boy Body Texture.jpg",
           "dateAdded": 1798464937,
           "boothSearch": "https://booth.pm/en/items/9148164",
-          "trend": 20.96,
+          "trend": 20.95,
           "autoTags": [
             "male_focus",
             "underwear",
@@ -57088,7 +57088,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Salt/Texture/Salt Eye Texture Sakaime.jpg",
           "dateAdded": 1798036643,
           "boothSearch": "https://booth.pm/en/items/9219478",
-          "trend": 1.42,
+          "trend": 1.41,
           "autoTags": [
             "album_cover",
             "portrait",
@@ -57162,7 +57162,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Salt/Texture/Salt Hair Mesh and Gradient Texture.jpg",
           "dateAdded": 1796992589,
           "boothSearch": "https://booth.pm/en/items/9079974",
-          "trend": 8.63,
+          "trend": 8.62,
           "autoTags": [
             "animal_ears",
             "hair_ornament",
@@ -57214,7 +57214,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Salt/Texture/Salt Makeup & Eye & Face Blendshape 1.jpg",
           "dateAdded": 1795072496,
           "boothSearch": "https://booth.pm/en/items/9088646",
-          "trend": 5.47,
+          "trend": 5.46,
           "autoTags": [
             "headphones_around_neck",
             "headphones",
@@ -57235,7 +57235,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Salt/Texture/Salt Makeup & Eye & Face Blendshape 2.jpg",
           "dateAdded": 1796121308,
           "boothSearch": "https://booth.pm/en/items/9089572",
-          "trend": 10.65,
+          "trend": 10.64,
           "autoTags": [
             "long_hair",
             "sailor_collar",
@@ -57298,7 +57298,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Salt/Texture/Salt Skin & Eye Texture.jpg",
           "dateAdded": 1794970487,
           "boothSearch": "https://booth.pm/en/items/9078290",
-          "trend": 8.52,
+          "trend": 8.51,
           "autoTags": [
             "animal_ears",
             "underwear",
@@ -57377,7 +57377,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Salt/Texture/Starlight Makeup and Eye Texture.jpg",
           "dateAdded": 1798464782,
           "boothSearch": "https://booth.pm/en/items/9474465",
-          "trend": 37.24,
+          "trend": 37.14,
           "autoTags": [
             "animal_ears",
             "cat_ears",
@@ -58007,7 +58007,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1794906464,
       "boothSearch": "https://booth.pm/en/items/8962830",
-      "trend": 258.38,
+      "trend": 258.29,
       "autoTags": [
         "animal_ears",
         "hair_ornament",
@@ -63263,7 +63263,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1691844660,
           "boothSearch": "https://booth.pm/en/items/4961183",
-          "trend": 6.49,
+          "trend": 6.5,
           "autoTags": [
             "breasts",
             "shorts",
@@ -64325,8 +64325,8 @@ const AVATAR_DATA = {
             "Kaguya",
             "Kipfel",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Mamehinata & Kipfel 1.12",
             "Manuka",
+            "Mamehinata & Kipfel 1.12",
             "Milfy",
             "Milltina",
             "Plum",
@@ -64346,8 +64346,8 @@ const AVATAR_DATA = {
             "Fyuett",
             "Kipfel",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Mamehinata & Kipfel 1.12",
             "Manuka",
+            "Mamehinata & Kipfel 1.12",
             "Milfy",
             "Milltina",
             "Mizuki",
@@ -64375,8 +64375,8 @@ const AVATAR_DATA = {
             "Airi",
             "Ichigo",
             "KUMALY",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Shinano",
@@ -64411,8 +64411,8 @@ const AVATAR_DATA = {
             "Chocolat",
             "Eku",
             "Komano",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
             "Milfy",
             "Milltina",
@@ -64480,10 +64480,10 @@ const AVATAR_DATA = {
             "Kanata",
             "Komano",
             "Kuuta",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
-            "MAYO",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Minase",
@@ -64522,10 +64522,10 @@ const AVATAR_DATA = {
             "Eku",
             "KUMALY",
             "Komano",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
-            "MAYO",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Minase",
@@ -64612,20 +64612,20 @@ const AVATAR_DATA = {
             "Ichigo",
             "KUMALY",
             "Kaguya",
+            "Lumina",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Misaki",
             "Mizuki",
             "Plum",
             "Ramune",
-            "Selestia",
             "Salt",
             "Selena",
+            "Selestia",
             "Shinano",
             "Shinra",
             "Sio",
@@ -64635,7 +64635,7 @@ const AVATAR_DATA = {
             "Rurune"
           ],
           "boothSearch": "https://booth.pm/en/items/8428768",
-          "trend": 11.2,
+          "trend": 11.19,
           "autoTags": [
             "breasts",
             "large_breasts",
@@ -64748,11 +64748,11 @@ const AVATAR_DATA = {
           "compatibleAvatars": [
             "Kipfel",
             "Komano",
+            "Lumina",
             "Lasyusha",
             "Linne",
-            "Lumina",
-            "Mamehinata & Kipfel 1.12",
             "Manuka",
+            "Mamehinata & Kipfel 1.12",
             "Milltina",
             "Shinano",
             "Shinra",
@@ -64811,7 +64811,7 @@ const AVATAR_DATA = {
             "Shinano"
           ],
           "boothSearch": "https://booth.pm/en/items/8652034",
-          "trend": 5.11,
+          "trend": 5.1,
           "autoTags": [
             "twintails",
             "hair_ornament",
@@ -64910,8 +64910,8 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/4 Avatars CRAZY Eye Textures.zip",
           "dateAdded": 1795447643,
           "compatibleAvatars": [
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milltina"
           ],
           "boothSearch": "https://booth.pm/en/items/8897362",
@@ -64947,7 +64947,7 @@ const AVATAR_DATA = {
             "Shinra"
           ],
           "boothSearch": "https://booth.pm/en/items/8515112",
-          "trend": 7.03,
+          "trend": 7.02,
           "autoTags": [
             "heart",
             "long_hair",
@@ -65095,8 +65095,8 @@ const AVATAR_DATA = {
           "dateAdded": 1795635454,
           "compatibleAvatars": [
             "KUMALY",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Shinano"
@@ -65207,8 +65207,8 @@ const AVATAR_DATA = {
             "Alue",
             "KUMALY",
             "Komano",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milltina",
             "Shinano"
           ],
@@ -65237,8 +65237,8 @@ const AVATAR_DATA = {
             "Chocolat",
             "Kaguya",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milltina",
             "Plum",
             "Shinano"
@@ -65426,10 +65426,10 @@ const AVATAR_DATA = {
             "Chocolat",
             "Eku",
             "KUMALY",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
-            "MAYO",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Misaki",
@@ -65504,7 +65504,7 @@ const AVATAR_DATA = {
             "Lime & Chiffon 0.8965 & Chocolat 0.8965"
           ],
           "boothSearch": "https://booth.pm/en/items/8688324",
-          "trend": 8.58,
+          "trend": 8.57,
           "autoTags": [
             "twintails",
             "wand",
@@ -65603,7 +65603,7 @@ const AVATAR_DATA = {
             "Sio"
           ],
           "boothSearch": "https://booth.pm/en/items/9492492",
-          "trend": 79.15,
+          "trend": 78.91,
           "autoTags": [
             "headphones_around_neck",
             "male_focus",
@@ -65668,17 +65668,16 @@ const AVATAR_DATA = {
             "Ichigo",
             "KUMALY",
             "Keenoo Nakiya",
-            "Kikyo",
             "Kipfel",
             "Komane",
             "Komano",
+            "Lumina",
             "Lapwing",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
+            "Manuka",
             "MAYO",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Milfy",
             "Milltina",
             "Minase",
@@ -65692,12 +65691,13 @@ const AVATAR_DATA = {
             "Sio",
             "Wendy",
             "Yoll",
+            "Kikyo",
             "Lime",
             "ririka",
             "Rurune"
           ],
           "boothSearch": "https://booth.pm/en/items/7871786",
-          "trend": 23.93,
+          "trend": 23.92,
           "autoTags": [
             "skirt",
             "pleated_skirt",
@@ -65751,8 +65751,8 @@ const AVATAR_DATA = {
             "Chocolat",
             "Kipfel",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Mamehinata & Kipfel 1.12",
             "Manuka",
+            "Mamehinata & Kipfel 1.12",
             "Milltina",
             "Moe",
             "Shinano",
@@ -65812,13 +65812,13 @@ const AVATAR_DATA = {
             "Kaguya",
             "Kipfel",
             "Kuuta",
+            "Lumina",
             "Lapwing",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
+            "Manuka",
             "MAYO",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Marycia",
             "Milfy",
             "Milltina",
@@ -65854,12 +65854,12 @@ const AVATAR_DATA = {
           "dateAdded": 1751091641,
           "compatibleAvatars": [
             "Chocolat",
-            "Kikyo",
+            "Karin",
             "Kipfel",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Mamehinata & Kipfel 1.12",
             "Manuka",
+            "Mamehinata & Kipfel 1.12",
             "Marycia",
             "Milfy",
             "Milltina",
@@ -65870,13 +65870,13 @@ const AVATAR_DATA = {
             "Shinra",
             "Sio",
             "Yoll",
-            "Karin",
+            "Kikyo",
             "Lime",
             "ririka",
             "Rurune"
           ],
           "boothSearch": "https://booth.pm/en/items/6221437",
-          "trend": 15.39,
+          "trend": 15.38,
           "autoTags": [
             "portrait",
             "hair_between_eyes",
@@ -65898,19 +65898,19 @@ const AVATAR_DATA = {
             "Cian",
             "Inaba",
             "Inaba&Shiina",
-            "Kikyo",
             "Kipfel",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
+            "Manuka",
             "MORPHO",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Milltina",
             "Mizuki",
             "Moe",
             "Selestia",
             "Shinano",
             "Shinra",
-            "Sio"
+            "Sio",
+            "Kikyo"
           ],
           "boothSearch": "https://booth.pm/en/items/5524850",
           "trend": 5.72,
@@ -65975,8 +65975,8 @@ const AVATAR_DATA = {
             "KUMALY",
             "Kaguya",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Moe",
@@ -66034,8 +66034,8 @@ const AVATAR_DATA = {
           "dateAdded": 1795634313,
           "compatibleAvatars": [
             "Airi",
-            "Lasyusha",
             "Lumina",
+            "Lasyusha",
             "Manuka",
             "Milltina",
             "Shinano",
@@ -66061,11 +66061,11 @@ const AVATAR_DATA = {
           "dateAdded": 1763201186,
           "compatibleAvatars": [
             "Airi",
-            "Kikyo",
             "Manuka",
             "Moe",
             "Shinra",
-            "Sio"
+            "Sio",
+            "Kikyo"
           ],
           "boothSearch": "https://booth.pm/en/items/5921659",
           "trend": 10.01,
@@ -66092,16 +66092,15 @@ const AVATAR_DATA = {
             "Chocolat",
             "Hanka",
             "Kanata",
-            "Kikyo",
             "Kipfel",
             "Komano",
             "Kuuta",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
+            "Manuka",
             "Mafuyu",
             "Mamehinata",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Marycia",
             "Milfy",
             "Milltina",
@@ -66111,6 +66110,7 @@ const AVATAR_DATA = {
             "Shinano",
             "Shinra",
             "Sio",
+            "Kikyo",
             "Lime",
             "Rurune"
           ],
@@ -66196,7 +66196,7 @@ const AVATAR_DATA = {
             "Suzuya"
           ],
           "boothSearch": "https://booth.pm/en/items/8766762",
-          "trend": 9.31,
+          "trend": 9.3,
           "autoTags": [
             "male_focus",
             "bandaid",
@@ -66288,10 +66288,10 @@ const AVATAR_DATA = {
             "KUMALY",
             "Komano",
             "Kuuta",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
-            "MAYO",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Minase",
@@ -66333,8 +66333,8 @@ const AVATAR_DATA = {
             "Lapwing",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Linne",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Marycia",
             "Milfy",
             "Milltina",
@@ -66347,7 +66347,7 @@ const AVATAR_DATA = {
             "Rurune"
           ],
           "boothSearch": "https://booth.pm/en/items/8823085",
-          "trend": 43.86,
+          "trend": 43.85,
           "autoTags": [
             "braid",
             "long_hair",
@@ -66469,7 +66469,7 @@ const AVATAR_DATA = {
             "Salt"
           ],
           "boothSearch": "https://booth.pm/en/items/9080723",
-          "trend": 15.91,
+          "trend": 15.9,
           "autoTags": [
             "animal_ears",
             "animal_ear_fluff",
@@ -66536,13 +66536,13 @@ const AVATAR_DATA = {
             "Ichigo",
             "KUMALY",
             "Kanata",
-            "Kikyo",
+            "Karin",
             "Komano",
+            "Lumina",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Mizuki",
@@ -66553,7 +66553,7 @@ const AVATAR_DATA = {
             "Shinano",
             "Shinra",
             "Sio",
-            "Karin",
+            "Kikyo",
             "Lime",
             "ririka",
             "Rurune"
@@ -66734,12 +66734,12 @@ const AVATAR_DATA = {
             "Manuka",
             "Minase",
             "Moe",
-            "Rindo",
             "Selestia",
             "Shinano",
             "Shinra",
             "Sio",
-            "Lime"
+            "Lime",
+            "Rindo"
           ],
           "boothSearch": "https://booth.pm/en/items/6505215",
           "trend": 1.03,
@@ -66759,14 +66759,14 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/Cygnus EYE Texture (Full set).rar",
           "dateAdded": 1698113473,
           "compatibleAvatars": [
-            "Kikyo",
+            "Karin",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
             "Minase",
             "Moe",
             "Selestia",
             "Shinra",
-            "Karin",
+            "Kikyo",
             "Lime",
             "Maki",
             "Sophina"
@@ -66797,14 +66797,14 @@ const AVATAR_DATA = {
             "Chiffon",
             "Chocolat",
             "KUMALY",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Milltina",
             "Misaki",
             "Shinano"
           ],
           "boothSearch": "https://booth.pm/en/items/8095959",
-          "trend": 5.98,
+          "trend": 5.97,
           "autoTags": [
             "animal_ears",
             "multicolored_hair",
@@ -66872,9 +66872,9 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/divine_sight_-_biohazard.rar",
           "dateAdded": 1690379703,
           "compatibleAvatars": [
-            "Kikyo",
             "Moe",
-            "Selestia"
+            "Selestia",
+            "Kikyo"
           ],
           "boothSearch": "https://booth.pm/en/items/4924987",
           "trend": 0.47,
@@ -66903,9 +66903,9 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/divine_sight_-_deviance.rar",
           "dateAdded": 1691844552,
           "compatibleAvatars": [
-            "Kikyo",
             "Moe",
-            "Selestia"
+            "Selestia",
+            "Kikyo"
           ],
           "boothSearch": "https://booth.pm/en/items/4986249",
           "trend": 0.53,
@@ -67014,12 +67014,12 @@ const AVATAR_DATA = {
             "KUMALY",
             "Keenoo Nakiya",
             "Komano",
+            "Lumina",
             "Lapwing",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Marycia",
             "Milfy",
             "Milltina",
@@ -67055,8 +67055,8 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/Dragon Scale Texture 10 Avatar Compatible.zip",
           "dateAdded": 1795629903,
           "compatibleAvatars": [
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "MAYO",
             "Shinano",
             "Lime"
@@ -67126,7 +67126,7 @@ const AVATAR_DATA = {
             "Shinano"
           ],
           "boothSearch": "https://booth.pm/en/items/9335410",
-          "trend": 50.23,
+          "trend": 50.17,
           "autoTags": [
             "breasts",
             "nipples",
@@ -67157,11 +67157,11 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/Eye Texture_Fullset.rar",
           "dateAdded": 1738465789,
           "compatibleAvatars": [
-            "Kikyo",
             "Milltina",
             "Selestia",
             "ciel",
-            "Grus"
+            "Grus",
+            "Kikyo"
           ],
           "boothSearch": "https://booth.pm/en/search/Eye%20Texture",
           "autoTags": [
@@ -67217,15 +67217,15 @@ const AVATAR_DATA = {
           "dateAdded": 1712987683,
           "compatibleAvatars": [
             "Chiffon",
-            "Kikyo",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Mafuyu",
             "Manuka",
+            "Mafuyu",
             "Minase",
             "Moe",
             "Selestia",
             "Shinra",
             "Wolferia",
+            "Kikyo",
             "Lime"
           ],
           "boothSearch": "https://booth.pm/en/search/Eye%20Texture%20Blanche",
@@ -67320,12 +67320,12 @@ const AVATAR_DATA = {
             "Kaguya",
             "Kipfel",
             "Komano",
+            "Lumina",
             "Lapwing",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
+            "Manuka",
             "MAYO",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Milfy",
             "Milltina",
             "Misaki",
@@ -67351,9 +67351,9 @@ const AVATAR_DATA = {
           "dateAdded": 1743474215,
           "compatibleAvatars": [
             "Kipfel",
+            "Manuka",
             "Mamehinata",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Milltina",
             "Sio",
             "ririka"
@@ -67480,10 +67480,10 @@ const AVATAR_DATA = {
             "Airi",
             "Chiffon",
             "Chocolat",
+            "Lumina",
             "Lasyusha",
             "Liloumois",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
             "Manuka",
             "Milltina",
             "Moe",
@@ -67667,8 +67667,8 @@ const AVATAR_DATA = {
             "Ichigo",
             "Kipfel",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Mamehinata & Kipfel 1.12",
             "Manuka",
+            "Mamehinata & Kipfel 1.12",
             "Milltina",
             "Moe",
             "Selestia",
@@ -67702,7 +67702,7 @@ const AVATAR_DATA = {
             "Suzuya"
           ],
           "boothSearch": "https://booth.pm/en/items/8187487",
-          "trend": 20.54,
+          "trend": 20.53,
           "autoTags": [
             "male_focus",
             "mole",
@@ -67724,8 +67724,8 @@ const AVATAR_DATA = {
             "Chiffon",
             "Chocolat",
             "Eku",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
             "Milfy",
             "Milltina",
@@ -67798,8 +67798,8 @@ const AVATAR_DATA = {
             "Kanata",
             "Kipfel",
             "Lasyusha",
-            "Mamehinata & Kipfel 1.12",
             "Manuka",
+            "Mamehinata & Kipfel 1.12",
             "Milltina",
             "Shinra",
             "Rurune"
@@ -67827,9 +67827,9 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/Kintsugi Emission Tattoo Pack 10 Avatars [4K Textures] Gold Repair.zip",
           "dateAdded": 1796311931,
           "compatibleAvatars": [
+            "Lumina",
             "Lapwing",
             "Lasyusha",
-            "Lumina",
             "Manuka",
             "Milltina",
             "Shinano",
@@ -68070,6 +68070,7 @@ const AVATAR_DATA = {
             "Echo",
             "Eku",
             "Elgha",
+            "Eno3D",
             "Euphorika",
             "Fe",
             "Fetinja",
@@ -68375,10 +68376,10 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/Lily Tattoo Set for 11 Avatars [VRC-Compatible Decal].zip",
           "dateAdded": 1795633052,
           "compatibleAvatars": [
-            "Lasyusha",
             "Lumina",
-            "MAYO",
+            "Lasyusha",
             "Manuka",
+            "MAYO",
             "Milltina",
             "Shinano",
             "Shinra",
@@ -68443,10 +68444,10 @@ const AVATAR_DATA = {
             "Eku",
             "KUMALY",
             "Komano",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
-            "MAYO",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Minase",
@@ -68513,19 +68514,18 @@ const AVATAR_DATA = {
             "Ichigo",
             "KUMALY",
             "Kaguya",
-            "Kikyo",
             "Kipfel",
+            "Lumina",
             "Lapwing",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Linne",
-            "Lumina",
             "Lunary",
+            "Manuka",
             "MAYO",
             "Mafuyu",
             "Mamehinata",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Marycia",
             "Milfy",
             "Milltina",
@@ -68535,16 +68535,17 @@ const AVATAR_DATA = {
             "Nagi",
             "Plum",
             "Ramune",
-            "Rindo",
-            "Selestia",
             "Salt",
             "Selena",
+            "Selestia",
             "Shinano",
             "Shinra",
             "Shiratsume",
             "Sio",
             "Wolferia",
+            "Kikyo",
             "Maya",
+            "Rindo",
             "Rurune"
           ],
           "boothSearch": "https://booth.pm/en/items/8543192",
@@ -68656,10 +68657,10 @@ const AVATAR_DATA = {
             "Chocolat",
             "Eku",
             "KUMALY",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
-            "MAYO",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Plum",
@@ -68738,7 +68739,7 @@ const AVATAR_DATA = {
             "Shinano"
           ],
           "boothSearch": "https://booth.pm/en/items/9142530",
-          "trend": 223.59,
+          "trend": 223.23,
           "autoTags": [
             "moon",
             "dress",
@@ -68766,13 +68767,13 @@ const AVATAR_DATA = {
             "Fyuett",
             "Kaguya",
             "Kipfel",
+            "Lumina",
             "Lapwing",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
+            "Manuka",
             "MAYO",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Marycia",
             "Milfy",
             "Milltina",
@@ -68858,11 +68859,11 @@ const AVATAR_DATA = {
             "KUMALY",
             "Kipfel",
             "Kuuta",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
+            "Manuka",
             "MAYO",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Milfy",
             "Milltina",
             "Misaki",
@@ -68874,7 +68875,7 @@ const AVATAR_DATA = {
             "Rurune"
           ],
           "boothSearch": "https://booth.pm/en/items/9226129",
-          "trend": 12.44,
+          "trend": 12.43,
           "autoTags": [
             "flower",
             "portrait",
@@ -68924,8 +68925,8 @@ const AVATAR_DATA = {
             "Chiffon",
             "Chocolat",
             "KUMALY",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
             "Milfy",
             "Milltina",
@@ -69049,12 +69050,12 @@ const AVATAR_DATA = {
           "compatibleAvatars": [
             "Airi",
             "Kaguya",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Shinano"
           ],
           "boothSearch": "https://booth.pm/en/items/8840554",
-          "trend": 16.12,
+          "trend": 16.11,
           "autoTags": [
             "underwear",
             "animal_ears",
@@ -69098,7 +69099,7 @@ const AVATAR_DATA = {
             "Shinano"
           ],
           "boothSearch": "https://booth.pm/en/items/8435107",
-          "trend": 10.02,
+          "trend": 10.01,
           "autoTags": [
             "long_hair",
             "maid_headdress",
@@ -69151,17 +69152,17 @@ const AVATAR_DATA = {
             "Chocolat",
             "Eku",
             "KUMALY",
-            "Kikyo",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Mafuyu",
             "Manuka",
+            "Mafuyu",
             "Milfy",
             "Milltina",
             "Plum",
             "Ramune",
             "Riru",
             "Shinano",
-            "Sio"
+            "Sio",
+            "Kikyo"
           ],
           "boothSearch": "https://booth.pm/en/items/7537514",
           "trend": 6.71,
@@ -69188,16 +69189,15 @@ const AVATAR_DATA = {
             "KUMALY",
             "Kaguya",
             "Kaya",
-            "Kikyo",
             "Kipfel",
             "Komane",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lunary",
+            "Manuka",
             "MAYO",
             "Mafuyu",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Milfy",
             "Milltina",
             "Misaki",
@@ -69209,7 +69209,8 @@ const AVATAR_DATA = {
             "Shinano",
             "Sio",
             "SiuSiu",
-            "Utona"
+            "Utona",
+            "Kikyo"
           ],
           "boothSearch": "https://booth.pm/en/items/8458026",
           "trend": 5.98,
@@ -69283,8 +69284,8 @@ const AVATAR_DATA = {
             "KUMALY",
             "Kaguya",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Ramune",
@@ -69419,16 +69420,15 @@ const AVATAR_DATA = {
             "Fyuett",
             "KUMALY",
             "Kanata",
-            "Kikyo",
             "Kipfel",
             "Komano",
             "Kuuta",
+            "Lumina",
             "Lapwing",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
+            "Manuka",
             "MAYO",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Marycia",
             "Milfy",
             "Milltina",
@@ -69442,6 +69442,7 @@ const AVATAR_DATA = {
             "Shiratsume",
             "Sio",
             "Grus",
+            "Kikyo",
             "Lime",
             "Rurune"
           ],
@@ -69615,15 +69616,15 @@ const AVATAR_DATA = {
             "KUMALY",
             "Kaguya",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milltina",
             "Misaki",
             "Mizuki",
             "Plum",
             "Ramune",
-            "Selestia",
             "Selena",
+            "Selestia",
             "Shinano",
             "YUMEKA",
             "Lime",
@@ -69669,12 +69670,12 @@ const AVATAR_DATA = {
             "KUMALY",
             "Kaguya",
             "Kipfel",
+            "Lumina",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Linne",
-            "Lumina",
+            "Manuka",
             "MAYO",
             "Mamehinata & Kipfel 1.12",
-            "Manuka",
             "Milfy",
             "Milltina",
             "Misaki",
@@ -69759,20 +69760,20 @@ const AVATAR_DATA = {
             "Eku",
             "Ichigo",
             "KUMALY",
-            "Kikyo",
+            "Lumina",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
             "Manuka",
             "Milfy",
             "Milltina",
             "Moe",
-            "Rindo",
             "Selestia",
             "Shinano",
             "Shinra",
             "Sio",
             "Uruki",
+            "Kikyo",
+            "Rindo",
             "Rurune"
           ],
           "boothSearch": "https://booth.pm/en/items/6587731",
@@ -69810,7 +69811,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/Set_03_HeartDevil_FullSet.rar",
           "dateAdded": 1708909393,
           "compatibleAvatars": [
-            "Kikyo",
+            "Karin",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
             "Minase",
@@ -69818,7 +69819,7 @@ const AVATAR_DATA = {
             "Selestia",
             "Shinra",
             "Grus",
-            "Karin",
+            "Kikyo",
             "Lime",
             "Maya",
             "Sophina"
@@ -69941,7 +69942,7 @@ const AVATAR_DATA = {
             "Milfy"
           ],
           "boothSearch": "https://booth.pm/en/items/7814573",
-          "trend": 17.23,
+          "trend": 17.22,
           "autoTags": [
             "bear_ears",
             "animal_ears",
@@ -69967,8 +69968,8 @@ const AVATAR_DATA = {
           "compatibleAvatars": [
             "Keenoo Nakiya",
             "Komano",
-            "Lasyusha",
             "Lumina",
+            "Lasyusha",
             "Midaris",
             "Milltina",
             "Minase",
@@ -70049,9 +70050,9 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/SpiderLily Tattoos 7 Avatars [4K Textures] Chrysanthemum Tattoo.zip",
           "dateAdded": 1795631893,
           "compatibleAvatars": [
+            "Lumina",
             "Lapwing",
             "Lasyusha",
-            "Lumina",
             "Manuka",
             "Milltina",
             "Shinra",
@@ -70086,10 +70087,10 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/StarEyes_V1.0.zip",
           "dateAdded": 1724652498,
           "compatibleAvatars": [
-            "Kikyo",
             "Minase",
             "Moe",
-            "Selestia"
+            "Selestia",
+            "Kikyo"
           ],
           "boothSearch": "https://booth.pm/en/items/4919785",
           "trend": 0.44,
@@ -70149,13 +70150,12 @@ const AVATAR_DATA = {
             "Hanka",
             "Ichigo",
             "Kanata",
-            "Kikyo",
             "Komano",
             "Kuuta",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Mafuyu",
             "Manuka",
+            "Mafuyu",
             "Marycia",
             "Milfy",
             "Milltina",
@@ -70165,6 +70165,7 @@ const AVATAR_DATA = {
             "Shinano",
             "Shinra",
             "Sio",
+            "Kikyo",
             "Lime",
             "Rurune"
           ],
@@ -70190,13 +70191,13 @@ const AVATAR_DATA = {
             "Chocolat",
             "Ichigo",
             "KUMALY",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
             "Milltina",
-            "Rindo",
             "Selestia",
             "Shinano",
+            "Rindo",
             "Rurune"
           ],
           "boothSearch": "https://booth.pm/en/items/8072306",
@@ -70232,13 +70233,13 @@ const AVATAR_DATA = {
           "dateAdded": 1778052925,
           "compatibleAvatars": [
             "Chiffon",
-            "Kikyo",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
-            "Rindo",
             "Selestia",
             "ciel",
-            "nayu"
+            "Kikyo",
+            "nayu",
+            "Rindo"
           ],
           "boothSearch": "https://booth.pm/en/items/5291650",
           "trend": 4.41,
@@ -70288,11 +70289,11 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sets/Texture/SweetCandy_Fullpack.rar",
           "dateAdded": 1714605246,
           "compatibleAvatars": [
-            "Kikyo",
             "Manuka",
             "Moe",
             "Selestia",
-            "Sio"
+            "Sio",
+            "Kikyo"
           ],
           "boothSearch": "https://booth.pm/en/items/5652574",
           "trend": 0.8,
@@ -70340,9 +70341,9 @@ const AVATAR_DATA = {
             "KUMALY",
             "Komano",
             "Kyalong",
+            "Lumina",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
             "Manuka",
             "Milltina",
             "Mizuki",
@@ -70380,10 +70381,10 @@ const AVATAR_DATA = {
             "Eku",
             "KUMALY",
             "Kaguya",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
-            "MAYO",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Plum",
@@ -70450,12 +70451,12 @@ const AVATAR_DATA = {
           "dateAdded": 1712281313,
           "compatibleAvatars": [
             "Chiffon",
+            "Imeris",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
             "Minase",
             "Selestia",
-            "Shinra",
-            "Imeris"
+            "Shinra"
           ],
           "boothSearch": "https://booth.pm/en/search/Wet%20Body",
           "autoTags": [
@@ -70479,12 +70480,12 @@ const AVATAR_DATA = {
             "Eku",
             "KUMALY",
             "Kaguya",
+            "Lumina",
             "Lasyusha",
             "Liloumois",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Lumina",
-            "MAYO",
             "Manuka",
+            "MAYO",
             "Milfy",
             "Milltina",
             "Misaki",
@@ -70533,8 +70534,8 @@ const AVATAR_DATA = {
             "Kipfel",
             "Lasyusha",
             "Lime & Chiffon 0.8965 & Chocolat 0.8965",
-            "Mamehinata & Kipfel 1.12",
             "Manuka",
+            "Mamehinata & Kipfel 1.12",
             "Mizuki",
             "Selestia",
             "Shinano",
@@ -70629,8 +70630,8 @@ const AVATAR_DATA = {
             "Kanata",
             "Komano",
             "Kuuta",
-            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Lumina",
+            "Lime & Chiffon 0.8965 & Chocolat 0.8965",
             "Manuka",
             "Milfy",
             "Milltina",
@@ -70716,7 +70717,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795614377,
           "boothSearch": "https://booth.pm/en/items/8314089",
-          "trend": 7.0,
+          "trend": 6.99,
           "autoTags": [
             "long_hair",
             "pants",
@@ -71023,7 +71024,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794909167,
           "boothSearch": "https://booth.pm/en/items/9052853",
-          "trend": 63.45,
+          "trend": 63.43,
           "autoTags": [
             "glasses",
             "animal_ears",
@@ -71140,7 +71141,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819477,
           "boothSearch": "https://booth.pm/en/items/9208574",
-          "trend": 31.32,
+          "trend": 31.29,
           "autoTags": [
             "breasts",
             "mole",
@@ -72881,7 +72882,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792663944,
           "boothSearch": "https://booth.pm/en/items/8722058",
-          "trend": 34.96,
+          "trend": 34.95,
           "autoTags": [
             "breasts",
             "maid",
@@ -73243,7 +73244,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795455541,
           "boothSearch": "https://booth.pm/en/items/8757525",
-          "trend": 7.67,
+          "trend": 7.66,
           "autoTags": [
             "bodysuit",
             "closed_eyes",
@@ -73727,7 +73728,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795446281,
           "boothSearch": "https://booth.pm/en/items/8519359",
-          "trend": 9.72,
+          "trend": 9.71,
           "autoTags": [
             "mecha",
             "robot",
@@ -73821,7 +73822,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795445903,
           "boothSearch": "https://booth.pm/en/items/8277025",
-          "trend": 10.16,
+          "trend": 10.15,
           "autoTags": [
             "skirt",
             "jacket",
@@ -73883,7 +73884,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795627423,
           "boothSearch": "https://booth.pm/en/items/9170453",
-          "trend": 118.15,
+          "trend": 118.08,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -73940,7 +73941,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796724750,
           "boothSearch": "https://booth.pm/en/items/9231657",
-          "trend": 155.34,
+          "trend": 155.2,
           "autoTags": [
             "cow_print",
             "breasts",
@@ -74240,7 +74241,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792207918,
           "boothSearch": "https://booth.pm/en/items/8827605",
-          "trend": 19.0,
+          "trend": 18.99,
           "autoTags": [
             "shirt",
             "breasts",
@@ -74485,7 +74486,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792669075,
           "boothSearch": "https://booth.pm/en/items/7973118",
-          "trend": 25.17,
+          "trend": 25.16,
           "autoTags": [
             "pants",
             "long_hair",
@@ -74863,7 +74864,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792577981,
           "boothSearch": "https://booth.pm/en/items/8280912",
-          "trend": 28.07,
+          "trend": 28.06,
           "autoTags": [
             "necktie",
             "shirt",
@@ -75004,7 +75005,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792578319,
           "boothSearch": "https://booth.pm/en/items/8354795",
-          "trend": 26.09,
+          "trend": 26.08,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -75083,7 +75084,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795443029,
           "boothSearch": "https://booth.pm/en/items/9170320",
-          "trend": 18.29,
+          "trend": 18.27,
           "autoTags": [
             "short_hair",
             "jacket",
@@ -75281,7 +75282,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791953813,
           "boothSearch": "https://booth.pm/en/items/8549425",
-          "trend": 74.48,
+          "trend": 74.47,
           "autoTags": [
             "shirt",
             "v",
@@ -75507,7 +75508,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792574593,
           "boothSearch": "https://booth.pm/en/items/8492939",
-          "trend": 26.0,
+          "trend": 25.99,
           "autoTags": [
             "dress",
             "lolita_fashion",
@@ -75603,7 +75604,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792055978,
           "boothSearch": "https://booth.pm/en/items/8685209",
-          "trend": 35.81,
+          "trend": 35.8,
           "autoTags": [
             "animal_ears",
             "tail",
@@ -75964,7 +75965,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796120645,
           "boothSearch": "https://booth.pm/en/items/9173453",
-          "trend": 18.95,
+          "trend": 18.94,
           "autoTags": [
             "long_hair",
             "mouth_mask",
@@ -76007,7 +76008,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122359,
           "boothSearch": "https://booth.pm/en/items/9219655",
-          "trend": 96.63,
+          "trend": 96.56,
           "autoTags": [
             "breasts",
             "underwear",
@@ -76058,7 +76059,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796120655,
           "boothSearch": "https://booth.pm/en/items/9225948",
-          "trend": 36.01,
+          "trend": 35.99,
           "autoTags": [
             "animal_ears",
             "sweater",
@@ -76099,7 +76100,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795442708,
           "boothSearch": "https://booth.pm/en/items/9160128",
-          "trend": 61.09,
+          "trend": 61.06,
           "autoTags": [
             "torn_clothes",
             "animal_ears",
@@ -76532,7 +76533,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1716103783,
           "boothSearch": "https://booth.pm/en/items/5451497",
-          "trend": 12.66,
+          "trend": 12.65,
           "autoTags": [
             "breasts",
             "cross",
@@ -76673,7 +76674,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1709690914,
           "boothSearch": "https://booth.pm/en/items/5537028",
-          "trend": 7.82,
+          "trend": 7.81,
           "autoTags": [
             "long_hair",
             "skirt",
@@ -78202,7 +78203,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795630748,
           "boothSearch": "https://booth.pm/en/items/8763089",
-          "trend": 4.4,
+          "trend": 4.39,
           "autoTags": [
             "hat",
             "jacket",
@@ -78253,7 +78254,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795443657,
           "boothSearch": "https://booth.pm/en/items/9064775",
-          "trend": 32.12,
+          "trend": 32.11,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -78458,7 +78459,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792057629,
           "boothSearch": "https://booth.pm/en/items/8562258",
-          "trend": 41.26,
+          "trend": 41.25,
           "autoTags": [
             "dress",
             "hat",
@@ -78515,7 +78516,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1786092152,
           "boothSearch": "https://booth.pm/en/items/8562969",
-          "trend": 38.1,
+          "trend": 38.09,
           "autoTags": [
             "breasts",
             "kimono",
@@ -78631,7 +78632,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792664022,
           "boothSearch": "https://booth.pm/en/items/8662921",
-          "trend": 42.07,
+          "trend": 42.06,
           "autoTags": [
             "headphones",
             "hood",
@@ -78689,7 +78690,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791971225,
           "boothSearch": "https://booth.pm/en/items/8730042",
-          "trend": 50.11,
+          "trend": 50.1,
           "autoTags": [
             "breasts",
             "leotard",
@@ -78745,7 +78746,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792664153,
           "boothSearch": "https://booth.pm/en/items/8795724",
-          "trend": 26.21,
+          "trend": 26.2,
           "autoTags": [
             "pants",
             "short_hair",
@@ -78816,7 +78817,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795488408,
           "boothSearch": "https://booth.pm/en/items/8836236",
-          "trend": 67.51,
+          "trend": 67.5,
           "autoTags": [
             "hoodie",
             "hood",
@@ -78867,7 +78868,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796726810,
           "boothSearch": "https://booth.pm/en/items/9037313",
-          "trend": 22.91,
+          "trend": 22.9,
           "autoTags": [
             "sweater",
             "long_hair",
@@ -79099,7 +79100,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795488410,
           "boothSearch": "https://booth.pm/en/items/9178793",
-          "trend": 89.68,
+          "trend": 89.63,
           "autoTags": [
             "animal_ears",
             "sweater",
@@ -79219,7 +79220,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796121635,
           "boothSearch": "https://booth.pm/en/items/8719404",
-          "trend": 61.85,
+          "trend": 61.82,
           "autoTags": [
             "animal_ears",
             "gloves",
@@ -79401,7 +79402,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795658723,
           "boothSearch": "https://booth.pm/en/items/9110349",
-          "trend": 18.76,
+          "trend": 18.75,
           "autoTags": [
             "long_hair",
             "skirt",
@@ -79453,7 +79454,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795657712,
           "boothSearch": "https://booth.pm/en/items/8683961",
-          "trend": 16.82,
+          "trend": 16.81,
           "autoTags": [
             "thigh_pouch",
             "long_hair",
@@ -79657,7 +79658,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795444258,
           "boothSearch": "https://booth.pm/en/items/8998266",
-          "trend": 20.74,
+          "trend": 20.73,
           "autoTags": [
             "male_focus",
             "shirt",
@@ -79799,7 +79800,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795542356,
           "boothSearch": "https://booth.pm/en/items/4527516",
-          "trend": 15.92,
+          "trend": 15.91,
           "autoTags": [
             "breasts",
             "head_out_of_frame",
@@ -79906,7 +79907,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791948821,
           "boothSearch": "https://booth.pm/en/items/8765890",
-          "trend": 74.01,
+          "trend": 74.0,
           "autoTags": [
             "wings",
             "thighhighs",
@@ -79984,7 +79985,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791821882,
           "boothSearch": "https://booth.pm/en/items/8957405",
-          "trend": 31.18,
+          "trend": 31.17,
           "autoTags": [
             "animal_costume",
             "outdoors",
@@ -80452,7 +80453,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795442793,
           "boothSearch": "https://booth.pm/en/items/9160250",
-          "trend": 44.82,
+          "trend": 44.8,
           "autoTags": [
             "bodysuit",
             "breasts",
@@ -80498,7 +80499,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796121145,
           "boothSearch": "https://booth.pm/en/items/9235457",
-          "trend": 45.2,
+          "trend": 45.17,
           "autoTags": [
             "skirt",
             "thighhighs",
@@ -80834,7 +80835,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795443194,
           "boothSearch": "https://booth.pm/en/items/9149450",
-          "trend": 34.47,
+          "trend": 34.45,
           "autoTags": [
             "short_hair",
             "glasses",
@@ -81580,7 +81581,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791816342,
           "boothSearch": "https://booth.pm/en/items/8924594",
-          "trend": 85.26,
+          "trend": 85.24,
           "autoTags": [
             "animal_ears",
             "pantyhose",
@@ -81726,7 +81727,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1713431895,
           "boothSearch": "https://booth.pm/en/items/5646504",
-          "trend": 13.11,
+          "trend": 13.1,
           "autoTags": [
             "japanese_clothes",
             "torii",
@@ -81882,7 +81883,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791974713,
           "boothSearch": "https://booth.pm/en/items/8803032",
-          "trend": 43.76,
+          "trend": 43.75,
           "autoTags": [
             "animal_ears",
             "long_hair",
@@ -81963,7 +81964,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819479,
           "boothSearch": "https://booth.pm/en/items/9219105",
-          "trend": 42.54,
+          "trend": 42.51,
           "autoTags": [
             "breasts",
             "pantyhose",
@@ -82075,7 +82076,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791823566,
           "boothSearch": "https://booth.pm/en/items/8878359",
-          "trend": 41.84,
+          "trend": 41.83,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -82144,7 +82145,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819075,
           "boothSearch": "https://booth.pm/en/items/9185940",
-          "trend": 79.82,
+          "trend": 79.78,
           "autoTags": [
             "skirt",
             "thighhighs",
@@ -82561,7 +82562,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795070532,
           "boothSearch": "https://booth.pm/en/items/7850257",
-          "trend": 12.78,
+          "trend": 12.77,
           "autoTags": [
             "animal_ears",
             "cat_ears",
@@ -82969,7 +82970,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791814996,
           "boothSearch": "https://booth.pm/en/items/8959047",
-          "trend": 111.25,
+          "trend": 111.22,
           "autoTags": [
             "dress",
             "long_sleeves",
@@ -83073,7 +83074,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464790,
           "boothSearch": "https://booth.pm/en/items/9148524",
-          "trend": 42.18,
+          "trend": 42.16,
           "autoTags": [
             "animal_ears",
             "jacket",
@@ -83245,7 +83246,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908334,
           "boothSearch": "https://booth.pm/en/items/9016476",
-          "trend": 43.14,
+          "trend": 43.12,
           "autoTags": [
             "school_uniform",
             "umbrella",
@@ -83684,7 +83685,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792236408,
           "boothSearch": "https://booth.pm/en/items/8215331",
-          "trend": 29.66,
+          "trend": 29.65,
           "autoTags": [
             "dress",
             "braid",
@@ -83813,7 +83814,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792055559,
           "boothSearch": "https://booth.pm/en/items/8707535",
-          "trend": 36.73,
+          "trend": 36.72,
           "autoTags": [
             "long_hair",
             "thighhighs",
@@ -83990,7 +83991,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1786090248,
           "boothSearch": "https://booth.pm/en/items/8180096",
-          "trend": 11.76,
+          "trend": 11.75,
           "autoTags": [
             "unconventional_maid",
             "animal_ears",
@@ -84298,7 +84299,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795064458,
           "boothSearch": "https://booth.pm/en/items/7599625",
-          "trend": 12.04,
+          "trend": 12.03,
           "autoTags": [
             "navel_piercing",
             "twintails",
@@ -84347,7 +84348,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791982815,
           "boothSearch": "https://booth.pm/en/items/8867122",
-          "trend": 30.47,
+          "trend": 30.46,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -84404,7 +84405,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1793780447,
           "boothSearch": "https://booth.pm/en/items/7985374",
-          "trend": 21.82,
+          "trend": 21.81,
           "autoTags": [
             "animal_ears",
             "skirt",
@@ -84518,7 +84519,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795069467,
           "boothSearch": "https://booth.pm/en/items/8099091",
-          "trend": 12.16,
+          "trend": 12.15,
           "autoTags": [
             "multicolored_hair",
             "twintails",
@@ -84653,7 +84654,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792070661,
           "boothSearch": "https://booth.pm/en/items/8522108",
-          "trend": 33.01,
+          "trend": 33.0,
           "autoTags": [
             "swimsuit",
             "breasts",
@@ -84750,7 +84751,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1761971066,
           "boothSearch": "https://booth.pm/en/items/6964558",
-          "trend": 5.54,
+          "trend": 5.53,
           "autoTags": [
             "braid",
             "long_hair",
@@ -85066,7 +85067,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1793778414,
           "boothSearch": "https://booth.pm/en/items/7633956",
-          "trend": 25.12,
+          "trend": 25.11,
           "autoTags": [
             "skirt",
             "pantyhose",
@@ -85233,7 +85234,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797438595,
           "boothSearch": "https://booth.pm/en/items/9154641",
-          "trend": 61.87,
+          "trend": 61.84,
           "autoTags": [
             "animal_ears",
             "cat_ears",
@@ -85485,7 +85486,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794976314,
           "boothSearch": "https://booth.pm/en/items/8710651",
-          "trend": 17.39,
+          "trend": 17.38,
           "autoTags": [
             "necktie",
             "skirt",
@@ -85543,7 +85544,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908864,
           "boothSearch": "https://booth.pm/en/items/9027237",
-          "trend": 126.86,
+          "trend": 126.81,
           "autoTags": [
             "pointy_ears",
             "goggles_on_head",
@@ -85628,7 +85629,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794909191,
           "boothSearch": "https://booth.pm/en/items/9053378",
-          "trend": 103.07,
+          "trend": 103.03,
           "autoTags": [
             "holding",
             "zoom_layer",
@@ -85685,7 +85686,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1733654366,
           "boothSearch": "https://booth.pm/en/items/5702235",
-          "trend": 17.34,
+          "trend": 17.33,
           "autoTags": [
             "shorts",
             "wariza",
@@ -85753,7 +85754,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819473,
           "boothSearch": "https://booth.pm/en/items/9026483",
-          "trend": 38.7,
+          "trend": 38.69,
           "autoTags": [
             "animal_ears",
             "heterochromia",
@@ -85891,7 +85892,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1780477804,
           "boothSearch": "https://booth.pm/en/items/7635325",
-          "trend": 44.46,
+          "trend": 44.45,
           "autoTags": [
             "animal_ears",
             "rabbit_ears",
@@ -86017,7 +86018,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796992530,
           "boothSearch": "https://booth.pm/en/items/9020820",
-          "trend": 23.29,
+          "trend": 23.28,
           "autoTags": [
             "animal_ears",
             "scarf",
@@ -86121,7 +86122,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792639705,
           "boothSearch": "https://booth.pm/en/items/9002263",
-          "trend": 24.4,
+          "trend": 24.39,
           "autoTags": [
             "jewelry",
             "princess_carry",
@@ -86289,7 +86290,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792070013,
           "boothSearch": "https://booth.pm/en/items/8471577",
-          "trend": 36.23,
+          "trend": 36.22,
           "autoTags": [
             "animal_ears",
             "closed_eyes",
@@ -86534,7 +86535,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963842,
           "boothSearch": "https://booth.pm/en/items/9430131",
-          "trend": 206.66,
+          "trend": 206.29,
           "autoTags": [
             "twintails",
             "detached_sleeves",
@@ -86680,7 +86681,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791982908,
           "boothSearch": "https://booth.pm/en/items/8765087",
-          "trend": 36.62,
+          "trend": 36.61,
           "autoTags": [
             "breasts",
             "cleavage",
@@ -87032,7 +87033,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464706,
           "boothSearch": "https://booth.pm/en/items/9363333",
-          "trend": 115.71,
+          "trend": 115.51,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -87137,7 +87138,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798035726,
           "boothSearch": "https://booth.pm/en/items/8860765",
-          "trend": 31.56,
+          "trend": 31.55,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -87180,7 +87181,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792639542,
           "boothSearch": "https://booth.pm/en/items/9018075",
-          "trend": 42.22,
+          "trend": 42.21,
           "autoTags": [
             "shorts",
             "jacket",
@@ -87276,7 +87277,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792602633,
           "boothSearch": "https://booth.pm/en/items/8500982",
-          "trend": 22.2,
+          "trend": 22.19,
           "autoTags": [
             "animal_ears",
             "breasts",
@@ -87355,7 +87356,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795444094,
           "boothSearch": "https://booth.pm/en/items/9159986",
-          "trend": 9.67,
+          "trend": 9.66,
           "autoTags": [
             "animal_ears",
             "breasts",
@@ -87515,7 +87516,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464703,
           "boothSearch": "https://booth.pm/en/items/9470690",
-          "trend": 195.2,
+          "trend": 194.47,
           "autoTags": [
             "breasts",
             "dress",
@@ -87550,7 +87551,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795629959,
           "boothSearch": "https://booth.pm/en/items/8641376",
-          "trend": 4.91,
+          "trend": 4.9,
           "autoTags": [
             "swimsuit",
             "breasts",
@@ -87613,7 +87614,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963693,
           "boothSearch": "https://booth.pm/en/items/9330254",
-          "trend": 308.65,
+          "trend": 308.33,
           "autoTags": [
             "thighhighs",
             "boots",
@@ -87671,7 +87672,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798035515,
           "boothSearch": "https://booth.pm/en/items/9205306",
-          "trend": 114.62,
+          "trend": 114.55,
           "autoTags": [
             "sitting",
             "boots",
@@ -87706,7 +87707,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795068502,
           "boothSearch": "https://booth.pm/en/items/8057294",
-          "trend": 13.09,
+          "trend": 13.08,
           "autoTags": [
             "male_focus",
             "headphones",
@@ -87804,7 +87805,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794909840,
           "boothSearch": "https://booth.pm/en/items/9068060",
-          "trend": 29.47,
+          "trend": 29.46,
           "autoTags": [
             "moon",
             "halloween",
@@ -87843,7 +87844,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791949647,
           "boothSearch": "https://booth.pm/en/items/8936392",
-          "trend": 16.46,
+          "trend": 16.45,
           "autoTags": [
             "glasses",
             "round_eyewear",
@@ -87889,7 +87890,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795446247,
           "boothSearch": "https://booth.pm/en/items/7644690",
-          "trend": 10.92,
+          "trend": 10.91,
           "autoTags": [
             "shirt",
             "jacket",
@@ -88092,7 +88093,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792663783,
           "boothSearch": "https://booth.pm/en/items/8749497",
-          "trend": 43.38,
+          "trend": 43.37,
           "autoTags": [
             "breasts",
             "thighhighs",
@@ -88222,7 +88223,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794911382,
           "boothSearch": "https://booth.pm/en/items/9132844",
-          "trend": 153.69,
+          "trend": 153.61,
           "autoTags": [
             "animal_ears",
             "pants",
@@ -88346,7 +88347,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792664132,
           "boothSearch": "https://booth.pm/en/items/8832999",
-          "trend": 28.36,
+          "trend": 28.35,
           "autoTags": [
             "stuffed_toy",
             "teddy_bear",
@@ -88654,7 +88655,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464715,
           "boothSearch": "https://booth.pm/en/items/9262224",
-          "trend": 92.92,
+          "trend": 92.85,
           "autoTags": [
             "animal_ears",
             "long_hair",
@@ -88757,7 +88758,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792671324,
           "boothSearch": "https://booth.pm/en/items/8264237",
-          "trend": 23.21,
+          "trend": 23.2,
           "autoTags": [
             "shorts",
             "animal_ears",
@@ -88996,7 +88997,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1731912218,
           "boothSearch": "https://booth.pm/en/items/6225373",
-          "trend": 16.6,
+          "trend": 16.59,
           "autoTags": [
             "lolita_fashion",
             "dress",
@@ -89049,7 +89050,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794973451,
           "boothSearch": "https://booth.pm/en/items/8286197",
-          "trend": 19.75,
+          "trend": 19.74,
           "autoTags": [
             "breasts",
             "gag",
@@ -89124,7 +89125,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791817985,
           "boothSearch": "https://booth.pm/en/items/8921754",
-          "trend": 54.02,
+          "trend": 54.0,
           "autoTags": [
             "breasts",
             "cleavage",
@@ -89356,7 +89357,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792236658,
           "boothSearch": "https://booth.pm/en/items/8515811",
-          "trend": 28.93,
+          "trend": 28.92,
           "autoTags": [
             "animal_ears",
             "pantyhose",
@@ -89468,7 +89469,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795442226,
           "boothSearch": "https://booth.pm/en/items/9180070",
-          "trend": 77.23,
+          "trend": 77.19,
           "autoTags": [
             "thighhighs",
             "kimono",
@@ -89521,7 +89522,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122426,
           "boothSearch": "https://booth.pm/en/items/9162135",
-          "trend": 40.17,
+          "trend": 40.15,
           "autoTags": [
             "shorts",
             "jacket",
@@ -89572,7 +89573,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795442438,
           "boothSearch": "https://booth.pm/en/items/9165502",
-          "trend": 73.72,
+          "trend": 73.68,
           "autoTags": [
             "animal_ears",
             "rabbit_ears",
@@ -89629,7 +89630,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122082,
           "boothSearch": "https://booth.pm/en/items/9058249",
-          "trend": 28.04,
+          "trend": 28.03,
           "autoTags": [
             "long_hair",
             "skirt",
@@ -89667,7 +89668,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796724789,
           "boothSearch": "https://booth.pm/en/items/9255945",
-          "trend": 50.9,
+          "trend": 50.86,
           "autoTags": [
             "thighhighs",
             "striped_thighhighs",
@@ -89714,7 +89715,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792234090,
           "boothSearch": "https://booth.pm/en/items/8612735",
-          "trend": 27.15,
+          "trend": 27.14,
           "autoTags": [
             "breasts",
             "thighhighs",
@@ -90359,7 +90360,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792664547,
           "boothSearch": "https://booth.pm/en/items/8950371",
-          "trend": 6.49,
+          "trend": 6.48,
           "autoTags": [
             "blood",
             "breasts",
@@ -90601,7 +90602,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1789018223,
           "boothSearch": "https://booth.pm/en/items/8689012",
-          "trend": 34.0,
+          "trend": 33.99,
           "autoTags": [
             "long_hair",
             "shorts",
@@ -90939,7 +90940,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792207603,
           "boothSearch": "https://booth.pm/en/items/8232579",
-          "trend": 36.2,
+          "trend": 36.19,
           "autoTags": [
             "gloves",
             "pantyhose",
@@ -91759,7 +91760,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792058585,
           "boothSearch": "https://booth.pm/en/items/8685183",
-          "trend": 35.49,
+          "trend": 35.48,
           "autoTags": [
             "dress",
             "long_hair",
@@ -91939,7 +91940,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792058206,
           "boothSearch": "https://booth.pm/en/items/8502426",
-          "trend": 43.88,
+          "trend": 43.87,
           "autoTags": [
             "animal_ears",
             "long_hair",
@@ -92758,7 +92759,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791816820,
           "boothSearch": "https://booth.pm/en/items/8890992",
-          "trend": 115.65,
+          "trend": 115.62,
           "autoTags": [
             "roller_skates",
             "skates",
@@ -93306,7 +93307,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819482,
           "boothSearch": "https://booth.pm/en/items/9280708",
-          "trend": 254.33,
+          "trend": 254.11,
           "autoTags": [
             "sleep_mask",
             "skirt",
@@ -93643,7 +93644,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795443005,
           "boothSearch": "https://booth.pm/en/items/9187314",
-          "trend": 54.84,
+          "trend": 54.8,
           "autoTags": [
             "shorts",
             "long_hair",
@@ -93718,7 +93719,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464671,
           "boothSearch": "https://booth.pm/en/items/9487545",
-          "trend": 589.23,
+          "trend": 587.58,
           "autoTags": [
             "breasts",
             "horns",
@@ -94530,7 +94531,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797437713,
           "boothSearch": "https://booth.pm/en/items/9342425",
-          "trend": 310.59,
+          "trend": 310.21,
           "autoTags": [
             "skirt",
             "scarf",
@@ -94575,7 +94576,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794974327,
           "boothSearch": "https://booth.pm/en/items/8492723",
-          "trend": 18.41,
+          "trend": 18.4,
           "autoTags": [
             "breasts",
             "underwear",
@@ -94636,7 +94637,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792640131,
           "boothSearch": "https://booth.pm/en/items/8755650",
-          "trend": 54.21,
+          "trend": 54.2,
           "autoTags": [
             "denim",
             "shorts",
@@ -94997,7 +94998,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794973196,
           "boothSearch": "https://booth.pm/en/items/8819732",
-          "trend": 13.63,
+          "trend": 13.62,
           "autoTags": [
             "dragon_wings",
             "horns",
@@ -95173,7 +95174,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464731,
           "boothSearch": "https://booth.pm/en/items/9414969",
-          "trend": 69.08,
+          "trend": 68.95,
           "autoTags": [
             "camera",
             "long_hair",
@@ -95384,7 +95385,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795063575,
           "boothSearch": "https://booth.pm/en/items/8619095",
-          "trend": 11.58,
+          "trend": 11.57,
           "autoTags": [
             "breasts",
             "dress",
@@ -95631,7 +95632,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1749868913,
           "boothSearch": "https://booth.pm/en/items/6539340",
-          "trend": 25.55,
+          "trend": 25.54,
           "autoTags": [
             "animal_ears",
             "dress",
@@ -95833,7 +95834,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819101,
           "boothSearch": "https://booth.pm/en/items/9290506",
-          "trend": 28.35,
+          "trend": 28.33,
           "autoTags": [
             "animal_ears",
             "dress",
@@ -95991,7 +95992,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1756185865,
           "boothSearch": "https://booth.pm/en/items/7274480",
-          "trend": 27.03,
+          "trend": 27.02,
           "autoTags": [
             "raglan_sleeves",
             "pants",
@@ -96078,7 +96079,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1793779233,
           "boothSearch": "https://booth.pm/en/items/8272781",
-          "trend": 20.96,
+          "trend": 20.95,
           "autoTags": [
             "steampunk",
             "top_hat",
@@ -96133,7 +96134,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795627377,
           "boothSearch": "https://booth.pm/en/items/9187805",
-          "trend": 138.51,
+          "trend": 138.43,
           "autoTags": [
             "animal_ears",
             "no_shoes",
@@ -96661,7 +96662,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791975341,
           "boothSearch": "https://booth.pm/en/items/8510662",
-          "trend": 63.45,
+          "trend": 63.44,
           "autoTags": [
             "hat",
             "two_side_up",
@@ -96700,7 +96701,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795063888,
           "boothSearch": "https://booth.pm/en/items/8700990",
-          "trend": 10.38,
+          "trend": 10.37,
           "autoTags": [
             "long_hair",
             "detached_sleeves",
@@ -96864,7 +96865,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792060441,
           "boothSearch": "https://booth.pm/en/items/8639951",
-          "trend": 30.25,
+          "trend": 30.24,
           "autoTags": [
             "heart_hands_duo",
             "animal_ears",
@@ -97149,7 +97150,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791952994,
           "boothSearch": "https://booth.pm/en/items/8957247",
-          "trend": 18.17,
+          "trend": 18.16,
           "autoTags": [
             "animal_ears",
             "heterochromia",
@@ -97384,7 +97385,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907634,
           "boothSearch": "https://booth.pm/en/items/8916402",
-          "trend": 35.37,
+          "trend": 35.36,
           "autoTags": [
             "animal_ears",
             "glasses",
@@ -98030,7 +98031,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795069942,
           "boothSearch": "https://booth.pm/en/items/8708127",
-          "trend": 10.15,
+          "trend": 10.14,
           "autoTags": [
             "twintails",
             "shirt",
@@ -98159,7 +98160,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792062143,
           "boothSearch": "https://booth.pm/en/items/8127596",
-          "trend": 42.03,
+          "trend": 42.02,
           "autoTags": [
             "animal_ears",
             "bear_ears",
@@ -98275,7 +98276,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819455,
           "boothSearch": "https://booth.pm/en/items/9197925",
-          "trend": 107.96,
+          "trend": 107.89,
           "autoTags": [
             "long_hair",
             "scarf",
@@ -98381,7 +98382,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908002,
           "boothSearch": "https://booth.pm/en/items/9005072",
-          "trend": 31.25,
+          "trend": 31.24,
           "autoTags": [
             "cow_print",
             "breasts",
@@ -98504,7 +98505,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797438839,
           "boothSearch": "https://booth.pm/en/items/9265374",
-          "trend": 12.82,
+          "trend": 12.81,
           "autoTags": [
             "sweater",
             "ahoge",
@@ -98649,7 +98650,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1789017453,
           "boothSearch": "https://booth.pm/en/items/8215421",
-          "trend": 58.76,
+          "trend": 58.75,
           "autoTags": [
             "skirt",
             "long_hair",
@@ -98979,7 +98980,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795449390,
           "boothSearch": "https://booth.pm/en/items/7753808",
-          "trend": 10.34,
+          "trend": 10.33,
           "autoTags": [
             "twintails",
             "skirt",
@@ -99199,7 +99200,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797438016,
           "boothSearch": "https://booth.pm/en/items/9285986",
-          "trend": 97.92,
+          "trend": 97.84,
           "autoTags": [
             "sleeves_past_wrists",
             "sleeves_past_fingers",
@@ -99509,7 +99510,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792666713,
           "boothSearch": "https://booth.pm/en/items/7991762",
-          "trend": 27.53,
+          "trend": 27.52,
           "autoTags": [
             "gas_mask",
             "hood",
@@ -100036,7 +100037,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791946663,
           "boothSearch": "https://booth.pm/en/items/8775363",
-          "trend": 112.68,
+          "trend": 112.66,
           "autoTags": [
             "pants",
             "jacket",
@@ -100109,7 +100110,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122242,
           "boothSearch": "https://booth.pm/en/items/9126769",
-          "trend": 17.63,
+          "trend": 17.62,
           "autoTags": [
             "animal_ears",
             "male_focus",
@@ -100201,7 +100202,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794973969,
           "boothSearch": "https://booth.pm/en/items/8647587",
-          "trend": 14.38,
+          "trend": 14.37,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -100314,7 +100315,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791955920,
           "boothSearch": "https://booth.pm/en/items/8734204",
-          "trend": 61.86,
+          "trend": 61.85,
           "autoTags": [
             "animal_ears",
             "gloves",
@@ -100844,7 +100845,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794979684,
           "boothSearch": "https://booth.pm/en/items/8030899",
-          "trend": 20.63,
+          "trend": 20.62,
           "autoTags": [
             "long_hair",
             "hat",
@@ -101126,7 +101127,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1751094481,
           "boothSearch": "https://booth.pm/en/items/7083852",
-          "trend": 16.88,
+          "trend": 16.87,
           "autoTags": [
             "witch_hat",
             "hat",
@@ -101238,7 +101239,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791817630,
           "boothSearch": "https://booth.pm/en/items/8914039",
-          "trend": 48.64,
+          "trend": 48.63,
           "autoTags": [
             "male_focus",
             "sunglasses",
@@ -101292,7 +101293,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792638996,
           "boothSearch": "https://booth.pm/en/items/8988089",
-          "trend": 86.62,
+          "trend": 86.6,
           "autoTags": [
             "thighhighs",
             "jacket",
@@ -101349,7 +101350,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794910350,
           "boothSearch": "https://booth.pm/en/items/9095185",
-          "trend": 67.84,
+          "trend": 67.81,
           "autoTags": [
             "dress",
             "pantyhose",
@@ -101410,7 +101411,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792639610,
           "boothSearch": "https://booth.pm/en/items/8993764",
-          "trend": 30.16,
+          "trend": 30.15,
           "autoTags": [
             "fur_trim",
             "hood",
@@ -101551,7 +101552,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464602,
           "boothSearch": "https://booth.pm/en/items/9054297",
-          "trend": 30.81,
+          "trend": 30.8,
           "autoTags": [
             "pants",
             "fur_trim",
@@ -101663,7 +101664,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794909683,
           "boothSearch": "https://booth.pm/en/items/9057384",
-          "trend": 76.26,
+          "trend": 76.23,
           "autoTags": [
             "coat",
             "long_hair",
@@ -101813,7 +101814,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794979168,
           "boothSearch": "https://booth.pm/en/items/8405271",
-          "trend": 18.82,
+          "trend": 18.81,
           "autoTags": [
             "k-pop",
             "glasses",
@@ -102070,7 +102071,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796992469,
           "boothSearch": "https://booth.pm/en/items/9330125",
-          "trend": 119.06,
+          "trend": 118.93,
           "autoTags": [
             "breasts",
             "horns",
@@ -102123,7 +102124,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792054749,
           "boothSearch": "https://booth.pm/en/items/8741587",
-          "trend": 34.05,
+          "trend": 34.04,
           "autoTags": [
             "animal_ears",
             "breasts",
@@ -102259,7 +102260,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791977093,
           "boothSearch": "https://booth.pm/en/items/8685203",
-          "trend": 46.15,
+          "trend": 46.14,
           "autoTags": [
             "instrument",
             "thighhighs",
@@ -102546,7 +102547,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794910128,
           "boothSearch": "https://booth.pm/en/items/9091688",
-          "trend": 55.85,
+          "trend": 55.83,
           "autoTags": [
             "jacket",
             "pants",
@@ -102739,7 +102740,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908213,
           "boothSearch": "https://booth.pm/en/items/9013048",
-          "trend": 76.75,
+          "trend": 76.72,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -102872,7 +102873,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791969947,
           "boothSearch": "https://booth.pm/en/items/8796687",
-          "trend": 48.31,
+          "trend": 48.3,
           "autoTags": [
             "tongue_out",
             "teddy_bear",
@@ -103001,7 +103002,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464867,
           "boothSearch": "https://booth.pm/en/items/9198773",
-          "trend": 59.41,
+          "trend": 59.37,
           "autoTags": [
             "demon_tail",
             "tail",
@@ -103171,7 +103172,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794984407,
           "boothSearch": "https://booth.pm/en/items/9021695",
-          "trend": 10.09,
+          "trend": 10.08,
           "autoTags": [
             "dress",
             "flower",
@@ -103354,7 +103355,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791817216,
           "boothSearch": "https://booth.pm/en/items/8899897",
-          "trend": 75.8,
+          "trend": 75.78,
           "autoTags": [
             "horns",
             "long_hair",
@@ -103460,7 +103461,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796992407,
           "boothSearch": "https://booth.pm/en/items/9338084",
-          "trend": 278.13,
+          "trend": 277.83,
           "autoTags": [
             "animal_costume",
             "cow_print",
@@ -103566,7 +103567,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907580,
           "boothSearch": "https://booth.pm/en/items/8874814",
-          "trend": 89.2,
+          "trend": 89.17,
           "autoTags": [
             "hood",
             "animal_ears",
@@ -103772,7 +103773,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908626,
           "boothSearch": "https://booth.pm/en/items/9024255",
-          "trend": 45.71,
+          "trend": 45.69,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -103894,7 +103895,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797964214,
           "boothSearch": "https://booth.pm/en/items/9159553",
-          "trend": 51.6,
+          "trend": 51.56,
           "autoTags": [
             "animal_ears",
             "long_hair",
@@ -103985,7 +103986,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792579664,
           "boothSearch": "https://booth.pm/en/items/8609864",
-          "trend": 22.08,
+          "trend": 22.07,
           "autoTags": [
             "animal_ears",
             "cat_ears",
@@ -104189,7 +104190,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796814666,
           "boothSearch": "https://booth.pm/en/items/9273148",
-          "trend": 35.75,
+          "trend": 35.72,
           "autoTags": [
             "weapon",
             "sword",
@@ -104536,7 +104537,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795064254,
           "boothSearch": "https://booth.pm/en/items/8362841",
-          "trend": 10.98,
+          "trend": 10.97,
           "autoTags": [
             "breasts",
             "butterfly",
@@ -104637,7 +104638,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791980892,
           "boothSearch": "https://booth.pm/en/items/8637516",
-          "trend": 53.45,
+          "trend": 53.44,
           "autoTags": [
             "dress",
             "breasts",
@@ -105406,7 +105407,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791818310,
           "boothSearch": "https://booth.pm/en/items/8867186",
-          "trend": 95.73,
+          "trend": 95.71,
           "autoTags": [
             "thighhighs",
             "animal_ears",
@@ -105470,7 +105471,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791953733,
           "boothSearch": "https://booth.pm/en/items/8801382",
-          "trend": 46.99,
+          "trend": 46.98,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -105566,7 +105567,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791958282,
           "boothSearch": "https://booth.pm/en/items/8686330",
-          "trend": 60.63,
+          "trend": 60.62,
           "autoTags": [
             "thighhighs",
             "breasts",
@@ -105623,7 +105624,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1786092472,
           "boothSearch": "https://booth.pm/en/items/8618031",
-          "trend": 49.76,
+          "trend": 49.75,
           "autoTags": [
             "necktie",
             "thighhighs",
@@ -105913,7 +105914,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797438174,
           "boothSearch": "https://booth.pm/en/items/9358093",
-          "trend": 101.53,
+          "trend": 101.41,
           "autoTags": [
             "breasts",
             "japanese_clothes",
@@ -106009,7 +106010,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819139,
           "boothSearch": "https://booth.pm/en/items/9303340",
-          "trend": 26.15,
+          "trend": 26.13,
           "autoTags": [
             "breasts",
             "pointy_ears",
@@ -106186,7 +106187,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794910206,
           "boothSearch": "https://booth.pm/en/items/9092586",
-          "trend": 21.62,
+          "trend": 21.61,
           "autoTags": [
             "animal_ears",
             "long_hair",
@@ -106866,7 +106867,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464961,
           "boothSearch": "https://booth.pm/en/items/8996752",
-          "trend": 16.47,
+          "trend": 16.46,
           "autoTags": [
             "dress",
             "thighhighs",
@@ -106979,7 +106980,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819460,
           "boothSearch": "https://booth.pm/en/items/9275879",
-          "trend": 123.96,
+          "trend": 123.85,
           "autoTags": [
             "jewelry",
             "hat",
@@ -107118,7 +107119,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791959418,
           "boothSearch": "https://booth.pm/en/items/8943737",
-          "trend": 13.45,
+          "trend": 13.44,
           "autoTags": [
             "autumn_leaves",
             "leaf",
@@ -107207,7 +107208,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1748825337,
           "boothSearch": "https://booth.pm/en/items/6672179",
-          "trend": 12.43,
+          "trend": 12.42,
           "autoTags": [
             "underwear",
             "thighhighs",
@@ -107251,7 +107252,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792059898,
           "boothSearch": "https://booth.pm/en/items/8646781",
-          "trend": 34.4,
+          "trend": 34.39,
           "autoTags": [
             "long_hair",
             "dress",
@@ -107398,7 +107399,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963527,
           "boothSearch": "https://booth.pm/en/items/9407082",
-          "trend": 225.62,
+          "trend": 225.27,
           "autoTags": [
             "thighhighs",
             "rabbit_ears",
@@ -107439,7 +107440,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792664099,
           "boothSearch": "https://booth.pm/en/items/8830091",
-          "trend": 19.72,
+          "trend": 19.71,
           "autoTags": [
             "breasts",
             "leotard",
@@ -107796,7 +107797,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792071567,
           "boothSearch": "https://booth.pm/en/items/8542188",
-          "trend": 35.28,
+          "trend": 35.27,
           "autoTags": [
             "gloves",
             "male_focus",
@@ -107948,7 +107949,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819425,
           "boothSearch": "https://booth.pm/en/items/9281363",
-          "trend": 83.95,
+          "trend": 83.87,
           "autoTags": [
             "dress",
             "strapless",
@@ -108230,7 +108231,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792055333,
           "boothSearch": "https://booth.pm/en/items/8570757",
-          "trend": 43.9,
+          "trend": 43.89,
           "autoTags": [
             "twintails",
             "long_hair",
@@ -108392,7 +108393,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122305,
           "boothSearch": "https://booth.pm/en/items/9183665",
-          "trend": 26.14,
+          "trend": 26.13,
           "autoTags": [
             "animal_ears",
             "tail",
@@ -108445,7 +108446,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794910724,
           "boothSearch": "https://booth.pm/en/items/9101675",
-          "trend": 33.8,
+          "trend": 33.78,
           "autoTags": [
             "japanese_clothes",
             "animal_ears",
@@ -108501,7 +108502,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795658491,
           "boothSearch": "https://booth.pm/en/items/9004871",
-          "trend": 84.55,
+          "trend": 84.52,
           "autoTags": [
             "tail",
             "animal_ears",
@@ -108634,7 +108635,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795615625,
           "boothSearch": "https://booth.pm/en/items/9184191",
-          "trend": 175.82,
+          "trend": 175.7,
           "autoTags": [
             "sleep_mask",
             "sitting",
@@ -108846,7 +108847,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795070598,
           "boothSearch": "https://booth.pm/en/items/8690371",
-          "trend": 9.84,
+          "trend": 9.83,
           "autoTags": [
             "swimsuit",
             "heart",
@@ -108948,7 +108949,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794909881,
           "boothSearch": "https://booth.pm/en/items/9069565",
-          "trend": 38.61,
+          "trend": 38.59,
           "autoTags": [
             "animal_ears",
             "twintails",
@@ -109159,7 +109160,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795622973,
           "boothSearch": "https://booth.pm/en/items/9178896",
-          "trend": 82.79,
+          "trend": 82.74,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -112065,7 +112066,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794909119,
           "boothSearch": "https://booth.pm/en/items/9050270",
-          "trend": 51.06,
+          "trend": 51.04,
           "autoTags": [
             "animal_ears",
             "underwear",
@@ -112249,7 +112250,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797437936,
           "boothSearch": "https://booth.pm/en/items/9351138",
-          "trend": 103.85,
+          "trend": 103.73,
           "autoTags": [
             "shorts",
             "goggles",
@@ -112669,7 +112670,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792639096,
           "boothSearch": "https://booth.pm/en/items/8993192",
-          "trend": 66.98,
+          "trend": 66.96,
           "autoTags": [
             "moon",
             "chinese_clothes",
@@ -112912,7 +112913,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791952868,
           "boothSearch": "https://booth.pm/en/items/8875799",
-          "trend": 54.83,
+          "trend": 54.82,
           "autoTags": [
             "character_name",
             "long_hair",
@@ -112958,7 +112959,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795619384,
           "boothSearch": "https://booth.pm/en/items/9115041",
-          "trend": 13.76,
+          "trend": 13.75,
           "autoTags": [
             "underwear",
             "long_hair",
@@ -113096,7 +113097,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464869,
           "boothSearch": "https://booth.pm/en/items/8751330",
-          "trend": 29.88,
+          "trend": 29.87,
           "autoTags": [
             "breasts",
             "long_skirt",
@@ -113150,7 +113151,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792671528,
           "boothSearch": "https://booth.pm/en/items/8240037",
-          "trend": 22.5,
+          "trend": 22.49,
           "autoTags": [
             "animal_ears",
             "hair_over_one_eye",
@@ -113400,7 +113401,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794984839,
           "boothSearch": "https://booth.pm/en/items/8529821",
-          "trend": 17.57,
+          "trend": 17.56,
           "autoTags": [
             "animal_ears",
             "swimsuit",
@@ -113780,7 +113781,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464859,
           "boothSearch": "https://booth.pm/en/items/9179994",
-          "trend": 39.25,
+          "trend": 39.23,
           "autoTags": [
             "animal_ears",
             "breasts",
@@ -113848,7 +113849,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464913,
           "boothSearch": "https://booth.pm/en/items/9077786",
-          "trend": 60.55,
+          "trend": 60.5,
           "autoTags": [
             "flower",
             "rose",
@@ -113916,7 +113917,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794910407,
           "boothSearch": "https://booth.pm/en/items/9100365",
-          "trend": 70.32,
+          "trend": 70.29,
           "autoTags": [
             "necktie",
             "jacket",
@@ -114212,6 +114213,65 @@ const AVATAR_DATA = {
           ]
         },
         {
+          "name": "Greedy Star Outfit",
+          "preview": "images/Clothes,_Texture_Sets_Clothes_Greedy_Star_Outfit.jpg",
+          "sourceFile": "Clothes, Texture/Sets/Clothes/Greedy Star Outfit.zip",
+          "compatibleAvatars": [
+            "Chiffon",
+            "Chocolat",
+            "Cian",
+            "ELusion",
+            "Eku",
+            "Hikarun",
+            "Karin",
+            "Kipfel",
+            "Lime",
+            "Mafuyu",
+            "Mamehinata",
+            "Manuka",
+            "Milfy",
+            "Milk",
+            "Plum",
+            "Rusk",
+            "Ryumii",
+            "Salt",
+            "Shinano",
+            "Thirteen",
+            "amanatsu",
+            "mint"
+          ],
+          "dateAdded": 1798771070,
+          "boothSearch": "https://booth.pm/en/items/8611620",
+          "autoTags": [
+            "dress",
+            "star_(symbol)",
+            "long_hair",
+            "twintails",
+            "animal_ears",
+            "bow",
+            "frills",
+            "long_sleeves",
+            "jacket",
+            "rabbit_ears",
+            "frilled_dress",
+            "crescent",
+            "ribbon",
+            "hair_bow",
+            "jewelry",
+            "necklace",
+            "hair_ornament",
+            "very_long_hair",
+            "asymmetrical_legwear",
+            "open_clothes",
+            "socks",
+            "thighhighs",
+            "arms_up",
+            "breasts",
+            "rabbit_hair_ornament",
+            "sleeves_past_wrists"
+          ]
+        },
+        {
           "name": "Grenade Sailor",
           "preview": "images/Clothes,_Texture_Sets_Clothes_Grenade_Sailor.jpg",
           "sourceFile": "Clothes, Texture/Sets/Clothes/Grenade Sailor.zip",
@@ -114469,7 +114529,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795063494,
           "boothSearch": "https://booth.pm/en/items/8656020",
-          "trend": 11.35,
+          "trend": 11.34,
           "autoTags": [
             "animal_ears",
             "school_uniform",
@@ -114712,7 +114772,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464931,
           "boothSearch": "https://booth.pm/en/items/9044406",
-          "trend": 22.32,
+          "trend": 22.31,
           "autoTags": [
             "school_uniform",
             "skirt",
@@ -114814,7 +114874,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794911331,
           "boothSearch": "https://booth.pm/en/items/9132596",
-          "trend": 111.78,
+          "trend": 111.73,
           "autoTags": [
             "medical_eyepatch",
             "eyepatch",
@@ -115329,7 +115389,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794976369,
           "boothSearch": "https://booth.pm/en/items/7797748",
-          "trend": 16.24,
+          "trend": 16.23,
           "autoTags": [
             "male_focus",
             "japanese_clothes",
@@ -116540,7 +116600,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1738465159,
           "boothSearch": "https://booth.pm/en/items/6542103",
-          "trend": 7.21,
+          "trend": 7.2,
           "autoTags": [
             "animal_ears",
             "shorts",
@@ -116639,7 +116699,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798035641,
           "boothSearch": "https://booth.pm/en/items/9101063",
-          "trend": 20.61,
+          "trend": 20.6,
           "autoTags": [
             "animal_ears",
             "cat_ears",
@@ -116907,7 +116967,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963713,
           "boothSearch": "https://booth.pm/en/items/9410102",
-          "trend": 41.91,
+          "trend": 41.85,
           "autoTags": [
             "school_hat",
             "long_hair",
@@ -117058,7 +117118,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792207169,
           "boothSearch": "https://booth.pm/en/items/8919954",
-          "trend": 8.29,
+          "trend": 8.28,
           "autoTags": [
             "breasts",
             "swimsuit",
@@ -117150,7 +117210,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797964180,
           "boothSearch": "https://booth.pm/en/items/9395396",
-          "trend": 139.54,
+          "trend": 139.3,
           "autoTags": [
             "male_focus",
             "jewelry",
@@ -118013,7 +118073,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963624,
           "boothSearch": "https://booth.pm/en/items/9354529",
-          "trend": 9.93,
+          "trend": 9.91,
           "autoTags": [
             "breasts",
             "thighhighs",
@@ -118078,7 +118138,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1785571832,
           "boothSearch": "https://booth.pm/en/items/8426582",
-          "trend": 67.4,
+          "trend": 67.39,
           "autoTags": [
             "skirt",
             "long_hair",
@@ -118330,7 +118390,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791821212,
           "boothSearch": "https://booth.pm/en/items/8851858",
-          "trend": 62.36,
+          "trend": 62.34,
           "autoTags": [
             "weapon",
             "science_fiction",
@@ -118804,7 +118864,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795062090,
           "boothSearch": "https://booth.pm/en/items/7614469",
-          "trend": 14.08,
+          "trend": 14.07,
           "autoTags": [
             "braid",
             "long_hair",
@@ -119010,7 +119070,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791821419,
           "boothSearch": "https://booth.pm/en/items/8852105",
-          "trend": 42.57,
+          "trend": 42.56,
           "autoTags": [
             "animal_ears",
             "pants",
@@ -120166,7 +120226,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791819359,
           "boothSearch": "https://booth.pm/en/items/8883697",
-          "trend": 83.05,
+          "trend": 83.03,
           "autoTags": [
             "breasts",
             "thighhighs",
@@ -120269,7 +120329,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907964,
           "boothSearch": "https://booth.pm/en/items/8982008",
-          "trend": 122.63,
+          "trend": 122.59,
           "autoTags": [
             "japanese_clothes",
             "wide_sleeves",
@@ -120311,7 +120371,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794973710,
           "boothSearch": "https://booth.pm/en/items/7738474",
-          "trend": 14.06,
+          "trend": 14.05,
           "autoTags": [
             "animal_ears",
             "cat_ears",
@@ -120409,7 +120469,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464979,
           "boothSearch": "https://booth.pm/en/items/9132404",
-          "trend": 17.65,
+          "trend": 17.64,
           "autoTags": [
             "long_hair",
             "ahoge",
@@ -120724,7 +120784,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963879,
           "boothSearch": "https://booth.pm/en/items/9192151",
-          "trend": 15.46,
+          "trend": 15.45,
           "autoTags": [
             "horns",
             "pants",
@@ -120821,7 +120881,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791816668,
           "boothSearch": "https://booth.pm/en/items/8853669",
-          "trend": 130.25,
+          "trend": 130.22,
           "autoTags": [
             "skirt",
             "long_hair",
@@ -120875,7 +120935,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794909752,
           "boothSearch": "https://booth.pm/en/items/9059890",
-          "trend": 108.04,
+          "trend": 108.0,
           "autoTags": [
             "hat",
             "dress",
@@ -121485,7 +121545,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795442645,
           "boothSearch": "https://booth.pm/en/items/9170274",
-          "trend": 75.39,
+          "trend": 75.35,
           "autoTags": [
             "necktie",
             "shirt",
@@ -121908,7 +121968,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1793778661,
           "boothSearch": "https://booth.pm/en/items/8538327",
-          "trend": 20.82,
+          "trend": 20.81,
           "autoTags": [
             "long_hair",
             "dress",
@@ -122056,7 +122116,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794909055,
           "boothSearch": "https://booth.pm/en/items/9048449",
-          "trend": 150.85,
+          "trend": 150.8,
           "autoTags": [
             "twintails",
             "long_hair",
@@ -122098,7 +122158,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794909608,
           "boothSearch": "https://booth.pm/en/items/9054533",
-          "trend": 30.67,
+          "trend": 30.66,
           "autoTags": [
             "animal_ears",
             "skirt",
@@ -122217,7 +122277,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797437664,
           "boothSearch": "https://booth.pm/en/items/9336840",
-          "trend": 271.99,
+          "trend": 271.69,
           "autoTags": [
             "weapon",
             "jacket",
@@ -122358,7 +122418,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792034948,
           "boothSearch": "https://booth.pm/en/items/8243183",
-          "trend": 60.33,
+          "trend": 60.32,
           "autoTags": [
             "breasts",
             "swimsuit",
@@ -122422,7 +122482,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908668,
           "boothSearch": "https://booth.pm/en/items/9026363",
-          "trend": 99.88,
+          "trend": 99.84,
           "autoTags": [
             "long_hair",
             "long_sleeves",
@@ -122827,7 +122887,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464916,
           "boothSearch": "https://booth.pm/en/items/9126926",
-          "trend": 27.32,
+          "trend": 27.31,
           "autoTags": [
             "breasts",
             "navel",
@@ -123086,7 +123146,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791970797,
           "boothSearch": "https://booth.pm/en/items/8928601",
-          "trend": 17.42,
+          "trend": 17.41,
           "autoTags": [
             "latex",
             "latex_bodysuit",
@@ -123152,7 +123212,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791956084,
           "boothSearch": "https://booth.pm/en/items/8857545",
-          "trend": 46.25,
+          "trend": 46.24,
           "autoTags": [
             "ring",
             "glasses",
@@ -123253,7 +123313,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794910753,
           "boothSearch": "https://booth.pm/en/items/9102148",
-          "trend": 132.36,
+          "trend": 132.3,
           "autoTags": [
             "multicolored_hair",
             "long_hair",
@@ -123400,7 +123460,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1793778148,
           "boothSearch": "https://booth.pm/en/items/7899654",
-          "trend": 23.27,
+          "trend": 23.26,
           "autoTags": [
             "long_hair",
             "very_long_hair",
@@ -123672,7 +123732,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791815733,
           "boothSearch": "https://booth.pm/en/items/8952285",
-          "trend": 109.77,
+          "trend": 109.74,
           "autoTags": [
             "breasts",
             "dress",
@@ -123915,7 +123975,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791820203,
           "boothSearch": "https://booth.pm/en/items/8954283",
-          "trend": 31.45,
+          "trend": 31.44,
           "autoTags": [
             "breasts",
             "dress",
@@ -124331,7 +124391,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819447,
           "boothSearch": "https://booth.pm/en/items/9216028",
-          "trend": 96.53,
+          "trend": 96.47,
           "autoTags": [
             "horns",
             "breasts",
@@ -124504,7 +124564,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963376,
           "boothSearch": "https://booth.pm/en/items/8882652",
-          "trend": 60.22,
+          "trend": 60.21,
           "autoTags": [
             "sitting",
             "sleeves_past_wrists",
@@ -124863,7 +124923,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794973875,
           "boothSearch": "https://booth.pm/en/items/8545487",
-          "trend": 15.82,
+          "trend": 15.81,
           "autoTags": [
             "beach",
             "hat",
@@ -125714,7 +125774,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795488435,
           "boothSearch": "https://booth.pm/en/items/8831909",
-          "trend": 85.18,
+          "trend": 85.16,
           "autoTags": [
             "jewelry",
             "earrings",
@@ -126098,7 +126158,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794977663,
           "boothSearch": "https://booth.pm/en/items/7864003",
-          "trend": 16.98,
+          "trend": 16.97,
           "autoTags": [
             "animal_ears",
             "skirt",
@@ -126270,7 +126330,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792058722,
           "boothSearch": "https://booth.pm/en/items/8286345",
-          "trend": 48.08,
+          "trend": 48.07,
           "autoTags": [
             "shorts",
             "long_hair",
@@ -126345,7 +126405,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791955795,
           "boothSearch": "https://booth.pm/en/items/8514906",
-          "trend": 79.76,
+          "trend": 79.75,
           "autoTags": [
             "shorts",
             "long_hair",
@@ -126473,7 +126533,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464924,
           "boothSearch": "https://booth.pm/en/items/9268351",
-          "trend": 24.64,
+          "trend": 24.62,
           "autoTags": [
             "skirt",
             "animal_ears",
@@ -126540,7 +126600,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792639827,
           "boothSearch": "https://booth.pm/en/items/8922005",
-          "trend": 41.35,
+          "trend": 41.34,
           "autoTags": [
             "skirt",
             "animal_ears",
@@ -126602,7 +126662,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464716,
           "boothSearch": "https://booth.pm/en/items/9498536",
-          "trend": 222.22,
+          "trend": 221.52,
           "autoTags": [
             "animal_ears",
             "long_hair",
@@ -126800,7 +126860,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792574976,
           "boothSearch": "https://booth.pm/en/items/8596526",
-          "trend": 22.0,
+          "trend": 21.99,
           "autoTags": [
             "jewelry",
             "long_hair",
@@ -126857,7 +126917,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819120,
           "boothSearch": "https://booth.pm/en/items/9152301",
-          "trend": 25.26,
+          "trend": 25.25,
           "autoTags": [
             "sleep_mask",
             "short_hair",
@@ -127033,7 +127093,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791817315,
           "boothSearch": "https://booth.pm/en/items/8900020",
-          "trend": 70.09,
+          "trend": 70.08,
           "autoTags": [
             "animal_ears",
             "dress",
@@ -127202,7 +127262,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792574056,
           "boothSearch": "https://booth.pm/en/items/7567561",
-          "trend": 34.66,
+          "trend": 34.65,
           "autoTags": [
             "bug",
             "butterfly",
@@ -127250,7 +127310,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794979776,
           "boothSearch": "https://booth.pm/en/items/7573071",
-          "trend": 21.2,
+          "trend": 21.19,
           "autoTags": [
             "hat",
             "long_hair",
@@ -127569,7 +127629,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791981068,
           "boothSearch": "https://booth.pm/en/items/8664306",
-          "trend": 49.57,
+          "trend": 49.56,
           "autoTags": [
             "long_hair",
             "nun",
@@ -127994,7 +128054,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791602588,
           "boothSearch": "https://booth.pm/en/items/8701824",
-          "trend": 25.55,
+          "trend": 25.54,
           "autoTags": [
             "dress",
             "long_hair",
@@ -128135,7 +128195,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791970072,
           "boothSearch": "https://booth.pm/en/items/8820693",
-          "trend": 46.3,
+          "trend": 46.29,
           "autoTags": [
             "animal_ears",
             "leash",
@@ -128311,7 +128371,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791823469,
           "boothSearch": "https://booth.pm/en/items/8951962",
-          "trend": 25.17,
+          "trend": 25.16,
           "autoTags": [
             "breasts",
             "heterochromia",
@@ -129149,7 +129209,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464737,
           "boothSearch": "https://booth.pm/en/items/9218409",
-          "trend": 78.76,
+          "trend": 78.7,
           "autoTags": [
             "stuffed_toy",
             "dress",
@@ -129201,7 +129261,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819484,
           "boothSearch": "https://booth.pm/en/items/9286139",
-          "trend": 186.63,
+          "trend": 186.47,
           "autoTags": [
             "animal_ears",
             "skirt",
@@ -129339,7 +129399,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791948741,
           "boothSearch": "https://booth.pm/en/items/8797527",
-          "trend": 69.53,
+          "trend": 69.51,
           "autoTags": [
             "long_hair",
             "hat",
@@ -129689,7 +129749,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464559,
           "boothSearch": "https://booth.pm/en/items/9485785",
-          "trend": 716.45,
+          "trend": 714.47,
           "autoTags": [
             "breasts",
             "shorts",
@@ -129946,7 +130006,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963738,
           "boothSearch": "https://booth.pm/en/items/9443162",
-          "trend": 462.37,
+          "trend": 461.46,
           "autoTags": [
             "breasts",
             "thighhighs",
@@ -130104,7 +130164,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1723352520,
           "boothSearch": "https://booth.pm/en/items/5978904",
-          "trend": 3.61,
+          "trend": 3.6,
           "autoTags": [
             "dress",
             "twin_braids",
@@ -130563,7 +130623,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792030438,
           "boothSearch": "https://booth.pm/en/items/8865757",
-          "trend": 26.73,
+          "trend": 26.72,
           "autoTags": [
             "animal_ears",
             "pantyhose",
@@ -130918,7 +130978,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908549,
           "boothSearch": "https://booth.pm/en/items/9023571",
-          "trend": 74.5,
+          "trend": 74.47,
           "autoTags": [
             "bat_wings",
             "halloween",
@@ -131181,7 +131241,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1743475488,
           "boothSearch": "https://booth.pm/en/items/6663684",
-          "trend": 19.7,
+          "trend": 19.69,
           "autoTags": [
             "twintails",
             "long_hair",
@@ -131427,7 +131487,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796992483,
           "boothSearch": "https://booth.pm/en/items/9132601",
-          "trend": 89.55,
+          "trend": 89.51,
           "autoTags": [
             "long_hair",
             "thigh_strap",
@@ -131683,7 +131743,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791819403,
           "boothSearch": "https://booth.pm/en/items/8853422",
-          "trend": 97.66,
+          "trend": 97.63,
           "autoTags": [
             "weapon",
             "holding_weapon",
@@ -131910,7 +131970,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819471,
           "boothSearch": "https://booth.pm/en/items/9158225",
-          "trend": 40.26,
+          "trend": 40.23,
           "autoTags": [
             "pants",
             "jacket",
@@ -131949,7 +132009,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908909,
           "boothSearch": "https://booth.pm/en/items/9040914",
-          "trend": 46.09,
+          "trend": 46.08,
           "autoTags": [
             "breasts",
             "swimsuit",
@@ -131996,7 +132056,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792065645,
           "boothSearch": "https://booth.pm/en/items/8538387",
-          "trend": 35.46,
+          "trend": 35.45,
           "autoTags": [
             "animal_ears",
             "clothes_around_waist",
@@ -132087,7 +132147,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792060468,
           "boothSearch": "https://booth.pm/en/items/8775390",
-          "trend": 24.44,
+          "trend": 24.43,
           "autoTags": [
             "breasts",
             "animal_print",
@@ -132158,7 +132218,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792639988,
           "boothSearch": "https://booth.pm/en/items/8843718",
-          "trend": 25.3,
+          "trend": 25.29,
           "autoTags": [
             "breasts",
             "horns",
@@ -132295,7 +132355,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908481,
           "boothSearch": "https://booth.pm/en/items/9021236",
-          "trend": 66.57,
+          "trend": 66.55,
           "autoTags": [
             "hat",
             "breasts",
@@ -133291,7 +133351,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797964089,
           "boothSearch": "https://booth.pm/en/items/9364114",
-          "trend": 89.14,
+          "trend": 89.0,
           "autoTags": [
             "breasts",
             "cow_print",
@@ -133408,7 +133468,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792664682,
           "boothSearch": "https://booth.pm/en/items/7717360",
-          "trend": 45.92,
+          "trend": 45.91,
           "autoTags": [
             "cat",
             "closed_eyes",
@@ -133960,7 +134020,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794979971,
           "boothSearch": "https://booth.pm/en/items/8716976",
-          "trend": 22.22,
+          "trend": 22.21,
           "autoTags": [
             "twintails",
             "dress",
@@ -134227,7 +134287,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1785571356,
           "boothSearch": "https://booth.pm/en/items/8436194",
-          "trend": 43.69,
+          "trend": 43.68,
           "autoTags": [
             "swimsuit",
             "breasts",
@@ -134901,7 +134961,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819423,
           "boothSearch": "https://booth.pm/en/items/9138499",
-          "trend": 91.79,
+          "trend": 91.74,
           "autoTags": [
             "long_hair",
             "shorts",
@@ -134961,7 +135021,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819431,
           "boothSearch": "https://booth.pm/en/items/9165585",
-          "trend": 27.87,
+          "trend": 27.85,
           "autoTags": [
             "animal_ears",
             "braid",
@@ -135337,7 +135397,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819123,
           "boothSearch": "https://booth.pm/en/items/9221265",
-          "trend": 43.34,
+          "trend": 43.31,
           "autoTags": [
             "breasts",
             "thighhighs",
@@ -135591,7 +135651,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794910875,
           "boothSearch": "https://booth.pm/en/items/9103747",
-          "trend": 34.14,
+          "trend": 34.12,
           "autoTags": [
             "animal_ears",
             "long_hair",
@@ -135935,7 +135995,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907794,
           "boothSearch": "https://booth.pm/en/items/8956997",
-          "trend": 92.98,
+          "trend": 92.95,
           "autoTags": [
             "breasts",
             "pantyhose",
@@ -136095,7 +136155,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794911402,
           "boothSearch": "https://booth.pm/en/items/9141412",
-          "trend": 43.96,
+          "trend": 43.94,
           "autoTags": [
             "long_hair",
             "dress",
@@ -136319,7 +136379,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908132,
           "boothSearch": "https://booth.pm/en/items/9008897",
-          "trend": 42.06,
+          "trend": 42.05,
           "autoTags": [
             "breasts",
             "dress",
@@ -136485,7 +136545,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794985138,
           "boothSearch": "https://booth.pm/en/items/8077907",
-          "trend": 14.93,
+          "trend": 14.92,
           "autoTags": [
             "gloves",
             "long_hair",
@@ -136814,7 +136874,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791821721,
           "boothSearch": "https://booth.pm/en/items/8818883",
-          "trend": 74.96,
+          "trend": 74.95,
           "autoTags": [
             "chewing_gum",
             "skirt",
@@ -137089,7 +137149,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795443393,
           "boothSearch": "https://booth.pm/en/items/9137985",
-          "trend": 23.26,
+          "trend": 23.25,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -137256,7 +137316,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819426,
           "boothSearch": "https://booth.pm/en/items/8768618",
-          "trend": 58.23,
+          "trend": 58.22,
           "autoTags": [
             "navel",
             "breasts",
@@ -137313,7 +137373,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792061172,
           "boothSearch": "https://booth.pm/en/items/8568055",
-          "trend": 38.96,
+          "trend": 38.95,
           "autoTags": [
             "necktie",
             "shirt",
@@ -137484,7 +137544,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1751091836,
           "boothSearch": "https://booth.pm/en/items/7031603",
-          "trend": 18.87,
+          "trend": 18.86,
           "autoTags": [
             "heart-shaped_eyewear",
             "skirt",
@@ -137586,7 +137646,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795621142,
           "boothSearch": "https://booth.pm/en/items/7789911",
-          "trend": 19.1,
+          "trend": 19.09,
           "autoTags": [
             "japanese_clothes",
             "kimono",
@@ -137651,7 +137711,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794976648,
           "boothSearch": "https://booth.pm/en/items/8951898",
-          "trend": 14.89,
+          "trend": 14.88,
           "autoTags": [
             "japanese_clothes",
             "kimono",
@@ -137732,7 +137792,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796121773,
           "boothSearch": "https://booth.pm/en/items/9212925",
-          "trend": 80.82,
+          "trend": 80.77,
           "autoTags": [
             "shorts",
             "thighhighs",
@@ -138024,7 +138084,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791820138,
           "boothSearch": "https://booth.pm/en/items/8860773",
-          "trend": 33.08,
+          "trend": 33.07,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -138180,7 +138240,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791602722,
           "boothSearch": "https://booth.pm/en/items/8732498",
-          "trend": 18.26,
+          "trend": 18.25,
           "autoTags": [
             "long_hair",
             "thighhighs",
@@ -138432,7 +138492,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791947025,
           "boothSearch": "https://booth.pm/en/items/8926571",
-          "trend": 35.08,
+          "trend": 35.07,
           "autoTags": [
             "breasts",
             "elbow_gloves",
@@ -138483,7 +138543,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795619219,
           "boothSearch": "https://booth.pm/en/items/8713230",
-          "trend": 5.94,
+          "trend": 5.93,
           "autoTags": [
             "shorts",
             "shirt",
@@ -138781,7 +138841,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794973531,
           "boothSearch": "https://booth.pm/en/items/9036605",
-          "trend": 16.09,
+          "trend": 16.08,
           "autoTags": [
             "male_focus",
             "holding",
@@ -138826,7 +138886,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907670,
           "boothSearch": "https://booth.pm/en/items/8920683",
-          "trend": 36.18,
+          "trend": 36.17,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -139061,7 +139121,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794975957,
           "boothSearch": "https://booth.pm/en/items/8543029",
-          "trend": 15.97,
+          "trend": 15.96,
           "autoTags": [
             "breasts",
             "thighhighs",
@@ -139448,7 +139508,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795065822,
           "boothSearch": "https://booth.pm/en/items/8862808",
-          "trend": 10.3,
+          "trend": 10.29,
           "autoTags": [
             "sleep_mask",
             "horns",
@@ -139832,7 +139892,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791821460,
           "boothSearch": "https://booth.pm/en/items/8919078",
-          "trend": 38.7,
+          "trend": 38.69,
           "autoTags": [
             "navel",
             "hat",
@@ -139873,7 +139933,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798036777,
           "boothSearch": "https://booth.pm/en/items/8328730",
-          "trend": 1.51,
+          "trend": 1.5,
           "autoTags": [
             "water_gun",
             "swimsuit",
@@ -140472,7 +140532,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792664795,
           "boothSearch": "https://booth.pm/en/items/7850009",
-          "trend": 34.37,
+          "trend": 34.36,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -140519,7 +140579,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792061036,
           "boothSearch": "https://booth.pm/en/items/8941050",
-          "trend": 8.88,
+          "trend": 8.87,
           "autoTags": [
             "breasts",
             "gloves",
@@ -140624,7 +140684,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907373,
           "boothSearch": "https://booth.pm/en/items/8787332",
-          "trend": 49.2,
+          "trend": 49.19,
           "autoTags": [
             "long_hair",
             "dress",
@@ -141101,7 +141161,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794911458,
           "boothSearch": "https://booth.pm/en/items/9145079",
-          "trend": 115.64,
+          "trend": 115.58,
           "autoTags": [
             "dress",
             "thighhighs",
@@ -141415,7 +141475,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792639048,
           "boothSearch": "https://booth.pm/en/items/8992587",
-          "trend": 71.6,
+          "trend": 71.58,
           "autoTags": [
             "dress",
             "breasts",
@@ -141478,7 +141538,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1759463182,
           "boothSearch": "https://booth.pm/en/items/7065708",
-          "trend": 59.35,
+          "trend": 59.34,
           "autoTags": [
             "necktie",
             "shirt",
@@ -141616,7 +141676,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797964331,
           "boothSearch": "https://booth.pm/en/items/8924454",
-          "trend": 29.08,
+          "trend": 29.07,
           "autoTags": [
             "weapon",
             "gun",
@@ -141670,7 +141730,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795444624,
           "boothSearch": "https://booth.pm/en/items/8052440",
-          "trend": 21.43,
+          "trend": 21.42,
           "autoTags": [
             "long_hair",
             "pantyhose",
@@ -141899,7 +141959,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795064087,
           "boothSearch": "https://booth.pm/en/items/8699935",
-          "trend": 11.7,
+          "trend": 11.69,
           "autoTags": [
             "animal_ears",
             "shirt",
@@ -141934,7 +141994,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792664448,
           "boothSearch": "https://booth.pm/en/items/8868002",
-          "trend": 27.36,
+          "trend": 27.35,
           "autoTags": [
             "male_focus",
             "phone",
@@ -141974,7 +142034,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792207200,
           "boothSearch": "https://booth.pm/en/items/8674339",
-          "trend": 30.17,
+          "trend": 30.16,
           "autoTags": [
             "male_focus",
             "necktie",
@@ -142261,7 +142321,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1780485875,
           "boothSearch": "https://booth.pm/en/items/7940273",
-          "trend": 32.82,
+          "trend": 32.81,
           "autoTags": [
             "weapon",
             "gun",
@@ -142384,7 +142444,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791982427,
           "boothSearch": "https://booth.pm/en/items/8434318",
-          "trend": 64.98,
+          "trend": 64.97,
           "autoTags": [
             "animal_ears",
             "necktie",
@@ -142439,7 +142499,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792206425,
           "boothSearch": "https://booth.pm/en/items/8706053",
-          "trend": 24.24,
+          "trend": 24.23,
           "autoTags": [
             "motorcycle",
             "jacket",
@@ -142550,7 +142610,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819465,
           "boothSearch": "https://booth.pm/en/items/9296461",
-          "trend": 60.97,
+          "trend": 60.92,
           "autoTags": [
             "animal_ears",
             "christmas",
@@ -142710,7 +142770,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791820922,
           "boothSearch": "https://booth.pm/en/items/8942722",
-          "trend": 50.9,
+          "trend": 50.89,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -142753,7 +142813,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907519,
           "boothSearch": "https://booth.pm/en/items/8828334",
-          "trend": 36.87,
+          "trend": 36.86,
           "autoTags": [
             "underwear",
             "panties",
@@ -143249,7 +143309,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792207387,
           "boothSearch": "https://booth.pm/en/items/8703141",
-          "trend": 27.69,
+          "trend": 27.68,
           "autoTags": [
             "animal_ears",
             "cat_ears",
@@ -143343,7 +143403,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797964198,
           "boothSearch": "https://booth.pm/en/items/9393014",
-          "trend": 98.39,
+          "trend": 98.19,
           "autoTags": [
             "thighhighs",
             "striped_thighhighs",
@@ -143574,7 +143634,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791816416,
           "boothSearch": "https://booth.pm/en/items/8928645",
-          "trend": 75.23,
+          "trend": 75.21,
           "autoTags": [
             "blindfold",
             "thighhighs",
@@ -143652,7 +143712,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791968075,
           "boothSearch": "https://booth.pm/en/items/8856400",
-          "trend": 34.73,
+          "trend": 34.72,
           "autoTags": [
             "tail",
             "horns",
@@ -143751,7 +143811,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792669741,
           "boothSearch": "https://booth.pm/en/items/8032421",
-          "trend": 25.42,
+          "trend": 25.41,
           "autoTags": [
             "tentacles",
             "breasts",
@@ -143830,7 +143890,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792234683,
           "boothSearch": "https://booth.pm/en/items/8416799",
-          "trend": 30.24,
+          "trend": 30.23,
           "autoTags": [
             "goggles_on_headwear",
             "twin_braids",
@@ -143941,7 +144001,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792663981,
           "boothSearch": "https://booth.pm/en/items/8836714",
-          "trend": 28.77,
+          "trend": 28.76,
           "autoTags": [
             "headphones_around_neck",
             "hat",
@@ -144000,7 +144060,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791949443,
           "boothSearch": "https://booth.pm/en/items/8644635",
-          "trend": 85.4,
+          "trend": 85.39,
           "autoTags": [
             "weapon",
             "scarf",
@@ -144054,7 +144114,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797437770,
           "boothSearch": "https://booth.pm/en/items/9337381",
-          "trend": 153.18,
+          "trend": 153.02,
           "autoTags": [
             "breasts",
             "hat",
@@ -144150,7 +144210,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792058902,
           "boothSearch": "https://booth.pm/en/items/8866670",
-          "trend": 21.46,
+          "trend": 21.45,
           "autoTags": [
             "breasts",
             "thighhighs",
@@ -144205,7 +144265,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464651,
           "boothSearch": "https://booth.pm/en/items/9196184",
-          "trend": 143.56,
+          "trend": 143.23,
           "autoTags": [
             "breasts",
             "large_breasts",
@@ -144419,7 +144479,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907353,
           "boothSearch": "https://booth.pm/en/items/9038753",
-          "trend": 28.47,
+          "trend": 28.46,
           "autoTags": [
             "breasts",
             "hairband",
@@ -144584,7 +144644,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795627562,
           "boothSearch": "https://booth.pm/en/items/9180019",
-          "trend": 269.56,
+          "trend": 269.4,
           "autoTags": [
             "pointy_ears",
             "twintails",
@@ -144648,7 +144708,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122867,
           "boothSearch": "https://booth.pm/en/items/9234406",
-          "trend": 233.25,
+          "trend": 233.08,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -144787,7 +144847,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796121852,
           "boothSearch": "https://booth.pm/en/items/9206825",
-          "trend": 13.22,
+          "trend": 13.21,
           "autoTags": [
             "animal_ears",
             "braid",
@@ -144866,7 +144926,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796243144,
           "boothSearch": "https://booth.pm/en/items/8993044",
-          "trend": 28.18,
+          "trend": 28.17,
           "autoTags": [
             "jacket",
             "shorts",
@@ -145120,7 +145180,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795443429,
           "boothSearch": "https://booth.pm/en/items/9139400",
-          "trend": 21.73,
+          "trend": 21.72,
           "autoTags": [
             "breasts",
             "leotard",
@@ -145282,7 +145342,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794981264,
           "boothSearch": "https://booth.pm/en/items/7763987",
-          "trend": 15.36,
+          "trend": 15.35,
           "autoTags": [
             "hat",
             "long_hair",
@@ -145488,7 +145548,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1768019481,
           "boothSearch": "https://booth.pm/en/items/6429083",
-          "trend": 16.07,
+          "trend": 16.06,
           "autoTags": [
             "japanese_clothes",
             "kimono",
@@ -145598,7 +145658,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907986,
           "boothSearch": "https://booth.pm/en/items/8997291",
-          "trend": 36.73,
+          "trend": 36.72,
           "autoTags": [
             "pantyhose",
             "pointy_ears",
@@ -145672,7 +145732,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792664876,
           "boothSearch": "https://booth.pm/en/items/8689252",
-          "trend": 18.92,
+          "trend": 18.91,
           "autoTags": [
             "baseball_cap",
             "pants",
@@ -145821,7 +145881,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963819,
           "boothSearch": "https://booth.pm/en/items/7626806",
-          "trend": 48.23,
+          "trend": 48.2,
           "autoTags": [
             "animal_ears",
             "sweater",
@@ -145854,7 +145914,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792057743,
           "boothSearch": "https://booth.pm/en/items/8702943",
-          "trend": 33.88,
+          "trend": 33.87,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -146440,7 +146500,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791980763,
           "boothSearch": "https://booth.pm/en/items/8925490",
-          "trend": 18.38,
+          "trend": 18.37,
           "autoTags": [
             "long_hair",
             "dress",
@@ -146632,7 +146692,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797438893,
           "boothSearch": "https://booth.pm/en/items/8993143",
-          "trend": 23.42,
+          "trend": 23.41,
           "autoTags": [
             "sleep_mask",
             "long_hair",
@@ -147192,7 +147252,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1756875390,
           "boothSearch": "https://booth.pm/en/items/7290413",
-          "trend": 17.23,
+          "trend": 17.22,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -147237,7 +147297,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819448,
           "boothSearch": "https://booth.pm/en/items/9228020",
-          "trend": 94.72,
+          "trend": 94.66,
           "autoTags": [
             "horns",
             "bow",
@@ -147421,7 +147481,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795072236,
           "boothSearch": "https://booth.pm/en/items/8508556",
-          "trend": 10.4,
+          "trend": 10.39,
           "autoTags": [
             "headphones",
             "jacket",
@@ -147864,7 +147924,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963462,
           "boothSearch": "https://booth.pm/en/items/9330246",
-          "trend": 20.97,
+          "trend": 20.95,
           "autoTags": [
             "mask",
             "gas_mask",
@@ -148386,7 +148446,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819470,
           "boothSearch": "https://booth.pm/en/items/8191075",
-          "trend": 7.76,
+          "trend": 7.75,
           "autoTags": [
             "breasts",
             "underwear",
@@ -148556,7 +148616,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791969236,
           "boothSearch": "https://booth.pm/en/items/8819432",
-          "trend": 42.29,
+          "trend": 42.28,
           "autoTags": [
             "dress",
             "sneakers",
@@ -148806,7 +148866,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797438466,
           "boothSearch": "https://booth.pm/en/items/9131492",
-          "trend": 62.62,
+          "trend": 62.59,
           "autoTags": [
             "long_hair",
             "hat",
@@ -148860,7 +148920,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791946979,
           "boothSearch": "https://booth.pm/en/items/8734991",
-          "trend": 58.79,
+          "trend": 58.78,
           "autoTags": [
             "bandages",
             "intravenous_drip",
@@ -148910,7 +148970,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792056112,
           "boothSearch": "https://booth.pm/en/items/8851602",
-          "trend": 19.92,
+          "trend": 19.91,
           "autoTags": [
             "long_hair"
           ]
@@ -149610,7 +149670,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963655,
           "boothSearch": "https://booth.pm/en/items/8919109",
-          "trend": 56.55,
+          "trend": 56.53,
           "autoTags": [
             "pants",
             "hat",
@@ -149700,7 +149760,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792602772,
           "boothSearch": "https://booth.pm/en/items/8829757",
-          "trend": 11.12,
+          "trend": 11.11,
           "autoTags": [
             "animal_ears",
             "tail",
@@ -150634,7 +150694,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1785485093,
           "boothSearch": "https://booth.pm/en/items/7841267",
-          "trend": 19.12,
+          "trend": 19.11,
           "autoTags": [
             "animal_ears",
             "rabbit_ears",
@@ -151210,7 +151270,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795061650,
           "boothSearch": "https://booth.pm/en/items/8042513",
-          "trend": 13.82,
+          "trend": 13.81,
           "autoTags": [
             "breasts",
             "cleavage",
@@ -151354,7 +151414,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794910069,
           "boothSearch": "https://booth.pm/en/items/9086245",
-          "trend": 55.75,
+          "trend": 55.73,
           "autoTags": [
             "animal_ears",
             "pantyhose",
@@ -151616,7 +151676,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798035540,
           "boothSearch": "https://booth.pm/en/items/8627409",
-          "trend": 7.61,
+          "trend": 7.6,
           "autoTags": [
             "animal_ears",
             "shorts",
@@ -152005,7 +152065,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464739,
           "boothSearch": "https://booth.pm/en/items/9042334",
-          "trend": 67.76,
+          "trend": 67.68,
           "autoTags": [
             "breasts",
             "jewelry",
@@ -152121,7 +152181,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795658121,
           "boothSearch": "https://booth.pm/en/items/8853563",
-          "trend": 21.11,
+          "trend": 21.1,
           "autoTags": [
             "denim",
             "jeans",
@@ -152167,7 +152227,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792064417,
           "boothSearch": "https://booth.pm/en/items/8870820",
-          "trend": 15.63,
+          "trend": 15.62,
           "autoTags": [
             "long_hair",
             "shirt",
@@ -152223,7 +152283,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792030419,
           "boothSearch": "https://booth.pm/en/items/8707867",
-          "trend": 43.72,
+          "trend": 43.71,
           "autoTags": [
             "weapon",
             "sword",
@@ -152383,7 +152443,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792061737,
           "boothSearch": "https://booth.pm/en/items/8358893",
-          "trend": 40.41,
+          "trend": 40.4,
           "autoTags": [
             "male_focus",
             "jacket",
@@ -152437,7 +152497,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963566,
           "boothSearch": "https://booth.pm/en/items/9339874",
-          "trend": 228.65,
+          "trend": 228.39,
           "autoTags": [
             "long_hair",
             "breasts",
@@ -152527,7 +152587,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796121240,
           "boothSearch": "https://booth.pm/en/items/9233391",
-          "trend": 48.8,
+          "trend": 48.76,
           "autoTags": [
             "skirt",
             "horns",
@@ -152727,7 +152787,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795071453,
           "boothSearch": "https://booth.pm/en/items/8200823",
-          "trend": 11.52,
+          "trend": 11.51,
           "autoTags": [
             "shorts",
             "headphones",
@@ -152877,7 +152937,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792055399,
           "boothSearch": "https://booth.pm/en/items/8766572",
-          "trend": 34.86,
+          "trend": 34.85,
           "autoTags": [
             "animal_ears",
             "thighhighs",
@@ -153053,7 +153113,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796992763,
           "boothSearch": "https://booth.pm/en/items/9097596",
-          "trend": 9.82,
+          "trend": 9.81,
           "autoTags": [
             "dress",
             "jewelry",
@@ -153155,7 +153215,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791971741,
           "boothSearch": "https://booth.pm/en/items/8818352",
-          "trend": 33.98,
+          "trend": 33.97,
           "autoTags": [
             "twintails",
             "dress",
@@ -153373,7 +153433,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797964312,
           "boothSearch": "https://booth.pm/en/items/9447739",
-          "trend": 56.09,
+          "trend": 55.98,
           "autoTags": [
             "skirt",
             "thighhighs",
@@ -153731,7 +153791,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1772253079,
           "boothSearch": "https://booth.pm/en/items/7593555",
-          "trend": 24.78,
+          "trend": 24.77,
           "autoTags": [
             "eyewear_on_head",
             "sunglasses",
@@ -154233,7 +154293,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792029943,
           "boothSearch": "https://booth.pm/en/items/8711620",
-          "trend": 40.22,
+          "trend": 40.21,
           "autoTags": [
             "breasts",
             "hand_fan",
@@ -154366,7 +154426,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798036036,
           "boothSearch": "https://booth.pm/en/items/9345142",
-          "trend": 63.53,
+          "trend": 63.46,
           "autoTags": [
             "hat",
             "santa_hat",
@@ -154482,7 +154542,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797438217,
           "boothSearch": "https://booth.pm/en/items/9242855",
-          "trend": 86.41,
+          "trend": 86.31,
           "autoTags": [
             "breasts",
             "dress",
@@ -155097,7 +155157,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795627163,
           "boothSearch": "https://booth.pm/en/items/9055074",
-          "trend": 92.05,
+          "trend": 92.02,
           "autoTags": [
             "skirt",
             "hood",
@@ -155153,7 +155213,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122222,
           "boothSearch": "https://booth.pm/en/items/9065384",
-          "trend": 79.29,
+          "trend": 79.25,
           "autoTags": [
             "lying",
             "skirt",
@@ -155203,7 +155263,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819486,
           "boothSearch": "https://booth.pm/en/items/9286578",
-          "trend": 130.4,
+          "trend": 130.29,
           "autoTags": [
             "braid",
             "twin_braids",
@@ -155373,7 +155433,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792035042,
           "boothSearch": "https://booth.pm/en/items/8633952",
-          "trend": 47.37,
+          "trend": 47.36,
           "autoTags": [
             "breasts",
             "gloves",
@@ -155710,7 +155770,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795073217,
           "boothSearch": "https://booth.pm/en/items/8657580",
-          "trend": 9.78,
+          "trend": 9.77,
           "autoTags": [
             "skirt",
             "animal_ears",
@@ -155766,7 +155826,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1763873876,
           "boothSearch": "https://booth.pm/en/items/7542241",
-          "trend": 50.15,
+          "trend": 50.14,
           "autoTags": [
             "animal_ears",
             "neckerchief",
@@ -156150,7 +156210,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795442948,
           "boothSearch": "https://booth.pm/en/items/9173093",
-          "trend": 56.73,
+          "trend": 56.7,
           "autoTags": [
             "breasts",
             "jewelry",
@@ -156273,7 +156333,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122682,
           "boothSearch": "https://booth.pm/en/items/9211390",
-          "trend": 107.39,
+          "trend": 107.32,
           "autoTags": [
             "breasts",
             "bandages",
@@ -156337,7 +156397,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795441785,
           "boothSearch": "https://booth.pm/en/items/9096202",
-          "trend": 118.28,
+          "trend": 118.23,
           "autoTags": [
             "gloves",
             "long_hair",
@@ -156380,7 +156440,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122038,
           "boothSearch": "https://booth.pm/en/items/9248340",
-          "trend": 10.23,
+          "trend": 10.22,
           "autoTags": [
             "spread_pussy",
             "twintails",
@@ -156437,7 +156497,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796727335,
           "boothSearch": "https://booth.pm/en/items/9172473",
-          "trend": 38.43,
+          "trend": 38.41,
           "autoTags": [
             "boots",
             "envelope",
@@ -156549,7 +156609,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796727616,
           "boothSearch": "https://booth.pm/en/items/9255856",
-          "trend": 63.04,
+          "trend": 62.99,
           "autoTags": [
             "breasts",
             "tail",
@@ -156627,7 +156687,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796120925,
           "boothSearch": "https://booth.pm/en/items/9189444",
-          "trend": 56.48,
+          "trend": 56.44,
           "autoTags": [
             "long_hair",
             "hat",
@@ -156717,7 +156777,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795621757,
           "boothSearch": "https://booth.pm/en/items/9086993",
-          "trend": 10.7,
+          "trend": 10.69,
           "autoTags": [
             "shorts",
             "jacket",
@@ -156775,7 +156835,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792207100,
           "boothSearch": "https://booth.pm/en/items/8068205",
-          "trend": 36.6,
+          "trend": 36.59,
           "autoTags": [
             "sword",
             "weapon",
@@ -157117,7 +157177,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791816295,
           "boothSearch": "https://booth.pm/en/items/8950880",
-          "trend": 108.45,
+          "trend": 108.42,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -157174,7 +157234,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791820538,
           "boothSearch": "https://booth.pm/en/items/8829058",
-          "trend": 76.4,
+          "trend": 76.38,
           "autoTags": [
             "horns",
             "breasts",
@@ -157860,7 +157920,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1783697222,
           "boothSearch": "https://booth.pm/en/items/7384160",
-          "trend": 10.58,
+          "trend": 10.57,
           "autoTags": [
             "animal_ears",
             "dress",
@@ -157908,7 +157968,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792056718,
           "boothSearch": "https://booth.pm/en/items/8691820",
-          "trend": 36.54,
+          "trend": 36.53,
           "autoTags": [
             "weapon",
             "sword",
@@ -158024,7 +158084,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795442376,
           "boothSearch": "https://booth.pm/en/items/9163887",
-          "trend": 61.96,
+          "trend": 61.92,
           "autoTags": [
             "breasts",
             "horns",
@@ -158246,7 +158306,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792071614,
           "boothSearch": "https://booth.pm/en/items/8799884",
-          "trend": 18.54,
+          "trend": 18.53,
           "autoTags": [
             "school_uniform",
             "skirt",
@@ -158327,7 +158387,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791948939,
           "boothSearch": "https://booth.pm/en/items/8786891",
-          "trend": 70.69,
+          "trend": 70.68,
           "autoTags": [
             "skirt",
             "thighhighs",
@@ -158389,7 +158449,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792663816,
           "boothSearch": "https://booth.pm/en/items/8916133",
-          "trend": 19.52,
+          "trend": 19.51,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -158532,7 +158592,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464927,
           "boothSearch": "https://booth.pm/en/items/8540135",
-          "trend": 25.25,
+          "trend": 25.24,
           "autoTags": [
             "thighhighs",
             "swimsuit",
@@ -158784,7 +158844,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963385,
           "boothSearch": "https://booth.pm/en/items/9462712",
-          "trend": 106.82,
+          "trend": 106.58,
           "autoTags": [
             "star_hair_ornament",
             "hair_ornament",
@@ -158885,7 +158945,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794985654,
           "boothSearch": "https://booth.pm/en/items/8402097",
-          "trend": 15.49,
+          "trend": 15.48,
           "autoTags": [
             "swimsuit",
             "bikini",
@@ -158941,7 +159001,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908758,
           "boothSearch": "https://booth.pm/en/items/9026731",
-          "trend": 61.16,
+          "trend": 61.14,
           "autoTags": [
             "long_hair",
             "breasts",
@@ -159232,7 +159292,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795062794,
           "boothSearch": "https://booth.pm/en/items/8251366",
-          "trend": 13.52,
+          "trend": 13.51,
           "autoTags": [
             "long_hair",
             "hair_ornament",
@@ -159685,7 +159745,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819491,
           "boothSearch": "https://booth.pm/en/items/9022034",
-          "trend": 30.06,
+          "trend": 30.05,
           "autoTags": [
             "breasts",
             "large_breasts",
@@ -159733,7 +159793,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792638766,
           "boothSearch": "https://booth.pm/en/items/8995885",
-          "trend": 102.32,
+          "trend": 102.29,
           "autoTags": [
             "animal_ears",
             "bandage_over_one_eye",
@@ -159793,7 +159853,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791817829,
           "boothSearch": "https://booth.pm/en/items/8918778",
-          "trend": 79.78,
+          "trend": 79.75,
           "autoTags": [
             "breasts",
             "brushing_teeth",
@@ -160058,7 +160118,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1786091424,
           "boothSearch": "https://booth.pm/en/items/8546753",
-          "trend": 8.01,
+          "trend": 8.0,
           "autoTags": [
             "short_hair",
             "monster_girl",
@@ -160188,7 +160248,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795449135,
           "boothSearch": "https://booth.pm/en/items/7746275",
-          "trend": 10.17,
+          "trend": 10.16,
           "autoTags": [
             "breasts",
             "thighhighs",
@@ -160302,7 +160362,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122556,
           "boothSearch": "https://booth.pm/en/items/9225318",
-          "trend": 103.85,
+          "trend": 103.78,
           "autoTags": [
             "horns",
             "breasts",
@@ -160934,7 +160994,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792060812,
           "boothSearch": "https://booth.pm/en/items/8573808",
-          "trend": 39.44,
+          "trend": 39.43,
           "autoTags": [
             "navel",
             "beanie",
@@ -161053,7 +161113,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1761972782,
           "boothSearch": "https://booth.pm/en/items/7564173",
-          "trend": 17.52,
+          "trend": 17.51,
           "autoTags": [
             "hairband",
             "hair_ornament",
@@ -161616,7 +161676,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796992629,
           "boothSearch": "https://booth.pm/en/items/9072146",
-          "trend": 7.83,
+          "trend": 7.82,
           "autoTags": [
             "dress",
             "veil",
@@ -161763,7 +161823,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797964145,
           "boothSearch": "https://booth.pm/en/items/9392355",
-          "trend": 113.04,
+          "trend": 112.87,
           "autoTags": [
             "hat",
             "christmas",
@@ -161928,7 +161988,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792061093,
           "boothSearch": "https://booth.pm/en/items/8620896",
-          "trend": 33.41,
+          "trend": 33.4,
           "autoTags": [
             "thighhighs",
             "high_heels",
@@ -162053,7 +162113,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792059949,
           "boothSearch": "https://booth.pm/en/items/8593417",
-          "trend": 36.76,
+          "trend": 36.75,
           "autoTags": [
             "breasts",
             "jacket",
@@ -162230,7 +162290,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797438399,
           "boothSearch": "https://booth.pm/en/items/9381347",
-          "trend": 69.98,
+          "trend": 69.88,
           "autoTags": [
             "christmas",
             "swimsuit",
@@ -162568,7 +162628,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819428,
           "boothSearch": "https://booth.pm/en/items/9282333",
-          "trend": 511.38,
+          "trend": 510.95,
           "autoTags": [
             "breasts",
             "thighhighs",
@@ -162680,7 +162740,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794911093,
           "boothSearch": "https://booth.pm/en/items/9127100",
-          "trend": 26.12,
+          "trend": 26.1,
           "autoTags": [
             "long_hair",
             "twintails",
@@ -162737,7 +162797,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791971771,
           "boothSearch": "https://booth.pm/en/items/8866466",
-          "trend": 42.55,
+          "trend": 42.54,
           "autoTags": [
             "shirt",
             "short_hair",
@@ -163228,7 +163288,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792602395,
           "boothSearch": "https://booth.pm/en/items/8897450",
-          "trend": 10.48,
+          "trend": 10.47,
           "autoTags": [
             "hat",
             "thighhighs",
@@ -163590,7 +163650,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819085,
           "boothSearch": "https://booth.pm/en/items/8727903",
-          "trend": 6.21,
+          "trend": 6.2,
           "autoTags": [
             "jacket",
             "pants",
@@ -163623,7 +163683,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794974479,
           "boothSearch": "https://booth.pm/en/items/8634026",
-          "trend": 14.55,
+          "trend": 14.54,
           "autoTags": [
             "skirt",
             "long_hair",
@@ -163659,7 +163719,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819128,
           "boothSearch": "https://booth.pm/en/items/9232513",
-          "trend": 61.24,
+          "trend": 61.19,
           "autoTags": [
             "skirt",
             "breasts",
@@ -163952,7 +164012,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464634,
           "boothSearch": "https://booth.pm/en/items/9417330",
-          "trend": 148.36,
+          "trend": 148.1,
           "autoTags": [
             "instrument",
             "long_hair",
@@ -164230,7 +164290,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795071118,
           "boothSearch": "https://booth.pm/en/items/8074305",
-          "trend": 11.73,
+          "trend": 11.72,
           "autoTags": [
             "bag",
             "long_hair",
@@ -164688,7 +164748,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1780476671,
           "boothSearch": "https://booth.pm/en/items/8127867",
-          "trend": 40.83,
+          "trend": 40.82,
           "autoTags": [
             "playing_card",
             "card",
@@ -164949,7 +165009,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464689,
           "boothSearch": "https://booth.pm/en/items/9487512",
-          "trend": 328.89,
+          "trend": 327.97,
           "autoTags": [
             "shorts",
             "thighhighs",
@@ -165255,7 +165315,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794911032,
           "boothSearch": "https://booth.pm/en/items/9125022",
-          "trend": 65.07,
+          "trend": 65.03,
           "autoTags": [
             "animal_ears",
             "shirt",
@@ -165787,7 +165847,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819475,
           "boothSearch": "https://booth.pm/en/items/9146162",
-          "trend": 62.7,
+          "trend": 62.65,
           "autoTags": [
             "hat",
             "christmas",
@@ -165839,7 +165899,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1760841085,
           "boothSearch": "https://booth.pm/en/items/7434022",
-          "trend": 3.13,
+          "trend": 3.12,
           "autoTags": [
             "animal_ears",
             "tail",
@@ -165902,7 +165962,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819134,
           "boothSearch": "https://booth.pm/en/items/9200149",
-          "trend": 25.22,
+          "trend": 25.2,
           "autoTags": [
             "animal_ears",
             "sweater",
@@ -165967,7 +166027,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792061911,
           "boothSearch": "https://booth.pm/en/items/7973730",
-          "trend": 43.12,
+          "trend": 43.11,
           "autoTags": [
             "headphones",
             "headphones_around_neck",
@@ -166238,7 +166298,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791950341,
           "boothSearch": "https://booth.pm/en/items/8819536",
-          "trend": 54.88,
+          "trend": 54.87,
           "autoTags": [
             "breasts",
             "horns",
@@ -166683,7 +166743,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794974631,
           "boothSearch": "https://booth.pm/en/items/9012286",
-          "trend": 7.53,
+          "trend": 7.52,
           "autoTags": [
             "breasts",
             "skirt",
@@ -166801,7 +166861,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792575021,
           "boothSearch": "https://booth.pm/en/items/8216027",
-          "trend": 25.72,
+          "trend": 25.71,
           "autoTags": [
             "animal_ears",
             "dress",
@@ -166997,7 +167057,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791987899,
           "boothSearch": "https://booth.pm/en/items/8892942",
-          "trend": 16.56,
+          "trend": 16.55,
           "autoTags": [
             "long_hair",
             "sitting",
@@ -167030,7 +167090,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792057429,
           "boothSearch": "https://booth.pm/en/items/8862625",
-          "trend": 13.97,
+          "trend": 13.96,
           "autoTags": [
             "breasts",
             "heart",
@@ -167178,7 +167238,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792640182,
           "boothSearch": "https://booth.pm/en/items/8603085",
-          "trend": 56.96,
+          "trend": 56.95,
           "autoTags": [
             "electric_fan",
             "hand_fan",
@@ -167510,7 +167570,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795073462,
           "boothSearch": "https://booth.pm/en/items/8511788",
-          "trend": 10.01,
+          "trend": 10.0,
           "autoTags": [
             "swimsuit",
             "one-piece_swimsuit",
@@ -167743,7 +167803,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1708218457,
           "boothSearch": "https://booth.pm/en/items/4961183",
-          "trend": 6.49,
+          "trend": 6.5,
           "autoTags": [
             "breasts",
             "shorts",
@@ -168026,7 +168086,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795488458,
           "boothSearch": "https://booth.pm/en/items/8431815",
-          "trend": 15.94,
+          "trend": 15.93,
           "autoTags": [
             "male_focus",
             "v",
@@ -168248,7 +168308,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797439242,
           "boothSearch": "https://booth.pm/en/items/9238920",
-          "trend": 7.27,
+          "trend": 7.26,
           "autoTags": [
             "hood",
             "hoodie",
@@ -168505,7 +168565,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792669548,
           "boothSearch": "https://booth.pm/en/items/8356174",
-          "trend": 23.91,
+          "trend": 23.9,
           "autoTags": [
             "breasts",
             "underwear",
@@ -168644,7 +168704,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792638872,
           "boothSearch": "https://booth.pm/en/items/9003204",
-          "trend": 87.99,
+          "trend": 87.96,
           "autoTags": [
             "skirt",
             "long_hair",
@@ -168698,7 +168758,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794910990,
           "boothSearch": "https://booth.pm/en/items/9115871",
-          "trend": 95.38,
+          "trend": 95.33,
           "autoTags": [
             "scarf",
             "animal_ears",
@@ -168745,7 +168805,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795623889,
           "boothSearch": "https://booth.pm/en/items/8908325",
-          "trend": 4.64,
+          "trend": 4.63,
           "autoTags": [
             "animal_ears",
             "long_hair",
@@ -169331,7 +169391,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791775247,
           "boothSearch": "https://booth.pm/en/items/7874090",
-          "trend": 11.92,
+          "trend": 11.91,
           "autoTags": [
             "skirt",
             "hat",
@@ -170195,7 +170255,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819468,
           "boothSearch": "https://booth.pm/en/items/9287109",
-          "trend": 21.51,
+          "trend": 21.49,
           "autoTags": [
             "horns",
             "heterochromia",
@@ -170832,7 +170892,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791971156,
           "boothSearch": "https://booth.pm/en/items/8818416",
-          "trend": 30.28,
+          "trend": 30.27,
           "autoTags": [
             "veil",
             "bouquet",
@@ -171101,7 +171161,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792235476,
           "boothSearch": "https://booth.pm/en/items/8257944",
-          "trend": 30.02,
+          "trend": 30.01,
           "autoTags": [
             "dress",
             "hat",
@@ -171565,7 +171625,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819463,
           "boothSearch": "https://booth.pm/en/items/9218976",
-          "trend": 124.28,
+          "trend": 124.19,
           "autoTags": [
             "breasts",
             "wings",
@@ -171680,7 +171740,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792671278,
           "boothSearch": "https://booth.pm/en/items/8641498",
-          "trend": 18.01,
+          "trend": 18.0,
           "autoTags": [
             "sleep_mask",
             "breasts",
@@ -171868,7 +171928,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1793783432,
           "boothSearch": "https://booth.pm/en/items/7671366",
-          "trend": 25.48,
+          "trend": 25.47,
           "autoTags": [
             "thighhighs",
             "long_hair",
@@ -172019,7 +172079,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1793784596,
           "boothSearch": "https://booth.pm/en/items/8015586",
-          "trend": 24.5,
+          "trend": 24.49,
           "autoTags": [
             "twintails",
             "detached_sleeves",
@@ -172274,7 +172334,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791959188,
           "boothSearch": "https://booth.pm/en/items/8853537",
-          "trend": 40.52,
+          "trend": 40.51,
           "autoTags": [
             "animal_ears",
             "breasts",
@@ -172402,7 +172462,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122813,
           "boothSearch": "https://booth.pm/en/items/9219957",
-          "trend": 139.65,
+          "trend": 139.56,
           "autoTags": [
             "long_hair",
             "dress",
@@ -172572,7 +172632,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1793779482,
           "boothSearch": "https://booth.pm/en/items/8089652",
-          "trend": 22.02,
+          "trend": 22.01,
           "autoTags": [
             "breasts",
             "leotard",
@@ -172732,7 +172792,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792638751,
           "boothSearch": "https://booth.pm/en/items/8995820",
-          "trend": 130.48,
+          "trend": 130.44,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -173139,7 +173199,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795066051,
           "boothSearch": "https://booth.pm/en/items/8636719",
-          "trend": 12.03,
+          "trend": 12.02,
           "autoTags": [
             "jeans",
             "denim",
@@ -173450,7 +173510,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1789013572,
           "boothSearch": "https://booth.pm/en/items/8667441",
-          "trend": 66.4,
+          "trend": 66.39,
           "autoTags": [
             "jacket",
             "short_hair",
@@ -174016,7 +174076,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797964255,
           "boothSearch": "https://booth.pm/en/items/9228839",
-          "trend": 78.03,
+          "trend": 77.93,
           "autoTags": [
             "thighhighs",
             "twintails",
@@ -174181,7 +174241,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795068687,
           "boothSearch": "https://booth.pm/en/items/8719228",
-          "trend": 10.59,
+          "trend": 10.58,
           "autoTags": [
             "suit",
             "necktie",
@@ -174679,7 +174739,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791953901,
           "boothSearch": "https://booth.pm/en/items/8765956",
-          "trend": 55.99,
+          "trend": 55.98,
           "autoTags": [
             "hat",
             "baseball_cap",
@@ -174730,7 +174790,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819481,
           "boothSearch": "https://booth.pm/en/items/9281646",
-          "trend": 95.75,
+          "trend": 95.66,
           "autoTags": [
             "breasts",
             "bar_(place)",
@@ -175203,7 +175263,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798036568,
           "boothSearch": "https://booth.pm/en/items/7772055",
-          "trend": 15.93,
+          "trend": 15.92,
           "autoTags": [
             "skirt",
             "pantyhose",
@@ -175253,7 +175313,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464924,
           "boothSearch": "https://booth.pm/en/items/9424077",
-          "trend": 21.01,
+          "trend": 20.97,
           "autoTags": [
             "animal_ears",
             "long_hair",
@@ -175408,7 +175468,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796992441,
           "boothSearch": "https://booth.pm/en/items/9280373",
-          "trend": 112.78,
+          "trend": 112.67,
           "autoTags": [
             "hat",
             "thighhighs",
@@ -175713,7 +175773,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795443546,
           "boothSearch": "https://booth.pm/en/items/8866539",
-          "trend": 42.77,
+          "trend": 42.76,
           "autoTags": [
             "breasts",
             "swimsuit",
@@ -175759,7 +175819,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963989,
           "boothSearch": "https://booth.pm/en/items/9179309",
-          "trend": 44.04,
+          "trend": 44.02,
           "autoTags": [
             "jacket",
             "shorts",
@@ -175804,7 +175864,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791819304,
           "boothSearch": "https://booth.pm/en/items/8924528",
-          "trend": 41.66,
+          "trend": 41.65,
           "autoTags": [
             "gloves",
             "horns",
@@ -176088,7 +176148,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794908397,
           "boothSearch": "https://booth.pm/en/items/9018123",
-          "trend": 39.58,
+          "trend": 39.57,
           "autoTags": [
             "horns",
             "hat",
@@ -176152,7 +176212,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464588,
           "boothSearch": "https://booth.pm/en/items/9500046",
-          "trend": 511.46,
+          "trend": 509.82,
           "autoTags": [
             "stuffed_toy",
             "skirt",
@@ -176193,7 +176253,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907731,
           "boothSearch": "https://booth.pm/en/items/8926624",
-          "trend": 20.36,
+          "trend": 20.35,
           "autoTags": [
             "breasts",
             "wings",
@@ -176967,7 +177027,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795626673,
           "boothSearch": "https://booth.pm/en/items/9071545",
-          "trend": 36.73,
+          "trend": 36.72,
           "autoTags": [
             "animal_ears",
             "dress",
@@ -177236,7 +177296,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122023,
           "boothSearch": "https://booth.pm/en/items/9246807",
-          "trend": 21.5,
+          "trend": 21.48,
           "autoTags": [
             "long_hair",
             "boots",
@@ -177336,7 +177396,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796122629,
           "boothSearch": "https://booth.pm/en/items/9239042",
-          "trend": 237.86,
+          "trend": 237.69,
           "autoTags": [
             "skirt",
             "long_hair",
@@ -177418,7 +177478,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796183704,
           "boothSearch": "https://booth.pm/en/items/7668872",
-          "trend": 3.54,
+          "trend": 3.53,
           "autoTags": [
             "breasts",
             "shorts",
@@ -177512,7 +177572,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795616452,
           "boothSearch": "https://booth.pm/en/items/8000340",
-          "trend": 8.28,
+          "trend": 8.27,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -177605,7 +177665,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795444237,
           "boothSearch": "https://booth.pm/en/items/9152976",
-          "trend": 9.08,
+          "trend": 9.07,
           "autoTags": [
             "hat",
             "shoes",
@@ -177650,7 +177710,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795442489,
           "boothSearch": "https://booth.pm/en/items/9178471",
-          "trend": 73.99,
+          "trend": 73.95,
           "autoTags": [
             "breasts",
             "multicolored_hair",
@@ -177847,7 +177907,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1795443091,
           "boothSearch": "https://booth.pm/en/items/9160774",
-          "trend": 24.62,
+          "trend": 24.61,
           "autoTags": [
             "animal_ears",
             "scarf",
@@ -178553,7 +178613,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792639451,
           "boothSearch": "https://booth.pm/en/items/9022875",
-          "trend": 87.98,
+          "trend": 87.95,
           "autoTags": [
             "hat",
             "witch_hat",
@@ -178657,7 +178717,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791969992,
           "boothSearch": "https://booth.pm/en/items/8821967",
-          "trend": 38.92,
+          "trend": 38.91,
           "autoTags": [
             "thighhighs",
             "wings",
@@ -178977,7 +179037,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464759,
           "boothSearch": "https://booth.pm/en/items/9424185",
-          "trend": 44.64,
+          "trend": 44.56,
           "autoTags": [
             "underwear",
             "breasts",
@@ -179045,7 +179105,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464745,
           "boothSearch": "https://booth.pm/en/items/9445614",
-          "trend": 54.06,
+          "trend": 53.95,
           "autoTags": [
             "snow",
             "animal_ears",
@@ -179120,7 +179180,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1796819126,
           "boothSearch": "https://booth.pm/en/items/9248278",
-          "trend": 66.92,
+          "trend": 66.86,
           "autoTags": [
             "sweater",
             "jewelry",
@@ -179381,7 +179441,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798036858,
           "boothSearch": "https://booth.pm/en/items/9068886",
-          "trend": 6.32,
+          "trend": 6.31,
           "autoTags": [
             "hat",
             "dress",
@@ -179609,7 +179669,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792639246,
           "boothSearch": "https://booth.pm/en/items/8991052",
-          "trend": 38.04,
+          "trend": 38.03,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -179661,7 +179721,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1798464615,
           "boothSearch": "https://booth.pm/en/items/9465102",
-          "trend": 192.88,
+          "trend": 192.4,
           "autoTags": [
             "breasts",
             "clothing_cutout",
@@ -179932,7 +179992,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791822660,
           "boothSearch": "https://booth.pm/en/items/8814185",
-          "trend": 65.03,
+          "trend": 65.01,
           "autoTags": [
             "dress",
             "long_hair",
@@ -180042,7 +180102,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1791818113,
           "boothSearch": "https://booth.pm/en/items/8903735",
-          "trend": 46.8,
+          "trend": 46.78,
           "autoTags": [
             "hat",
             "long_hair",
@@ -180416,7 +180476,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797963420,
           "boothSearch": "https://booth.pm/en/items/9346454",
-          "trend": 22.8,
+          "trend": 22.78,
           "autoTags": [
             "ribbon",
             "long_hair",
@@ -180817,7 +180877,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792640085,
           "boothSearch": "https://booth.pm/en/items/8883395",
-          "trend": 34.47,
+          "trend": 34.46,
           "autoTags": [
             "mask_pull",
             "long_hair",
@@ -180949,7 +181009,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794909227,
           "boothSearch": "https://booth.pm/en/items/9054339",
-          "trend": 23.59,
+          "trend": 23.58,
           "autoTags": [
             "breasts",
             "hat",
@@ -181058,7 +181118,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792235071,
           "boothSearch": "https://booth.pm/en/items/8184658",
-          "trend": 32.03,
+          "trend": 32.02,
           "autoTags": [
             "horns",
             "umbrella",
@@ -181337,7 +181397,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907878,
           "boothSearch": "https://booth.pm/en/items/8959088",
-          "trend": 25.54,
+          "trend": 25.53,
           "autoTags": [
             "animal_ears",
             "male_focus",
@@ -181440,7 +181500,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794910025,
           "boothSearch": "https://booth.pm/en/items/9070601",
-          "trend": 21.35,
+          "trend": 21.34,
           "autoTags": [
             "animal_ears",
             "tail",
@@ -181496,7 +181556,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794974937,
           "boothSearch": "https://booth.pm/en/items/8178120",
-          "trend": 18.26,
+          "trend": 18.25,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -181776,7 +181836,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792639377,
           "boothSearch": "https://booth.pm/en/items/9000616",
-          "trend": 31.2,
+          "trend": 31.19,
           "autoTags": [
             "breasts",
             "animal_ears",
@@ -182313,7 +182373,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792071534,
           "boothSearch": "https://booth.pm/en/items/8550623",
-          "trend": 33.09,
+          "trend": 33.08,
           "autoTags": [
             "breasts",
             "long_hair",
@@ -182893,7 +182953,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Shinano/Texture/City Cat Makeup for Shinano.jpg",
           "dateAdded": 1797438952,
           "boothSearch": "https://booth.pm/en/items/9053775",
-          "trend": 12.79,
+          "trend": 12.78,
           "autoTags": [
             "long_hair",
             "animal_ears",
@@ -183248,7 +183308,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Shinano/Texture/Shinano Milk Blush Makeup & Body.jpg",
           "dateAdded": 1796122879,
           "boothSearch": "https://booth.pm/en/items/9221810",
-          "trend": 22.64,
+          "trend": 22.63,
           "autoTags": [
             "portrait",
             "long_hair",
@@ -183286,7 +183346,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Shinano/Texture/Shinano Shadow Entity +Animation.jpg",
           "dateAdded": 1796819505,
           "boothSearch": "https://booth.pm/en/items/8027615",
-          "trend": 1.48,
+          "trend": 1.47,
           "autoTags": [
             "silhouette",
             "ahoge",
@@ -183718,7 +183778,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1797438917,
           "boothSearch": "https://booth.pm/en/items/9353505",
-          "trend": 6.88,
+          "trend": 6.87,
           "autoTags": [
             "hat",
             "santa_hat",
@@ -183880,7 +183940,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1792664338,
           "boothSearch": "https://booth.pm/en/items/8778921",
-          "trend": 27.85,
+          "trend": 27.84,
           "autoTags": [
             "jirai_kei",
             "skirt",
@@ -184635,7 +184695,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Shinra/Texture/28 Shinra Senra Pale Mood Makeup Set.jpg",
           "dateAdded": 1796175915,
           "boothSearch": "https://booth.pm/en/items/8112310",
-          "trend": 2.95,
+          "trend": 2.94,
           "autoTags": [
             "choker",
             "portrait",
@@ -184780,7 +184840,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Shinra/Texture/Demon_Tattoos.jpg",
           "dateAdded": 1723353432,
           "boothSearch": "https://booth.pm/en/items/4917930",
-          "trend": 0.7,
+          "trend": 0.69,
           "autoTags": [
             "underwear",
             "navel",
@@ -186338,7 +186398,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1690903272,
           "boothSearch": "https://booth.pm/en/items/4840738",
-          "trend": 1.69,
+          "trend": 1.68,
           "autoTags": [
             "sitting",
             "underwear",
@@ -187497,7 +187557,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Sio/Texture/Sio Sea Makeup & Eye Texture & Face Animation.jpg",
           "dateAdded": 1795628724,
           "boothSearch": "https://booth.pm/en/items/7755660",
-          "trend": 6.22,
+          "trend": 6.21,
           "autoTags": [
             "collar",
             "twintails",
@@ -189517,7 +189577,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1717379795,
           "boothSearch": "https://booth.pm/en/items/5758789",
-          "trend": 1.77,
+          "trend": 1.76,
           "autoTags": [
             "skirt",
             "breasts",
@@ -189828,7 +189888,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1717975463,
           "boothSearch": "https://booth.pm/en/items/5803574",
-          "trend": 8.16,
+          "trend": 8.15,
           "autoTags": [
             "animal_ears",
             "thighhighs",
@@ -190185,7 +190245,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1712984561,
           "boothSearch": "https://booth.pm/en/items/5537028",
-          "trend": 7.82,
+          "trend": 7.81,
           "autoTags": [
             "tail",
             "skirt",
@@ -192291,7 +192351,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/SiuSiu/Texture/Like a devil make up! SiuSiu.jpg",
           "dateAdded": 1796819510,
           "boothSearch": "https://booth.pm/en/items/8609351",
-          "trend": 7.15,
+          "trend": 7.14,
           "autoTags": [
             "sharp_teeth",
             "teeth",
@@ -192419,7 +192479,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/SiuSiu/Texture/SiuSiu Compatible Color Capsule - 90's Pop Texture.jpg",
           "dateAdded": 1795452774,
           "boothSearch": "https://booth.pm/en/items/8589039",
-          "trend": 8.66,
+          "trend": 8.65,
           "autoTags": [
             "album_cover",
             "fangs",
@@ -192574,7 +192634,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/SiuSiu/Texture/SiuSiu Monotone Make up & Face Blendshape.jpg",
           "dateAdded": 1796176438,
           "boothSearch": "https://booth.pm/en/items/8562956",
-          "trend": 2.68,
+          "trend": 2.67,
           "autoTags": [
             "heart",
             "spoken_heart",
@@ -192653,7 +192713,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/SiuSiu/Texture/VividToxic Makeup & Eye Texture SiuSiu.jpg",
           "dateAdded": 1794969996,
           "boothSearch": "https://booth.pm/en/items/8568479",
-          "trend": 14.03,
+          "trend": 14.02,
           "autoTags": [
             "goggles",
             "goggles_on_head",
@@ -192880,7 +192940,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1791823210,
       "boothSearch": "https://booth.pm/en/items/8426340",
-      "trend": 110.15,
+      "trend": 110.14,
       "autoTags": [
         "earphones",
         "earbuds",
@@ -193296,7 +193356,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Suara/Texture/Suara Mellow Makeup + Body Texture + Material + blendshape.jpg",
           "dateAdded": 1796818999,
           "boothSearch": "https://booth.pm/en/items/9246723",
-          "trend": 12.14,
+          "trend": 12.13,
           "autoTags": [
             "portrait",
             "long_hair",
@@ -193800,7 +193860,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1690903272,
           "boothSearch": "https://booth.pm/en/items/4840738",
-          "trend": 1.69
+          "trend": 1.68
         },
         {
           "name": "shinra punk vanity v1 0",
@@ -193977,7 +194037,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1796810890,
       "boothSearch": "https://booth.pm/en/items/8538208",
-      "trend": 110.31,
+      "trend": 110.24,
       "autoTags": [
         "headphones_around_neck",
         "animal_ears",
@@ -194041,7 +194101,7 @@ const AVATAR_DATA = {
           "sourceFile": "Clothes, Texture/Suzuya/Texture/Suzuya Body Normal Map.jpg",
           "dateAdded": 1796819517,
           "boothSearch": "https://booth.pm/en/items/9234048",
-          "trend": 7.96,
+          "trend": 7.95,
           "autoTags": [
             "male_focus",
             "dog_tags",
@@ -194074,7 +194134,7 @@ const AVATAR_DATA = {
       "gender": "male",
       "dateAdded": 1792235487,
       "boothSearch": "https://booth.pm/en/items/8415837",
-      "trend": 30.68,
+      "trend": 30.67,
       "autoTags": [
         "male_focus",
         "mole",
@@ -196432,7 +196492,7 @@ const AVATAR_DATA = {
       "gender": "male",
       "dateAdded": 1791821248,
       "boothSearch": "https://booth.pm/en/items/8670449",
-      "trend": 70.68,
+      "trend": 70.66,
       "autoTags": [
         "gloves",
         "male_focus",
@@ -197044,7 +197104,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1798207597,
       "boothSearch": "https://booth.pm/en/items/9055819",
-      "trend": 50.81,
+      "trend": 50.79,
       "autoTags": [
         "hair_ornament",
         "heart",
@@ -197223,7 +197283,7 @@ const AVATAR_DATA = {
       "gender": "male",
       "dateAdded": 1701053253,
       "boothSearch": "https://booth.pm/en/items/5142722",
-      "trend": 10.3,
+      "trend": 10.29,
       "autoTags": [
         "gloves",
         "male_focus",
@@ -197316,7 +197376,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1791980546,
       "boothSearch": "https://booth.pm/en/items/8596249",
-      "trend": 52.27,
+      "trend": 52.26,
       "autoTags": [
         "animal_ears",
         "braid",
@@ -197372,7 +197432,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1792663898,
       "boothSearch": "https://booth.pm/en/items/8503652",
-      "trend": 43.35,
+      "trend": 43.34,
       "autoTags": [
         "animal_ears",
         "multicolored_hair",
@@ -197761,7 +197821,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1794906398,
       "boothSearch": "https://booth.pm/en/items/8906276",
-      "trend": 71.45,
+      "trend": 71.42,
       "autoTags": [
         "animal_ears",
         "cat_ears",
@@ -197833,7 +197893,7 @@ const AVATAR_DATA = {
       "gender": "male",
       "dateAdded": 1796121642,
       "boothSearch": "https://booth.pm/en/items/8804121",
-      "trend": 13.2,
+      "trend": 13.19,
       "autoTags": [
         "male_focus",
         "shirt",
@@ -198226,7 +198286,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794973339,
           "boothSearch": "https://booth.pm/en/items/9049849",
-          "trend": 6.04
+          "trend": 6.03
         },
         {
           "name": "Kipfel Edition Uraran First Prize Narikiri Set",
@@ -198356,7 +198416,7 @@ const AVATAR_DATA = {
           ],
           "dateAdded": 1794907260,
           "boothSearch": "https://booth.pm/en/items/9104420",
-          "trend": 37.4
+          "trend": 37.38
         },
         {
           "name": "-Akaneko Shojo- Multi",
@@ -199321,7 +199381,7 @@ const AVATAR_DATA = {
       "gender": "female",
       "dateAdded": 1791821221,
       "boothSearch": "https://booth.pm/en/items/8672657",
-      "trend": 224.45,
+      "trend": 224.4,
       "autoTags": [
         "choker",
         "heart",
@@ -201774,7 +201834,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/14 Avatar Compatible VRC Hair.exe 003 Silky Mew Hair Silky Mew Hair VRC.zip",
       "dateAdded": 1795448161,
       "boothSearch": "https://booth.pm/en/items/7642900",
-      "trend": 10.54,
+      "trend": 10.53,
       "autoTags": [
         "animal_ears",
         "twintails",
@@ -201805,7 +201865,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/14 Avatar P!msy Hair Female-Focused Hairstyle MA Compatible.zip",
       "dateAdded": 1795626390,
       "boothSearch": "https://booth.pm/en/items/9065401",
-      "trend": 17.65,
+      "trend": 17.64,
       "autoTags": [
         "pointy_ears",
         "braid",
@@ -202443,7 +202503,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/22-Person VRC Hair Light Snow Awayuki.zip",
       "dateAdded": 1795447270,
       "boothSearch": "https://booth.pm/en/items/7877305",
-      "trend": 10.56,
+      "trend": 10.55,
       "autoTags": [
         "long_hair",
         "long_sleeves",
@@ -202648,7 +202708,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/2WAY__Twintails1.3.zip",
       "dateAdded": 1763876762,
       "boothSearch": "https://booth.pm/en/items/7622359",
-      "trend": 7.52,
+      "trend": 7.51,
       "autoTags": [
         "twintails",
         "long_hair",
@@ -203477,7 +203537,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/8353601 Twin_Bun_Hair_Ver1.0.0.zip",
       "dateAdded": 1791953475,
       "boothSearch": "https://booth.pm/en/items/8353601",
-      "trend": 54.92,
+      "trend": 54.91,
       "autoTags": [
         "hair_bun",
         "shirt",
@@ -203513,7 +203573,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/8668877 - DenimHair.rar",
       "dateAdded": 1791970555,
       "boothSearch": "https://booth.pm/en/items/8668877",
-      "trend": 65.58,
+      "trend": 65.56,
       "autoTags": [
         "breasts",
         "animal_ears",
@@ -203821,7 +203881,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/[VRC Hair Style] LoFi Hush - Fai Hash - (Supports 11 Avatars).zip",
       "dateAdded": 1795441619,
       "boothSearch": "https://booth.pm/en/items/9180525",
-      "trend": 102.93,
+      "trend": 102.87,
       "autoTags": [
         "headphones",
         "blurry_background",
@@ -203893,7 +203953,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/[VRChair] TwinTail Devil.zip",
       "dateAdded": 1792058832,
       "boothSearch": "https://booth.pm/en/items/8828345",
-      "trend": 21.02,
+      "trend": 21.01,
       "autoTags": [
         "horns",
         "breasts",
@@ -204373,7 +204433,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Airy Pony.zip",
       "dateAdded": 1796819524,
       "boothSearch": "https://booth.pm/en/items/8399680",
-      "trend": 9.02,
+      "trend": 9.01,
       "autoTags": [
         "long_hair",
         "breasts",
@@ -204423,7 +204483,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Airyflow medium hair.zip",
       "dateAdded": 1795072244,
       "boothSearch": "https://booth.pm/en/items/8219884",
-      "trend": 11.82,
+      "trend": 11.81,
       "autoTags": [
         "long_hair",
         "hair_between_eyes",
@@ -204497,7 +204557,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Amairo_Hair.zip",
       "dateAdded": 1791815579,
       "boothSearch": "https://booth.pm/en/items/8957458",
-      "trend": 80.18,
+      "trend": 80.15,
       "autoTags": [
         "short_hair_with_long_locks",
         "breasts",
@@ -204633,7 +204693,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/angel bob 14Avatars.zip",
       "dateAdded": 1796724798,
       "boothSearch": "https://booth.pm/en/items/9228114",
-      "trend": 76.21,
+      "trend": 76.15,
       "autoTags": [
         "wings",
         "halo",
@@ -205365,7 +205425,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/anka_long_wavy_hair.unitypackage",
       "dateAdded": 1691330003,
       "boothSearch": "https://booth.pm/en/items/4509817",
-      "trend": 2.46,
+      "trend": 2.45,
       "autoTags": [
         "long_hair",
         "closed_eyes",
@@ -205739,7 +205799,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/AntiqueBraid.ver1.0.zip",
       "dateAdded": 1791975366,
       "boothSearch": "https://booth.pm/en/items/8714524",
-      "trend": 52.4,
+      "trend": 52.39,
       "autoTags": [
         "flower",
         "hair_flower",
@@ -206007,7 +206067,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Astroid hair full package.zip",
       "dateAdded": 1792058595,
       "boothSearch": "https://booth.pm/en/items/8541272",
-      "trend": 42.29,
+      "trend": 42.28,
       "autoTags": [
         "breasts",
         "gloves",
@@ -206220,7 +206280,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Baby Succubus Two Side Twin Tail Hair.zip",
       "dateAdded": 1797963583,
       "boothSearch": "https://booth.pm/en/items/9422198",
-      "trend": 245.6,
+      "trend": 245.16,
       "autoTags": [
         "breasts",
         "long_hair",
@@ -206251,7 +206311,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Baihu Side Bun Hair.zip",
       "dateAdded": 1796819535,
       "boothSearch": "https://booth.pm/en/items/9181091",
-      "trend": 91.02,
+      "trend": 90.97,
       "autoTags": [
         "animal_ears",
         "breasts",
@@ -206498,7 +206558,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Bind Hair.zip",
       "dateAdded": 1794972275,
       "boothSearch": "https://booth.pm/en/items/8111326",
-      "trend": 20.23,
+      "trend": 20.22,
       "autoTags": [
         "pants",
         "jacket",
@@ -206518,7 +206578,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Black Friday 12 2 (30 ) 25 Avatar Compatible Meilin Hair.zip",
       "dateAdded": 1796120986,
       "boothSearch": "https://booth.pm/en/items/9187682",
-      "trend": 73.82,
+      "trend": 73.77,
       "autoTags": [
         "v",
         "hair_bun",
@@ -206587,7 +206647,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Blooming Lilac Hair for 19 Avatars.zip",
       "dateAdded": 1795456778,
       "boothSearch": "https://booth.pm/en/items/8571268",
-      "trend": 8.25,
+      "trend": 8.24,
       "autoTags": [
         "hair_ornament",
         "hair_flower",
@@ -206650,7 +206710,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/blurring Kasane Wolf Bob1.zip",
       "dateAdded": 1792235584,
       "boothSearch": "https://booth.pm/en/items/8808155",
-      "trend": 12.28,
+      "trend": 12.27,
       "autoTags": [
         "glasses",
         "jewelry",
@@ -206678,7 +206738,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/blurring__Fallen_Tensi_Hair.zip",
       "dateAdded": 1783697252,
       "boothSearch": "https://booth.pm/en/items/8071285",
-      "trend": 9.96,
+      "trend": 9.95,
       "autoTags": [
         "dress",
         "breasts",
@@ -206861,7 +206921,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Bold Chunky Twin Braids Hair.zip",
       "dateAdded": 1795445005,
       "boothSearch": "https://booth.pm/en/items/7930714",
-      "trend": 10.81,
+      "trend": 10.8,
       "autoTags": [
         "multicolored_hair",
         "braid",
@@ -207128,7 +207188,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Bunny Knot Twin.zip",
       "dateAdded": 1793778264,
       "boothSearch": "https://booth.pm/en/items/8130170",
-      "trend": 21.79,
+      "trend": 21.78,
       "autoTags": [
         "animal_ears",
         "twintails",
@@ -207163,7 +207223,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/BunnyAngel Hair V1.0.zip",
       "dateAdded": 1792055753,
       "boothSearch": "https://booth.pm/en/items/8524503",
-      "trend": 47.6,
+      "trend": 47.59,
       "autoTags": [
         "breasts",
         "animal_ears",
@@ -207681,7 +207741,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Chloris.zip",
       "dateAdded": 1792071829,
       "boothSearch": "https://booth.pm/en/items/8103671",
-      "trend": 36.88,
+      "trend": 36.87,
       "autoTags": [
         "gloves",
         "long_hair",
@@ -207705,7 +207765,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Chouquette.zip",
       "dateAdded": 1794972431,
       "boothSearch": "https://booth.pm/en/items/8810123",
-      "trend": 20.75,
+      "trend": 20.74,
       "autoTags": [
         "double_bun",
         "necktie",
@@ -207946,7 +208006,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Comfy_Pony_Tail_ver.1.2.zip",
       "dateAdded": 1791821489,
       "boothSearch": "https://booth.pm/en/items/8896300",
-      "trend": 46.47,
+      "trend": 46.46,
       "autoTags": [
         "animal_ears",
         "cat_ears",
@@ -208003,7 +208063,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Coquette Two Side Twin Tail Hair.zip",
       "dateAdded": 1795064657,
       "boothSearch": "https://booth.pm/en/items/8290301",
-      "trend": 22.67,
+      "trend": 22.66,
       "autoTags": [
         "breasts",
         "animal_ears",
@@ -208155,7 +208215,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Cozy Muffler Long Hair.zip",
       "dateAdded": 1794972823,
       "boothSearch": "https://booth.pm/en/items/7698354",
-      "trend": 17.1,
+      "trend": 17.18,
       "autoTags": [
         "scarf",
         "long_hair",
@@ -208193,7 +208253,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Criada_Two_Side_Twin_Tail_Hair.zip",
       "dateAdded": 1717974736,
       "boothSearch": "https://booth.pm/en/items/5785595",
-      "trend": 7.06,
+      "trend": 7.07,
       "autoTags": [
         "apron",
         "dress",
@@ -208232,7 +208292,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Curio Pico Dango 3D Hair Model.zip",
       "dateAdded": 1796121903,
       "boothSearch": "https://booth.pm/en/items/9203997",
-      "trend": 47.91,
+      "trend": 47.88,
       "autoTags": [
         "hair_ornament",
         "double_bun",
@@ -208336,7 +208396,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Curtain Flow Hair.zip",
       "dateAdded": 1794972592,
       "boothSearch": "https://booth.pm/en/items/8865480",
-      "trend": 23.8,
+      "trend": 23.79,
       "autoTags": [
         "jewelry",
         "barcode",
@@ -208472,7 +208532,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Dahlia_Hair.zip",
       "dateAdded": 1738461432,
       "boothSearch": "https://booth.pm/en/items/6462863",
-      "trend": 30.02,
+      "trend": 30.01,
       "autoTags": [
         "animal_ears",
         "long_hair",
@@ -208583,7 +208643,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Daisy_Loop_Braid_bun_Hair.zip",
       "dateAdded": 1763203292,
       "boothSearch": "https://booth.pm/en/items/7635252",
-      "trend": 26.71,
+      "trend": 26.7,
       "autoTags": [
         "animal_ears",
         "necktie",
@@ -208692,7 +208752,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/DANAHair_Mitsuha_1.0.zip",
       "dateAdded": 1791822676,
       "boothSearch": "https://booth.pm/en/items/8959634",
-      "trend": 28.53,
+      "trend": 28.52,
       "autoTags": [
         "breasts",
         "gloves",
@@ -208812,7 +208872,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Day Layered Cut Hair.zip",
       "dateAdded": 1761974109,
       "boothSearch": "https://booth.pm/en/items/7254250",
-      "trend": 31.92,
+      "trend": 31.91,
       "autoTags": [
         "gloves",
         "choker",
@@ -209105,7 +209165,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Donguri to Denrei Hair.zip",
       "dateAdded": 1797963835,
       "boothSearch": "https://booth.pm/en/items/9064355",
-      "trend": 15.02,
+      "trend": 15.01,
       "autoTags": [
         "long_hair",
         "shirt",
@@ -209201,7 +209261,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Drowsy Short & Long Hair with Accessory.zip",
       "dateAdded": 1795450462,
       "boothSearch": "https://booth.pm/en/items/8102921",
-      "trend": 9.67,
+      "trend": 9.66,
       "autoTags": [
         "dress",
         "long_hair",
@@ -209281,7 +209341,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Eclipse Twintail Avatar Set 15.rar",
       "dateAdded": 1795626025,
       "boothSearch": "https://booth.pm/en/items/8526490",
-      "trend": 5.86,
+      "trend": 5.85,
       "autoTags": [
         "twintails",
         "long_hair",
@@ -209365,7 +209425,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Elara_Braid_Hair_TurningPoint_06.V1.04.zip",
       "dateAdded": 1780477473,
       "boothSearch": "https://booth.pm/en/items/8146766",
-      "trend": 22.02,
+      "trend": 22.01,
       "autoTags": [
         "long_hair",
         "braid",
@@ -209396,7 +209456,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/ElegantBobHair Ver.1.0.zip",
       "dateAdded": 1791976171,
       "boothSearch": "https://booth.pm/en/items/8781923",
-      "trend": 29.16,
+      "trend": 29.15,
       "autoTags": [
         "bow",
         "drill_hair",
@@ -209632,7 +209692,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Feather Shaggy Hair.zip",
       "dateAdded": 1794906495,
       "boothSearch": "https://booth.pm/en/items/8778074",
-      "trend": 31.55,
+      "trend": 31.98,
       "autoTags": [
         "breasts",
         "short_hair",
@@ -209659,7 +209719,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Feathlap Hair FULL.zip",
       "dateAdded": 1792234898,
       "boothSearch": "https://booth.pm/en/items/8171770",
-      "trend": 34.01,
+      "trend": 34.25,
       "autoTags": [
         "male_focus",
         "glasses",
@@ -209843,7 +209903,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Flowing_Lily.zip",
       "dateAdded": 1756181217,
       "boothSearch": "https://booth.pm/en/items/7265146",
-      "trend": 23.85,
+      "trend": 23.84,
       "autoTags": [
         "long_hair",
         "dress",
@@ -210093,7 +210153,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Frill Short Hair.zip",
       "dateAdded": 1798464607,
       "boothSearch": "https://booth.pm/en/items/9479706",
-      "trend": 281.05,
+      "trend": 280.26,
       "autoTags": [
         "animal_ears",
         "short_hair",
@@ -210142,7 +210202,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/FULLPACK - Asmodeus Hair.zip",
       "dateAdded": 1791970234,
       "boothSearch": "https://booth.pm/en/items/8418992",
-      "trend": 76.19,
+      "trend": 76.18,
       "autoTags": [
         "horns",
         "gloves",
@@ -210258,7 +210318,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Fuwatoro long long long hair V1.0.0.zip",
       "dateAdded": 1792668213,
       "boothSearch": "https://booth.pm/en/items/7729922",
-      "trend": 27.71,
+      "trend": 27.7,
       "autoTags": [
         "animal_ears",
         "long_hair",
@@ -210285,7 +210345,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Fuzz Wolf Bob.zip",
       "dateAdded": 1797438327,
       "boothSearch": "https://booth.pm/en/items/9351193",
-      "trend": 75.95,
+      "trend": 75.86,
       "autoTags": [
         "jacket",
         "bandaid_on_face",
@@ -210482,7 +210542,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Ghost Hair DEVIL.zip",
       "dateAdded": 1792639394,
       "boothSearch": "https://booth.pm/en/items/8991767",
-      "trend": 31.14,
+      "trend": 31.13,
       "autoTags": [
         "breasts",
         "dress",
@@ -210558,7 +210618,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Glaze Twin Neko.zip",
       "dateAdded": 1794906865,
       "boothSearch": "https://booth.pm/en/items/9111828",
-      "trend": 33.8,
+      "trend": 33.78,
       "autoTags": [
         "long_hair",
         "hat",
@@ -210835,7 +210895,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/H28 Goodnight Long Hair.zip",
       "dateAdded": 1797438730,
       "boothSearch": "https://booth.pm/en/items/8934515",
-      "trend": 35.91,
+      "trend": 35.9,
       "autoTags": [
         "long_hair",
         "shirt",
@@ -210853,7 +210913,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/H29 First Love Twintail.zip",
       "dateAdded": 1796992493,
       "boothSearch": "https://booth.pm/en/items/9246905",
-      "trend": 57.8,
+      "trend": 57.76,
       "autoTags": [
         "twintails",
         "jacket",
@@ -210895,7 +210955,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/HAIR 004.zip",
       "dateAdded": 1794972138,
       "boothSearch": "https://booth.pm/en/items/8998317",
-      "trend": 12.14,
+      "trend": 12.13,
       "autoTags": [
         "male_focus",
         "piercing",
@@ -210988,7 +211048,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/HAIR 21.zip",
       "dateAdded": 1796819525,
       "boothSearch": "https://booth.pm/en/items/9143341",
-      "trend": 26.14,
+      "trend": 26.13,
       "autoTags": [
         "hair_bun",
         "fingernails",
@@ -211196,7 +211256,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Half angel.zip",
       "dateAdded": 1796819527,
       "boothSearch": "https://booth.pm/en/items/9171985",
-      "trend": 196.53,
+      "trend": 196.35,
       "autoTags": [
         "hair_over_one_eye",
         "halo",
@@ -211274,7 +211334,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Half_Twin_Bob.zip",
       "dateAdded": 1791819038,
       "boothSearch": "https://booth.pm/en/items/8965459",
-      "trend": 75.0,
+      "trend": 74.98,
       "autoTags": [
         "necktie",
         "hair_ornament",
@@ -211419,7 +211479,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Halo Ring Hair.zip",
       "dateAdded": 1792034821,
       "boothSearch": "https://booth.pm/en/items/8457461",
-      "trend": 56.7,
+      "trend": 56.69,
       "autoTags": [
         "animal_ears",
         "long_hair",
@@ -211762,7 +211822,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Hanekko Neko Long Hair.zip",
       "dateAdded": 1795063547,
       "boothSearch": "https://booth.pm/en/items/8216169",
-      "trend": 13.56,
+      "trend": 13.55,
       "autoTags": [
         "animal_ears",
         "ahoge",
@@ -211790,7 +211850,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Haniel_Long.zip",
       "dateAdded": 1791959272,
       "boothSearch": "https://booth.pm/en/items/8866129",
-      "trend": 39.31,
+      "trend": 39.3,
       "autoTags": [
         "necktie",
         "long_hair",
@@ -211901,7 +211961,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/HAZE.zip",
       "dateAdded": 1792234726,
       "boothSearch": "https://booth.pm/en/items/8619104",
-      "trend": 29.87,
+      "trend": 29.86,
       "autoTags": [
         "jewelry",
         "earrings",
@@ -211927,7 +211987,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Hazy Bloom Hair for 12 Avatars.zip",
       "dateAdded": 1795448944,
       "boothSearch": "https://booth.pm/en/items/8209182",
-      "trend": 10.16,
+      "trend": 10.15,
       "autoTags": [
         "long_hair",
         "side_ponytail",
@@ -211951,7 +212011,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Heart Kyun Kyun Hair.zip",
       "dateAdded": 1795071283,
       "boothSearch": "https://booth.pm/en/items/8305942",
-      "trend": 11.64,
+      "trend": 11.63,
       "autoTags": [
         "braid",
         "strawberry",
@@ -212037,7 +212097,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Himegoto Neko Hair.zip",
       "dateAdded": 1798464627,
       "boothSearch": "https://booth.pm/en/items/9420200",
-      "trend": 160.41,
+      "trend": 160.15,
       "autoTags": [
         "long_hair",
         "glasses",
@@ -212063,7 +212123,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Honey Curling.zip",
       "dateAdded": 1793776747,
       "boothSearch": "https://booth.pm/en/items/8715159",
-      "trend": 15.39,
+      "trend": 15.38,
       "autoTags": [
         "bow",
         "glasses",
@@ -212382,7 +212442,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Jellyloop Hair.zip",
       "dateAdded": 1792206856,
       "boothSearch": "https://booth.pm/en/items/8430228",
-      "trend": 32.61,
+      "trend": 32.6,
       "autoTags": [
         "breasts",
         "jewelry",
@@ -212539,7 +212599,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Kagari.zip",
       "dateAdded": 1797438266,
       "boothSearch": "https://booth.pm/en/items/9211542",
-      "trend": 87.0,
+      "trend": 86.92,
       "autoTags": [
         "hair_ornament",
         "japanese_clothes",
@@ -212939,7 +212999,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/KitanoUruhu 13avatar.zip",
       "dateAdded": 1795444266,
       "boothSearch": "https://booth.pm/en/items/8940962",
-      "trend": 23.95,
+      "trend": 23.94,
       "autoTags": [
         "hair_ornament",
         "star_(symbol)",
@@ -212964,7 +213024,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Kitsune_Miko.zip",
       "dateAdded": 1791953349,
       "boothSearch": "https://booth.pm/en/items/8708436",
-      "trend": 68.7,
+      "trend": 68.69,
       "autoTags": [
         "animal_ears",
         "hair_ornament",
@@ -213088,7 +213148,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Komaru-Hair.zip",
       "dateAdded": 1791964308,
       "boothSearch": "https://booth.pm/en/items/8765588",
-      "trend": 51.84,
+      "trend": 51.83,
       "autoTags": [
         "animal_ears",
         "glasses",
@@ -213254,7 +213314,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/LadyModeHair.zip",
       "dateAdded": 1797438371,
       "boothSearch": "https://booth.pm/en/items/8579409",
-      "trend": 60.51,
+      "trend": 60.45,
       "autoTags": [
         "long_hair",
         "sweater",
@@ -213301,7 +213361,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lambelle Hair.zip",
       "dateAdded": 1798464689,
       "boothSearch": "https://booth.pm/en/items/9476013",
-      "trend": 144.88,
+      "trend": 144.52,
       "autoTags": [
         "horns",
         "animal_ears",
@@ -213387,7 +213447,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lantern Berry Hair.zip",
       "dateAdded": 1795064555,
       "boothSearch": "https://booth.pm/en/items/9145590",
-      "trend": 95.81,
+      "trend": 95.76,
       "autoTags": [
         "long_hair",
         "hair_between_eyes",
@@ -213465,7 +213525,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lapwing Helvetica Low Pnytail.zip",
       "dateAdded": 1796819529,
       "boothSearch": "https://booth.pm/en/items/8695757",
-      "trend": 5.31,
+      "trend": 5.3,
       "autoTags": [
         "mole_under_mouth",
         "long_hair",
@@ -213608,7 +213668,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Layered_hush_cut_Hair.zip",
       "dateAdded": 1701054037,
       "boothSearch": "https://booth.pm/en/items/5213334",
-      "trend": 19.63,
+      "trend": 19.62,
       "autoTags": [
         "long_hair",
         "jacket",
@@ -213843,7 +213903,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Leve Hair.zip",
       "dateAdded": 1794906817,
       "boothSearch": "https://booth.pm/en/items/9106401",
-      "trend": 35.91,
+      "trend": 35.89,
       "autoTags": [
         "animal_ears",
         "short_hair",
@@ -213895,7 +213955,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Li-ne Side Ribbon Long hair.zip",
       "dateAdded": 1792030550,
       "boothSearch": "https://booth.pm/en/items/8641861",
-      "trend": 50.11,
+      "trend": 50.1,
       "autoTags": [
         "breasts",
         "animal_ears",
@@ -213964,7 +214024,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Li-ne_Bun_SideTail_Hair_v1.0.1.zip",
       "dateAdded": 1761967123,
       "boothSearch": "https://booth.pm/en/items/7326466",
-      "trend": 25.86,
+      "trend": 25.85,
       "autoTags": [
         "hair_over_one_eye",
         "hair_bun",
@@ -214004,7 +214064,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/li-ne_long_straight_hair_v1_0_1.zip",
       "dateAdded": 1686833860,
       "boothSearch": "https://booth.pm/en/items/4844630",
-      "trend": 12.01,
+      "trend": 12.02,
       "autoTags": [
         "long_hair",
         "ahoge",
@@ -214042,7 +214102,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Li-ne_Lovely_twin_hair_v1.0.9.zip",
       "dateAdded": 1698625725,
       "boothSearch": "https://booth.pm/en/items/5208259",
-      "trend": 17.92,
+      "trend": 17.93,
       "autoTags": [
         "hair_bow",
         "long_hair",
@@ -214083,7 +214143,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Li-ne_Neko_Long_Hair_v1.0.5.zip",
       "dateAdded": 1738465316,
       "boothSearch": "https://booth.pm/en/items/6306172",
-      "trend": 16.47,
+      "trend": 16.49,
       "autoTags": [
         "animal_ears",
         "long_hair",
@@ -214374,7 +214434,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lilia Half Up.zip",
       "dateAdded": 1798464616,
       "boothSearch": "https://booth.pm/en/items/9424236",
-      "trend": 178.37,
+      "trend": 178.05,
       "autoTags": [
         "heterochromia",
         "long_hair",
@@ -214496,7 +214556,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Limited-Time Free Kipfel NekoBob Hair.zip",
       "dateAdded": 1795443203,
       "boothSearch": "https://booth.pm/en/items/9174921",
-      "trend": 21.16,
+      "trend": 21.15,
       "autoTags": [
         "animal_ears",
         "cat_ears",
@@ -214618,7 +214678,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Little Devil.zip",
       "dateAdded": 1792070053,
       "boothSearch": "https://booth.pm/en/items/8133635",
-      "trend": 42.02,
+      "trend": 42.01,
       "autoTags": [
         "heart_hands",
         "breasts",
@@ -214767,7 +214827,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Long Pure Twintail.zip",
       "dateAdded": 1792071194,
       "boothSearch": "https://booth.pm/en/items/8713852",
-      "trend": 29.79,
+      "trend": 29.78,
       "autoTags": [
         "breasts",
         "thighhighs",
@@ -214907,7 +214967,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Loose Pop Long Twin for Fyuett.zip",
       "dateAdded": 1796819542,
       "boothSearch": "https://booth.pm/en/items/8838659",
-      "trend": 18.4,
+      "trend": 18.39,
       "autoTags": [
         "long_hair",
         "hair_ornament",
@@ -214931,7 +214991,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Loose Twisted Curvy Hair.zip",
       "dateAdded": 1795633022,
       "boothSearch": "https://booth.pm/en/items/8093863",
-      "trend": 4.53,
+      "trend": 4.52,
       "autoTags": [
         "long_hair",
         "sweater",
@@ -214992,7 +215052,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Loropetie v1.0.zip",
       "dateAdded": 1792233105,
       "boothSearch": "https://booth.pm/en/items/8451081",
-      "trend": 32.46,
+      "trend": 32.45,
       "autoTags": [
         "breasts",
         "swimsuit",
@@ -215210,7 +215270,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Low Twintail Hair.zip",
       "dateAdded": 1798464597,
       "boothSearch": "https://booth.pm/en/items/9472177",
-      "trend": 397.38,
+      "trend": 396.4,
       "autoTags": [
         "breasts",
         "animal_ears",
@@ -215341,7 +215401,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lucelia Pony v1.0.zip",
       "dateAdded": 1791980900,
       "boothSearch": "https://booth.pm/en/items/8781430",
-      "trend": 41.57,
+      "trend": 41.56,
       "autoTags": [
         "animal_ears",
         "long_hair",
@@ -215370,7 +215430,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lucid Hair.zip",
       "dateAdded": 1792035213,
       "boothSearch": "https://booth.pm/en/items/8617700",
-      "trend": 46.25,
+      "trend": 46.24,
       "autoTags": [
         "flower",
         "hair_ornament",
@@ -215592,7 +215652,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lunelle Hair 01 Long Straight Hair.zip",
       "dateAdded": 1795657211,
       "boothSearch": "https://booth.pm/en/items/8458752",
-      "trend": 10.92,
+      "trend": 10.91,
       "autoTags": [
         "jewelry",
         "long_hair",
@@ -215615,7 +215675,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lunelle Hair 02 Soft Wave Hair.zip",
       "dateAdded": 1795657494,
       "boothSearch": "https://booth.pm/en/items/8615050",
-      "trend": 11.56,
+      "trend": 11.64,
       "autoTags": [
         "necktie",
         "long_hair",
@@ -215636,7 +215696,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lunelle Hair 03 Dandy Cut.zip",
       "dateAdded": 1795628751,
       "boothSearch": "https://booth.pm/en/items/8861330",
-      "trend": 4.51,
+      "trend": 4.55,
       "autoTags": [
         "male_focus",
         "glasses",
@@ -215660,7 +215720,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lunelle Hair 04 Low Bun.zip",
       "dateAdded": 1794972146,
       "boothSearch": "https://booth.pm/en/items/9028890",
-      "trend": 17.13,
+      "trend": 17.12,
       "autoTags": [
         "sleeves_past_wrists",
         "hair_bun",
@@ -215676,7 +215736,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Lunvex Short Wolf Hair for 6 Avatars.zip",
       "dateAdded": 1795623836,
       "boothSearch": "https://booth.pm/en/items/7726545",
-      "trend": 7.43,
+      "trend": 7.42,
       "autoTags": [
         "jewelry",
         "ring",
@@ -215743,7 +215803,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/MaesagariAsimeBob_Ver1.02.zip",
       "dateAdded": 1763877945,
       "boothSearch": "https://booth.pm/en/items/7508361",
-      "trend": 26.51,
+      "trend": 26.5,
       "autoTags": [
         "jewelry",
         "ring",
@@ -216122,7 +216182,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Mavelle Hair.zip",
       "dateAdded": 1798464644,
       "boothSearch": "https://booth.pm/en/items/9507792",
-      "trend": 233.4,
+      "trend": 232.57,
       "autoTags": [
         "jewelry",
         "necklace",
@@ -216191,7 +216251,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/MaziOniWolf.zip",
       "dateAdded": 1792059628,
       "boothSearch": "https://booth.pm/en/items/7903171",
-      "trend": 50.66,
+      "trend": 50.65,
       "autoTags": [
         "necktie",
         "horns",
@@ -216235,7 +216295,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/MekakureDatenLong.zip",
       "dateAdded": 1791821229,
       "boothSearch": "https://booth.pm/en/items/8866839",
-      "trend": 59.6,
+      "trend": 59.58,
       "autoTags": [
         "long_hair",
         "long_sleeves",
@@ -216283,7 +216343,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Melia Hair.zip",
       "dateAdded": 1795062919,
       "boothSearch": "https://booth.pm/en/items/8026655",
-      "trend": 13.62,
+      "trend": 13.61,
       "autoTags": [
         "pink-tinted_eyewear",
         "braid",
@@ -216313,7 +216373,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/MellieHair v1.1.zip",
       "dateAdded": 1792639199,
       "boothSearch": "https://booth.pm/en/items/8958373",
-      "trend": 48.73,
+      "trend": 48.72,
       "autoTags": [
         "horns",
         "ribbon",
@@ -216532,7 +216592,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Mendako_Hair.zip",
       "dateAdded": 1791849294,
       "boothSearch": "https://booth.pm/en/items/8943810",
-      "trend": 64.33,
+      "trend": 64.31,
       "autoTags": [
         "jacket",
         "choker",
@@ -216562,7 +216622,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Mermaid Bloom Haircut Multi-Avatar Version.zip",
       "dateAdded": 1795447721,
       "boothSearch": "https://booth.pm/en/items/8546932",
-      "trend": 9.13,
+      "trend": 9.12,
       "autoTags": [
         "long_hair",
         "breasts",
@@ -216580,7 +216640,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Mero Half Up Hair.zip",
       "dateAdded": 1795064573,
       "boothSearch": "https://booth.pm/en/items/8588674",
-      "trend": 22.93,
+      "trend": 22.92,
       "autoTags": [
         "male_focus",
         "turtleneck",
@@ -216683,7 +216743,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Messy Side Pony.zip",
       "dateAdded": 1791955805,
       "boothSearch": "https://booth.pm/en/items/8720832",
-      "trend": 61.15,
+      "trend": 61.14,
       "autoTags": [
         "breasts",
         "swimsuit",
@@ -216808,7 +216868,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Midwinter Maiden.zip",
       "dateAdded": 1797964387,
       "boothSearch": "https://booth.pm/en/items/9434436",
-      "trend": 201.82,
+      "trend": 201.4,
       "autoTags": [
         "long_hair",
         "horns",
@@ -216858,7 +216918,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Milk Short Hair.zip",
       "dateAdded": 1794906569,
       "boothSearch": "https://booth.pm/en/items/8992405",
-      "trend": 77.64,
+      "trend": 77.61,
       "autoTags": [
         "cow_ears",
         "animal_ears",
@@ -216915,7 +216975,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Mimidashi_Semi-Long_Hair.zip",
       "dateAdded": 1791849291,
       "boothSearch": "https://booth.pm/en/items/8880025",
-      "trend": 33.02,
+      "trend": 33.01,
       "autoTags": [
         "ahoge",
         "braid",
@@ -216958,7 +217018,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/MimiTwin.zip",
       "dateAdded": 1794906510,
       "boothSearch": "https://booth.pm/en/items/8911862",
-      "trend": 18.12,
+      "trend": 18.11,
       "autoTags": [
         "twintails",
         "dress",
@@ -217009,7 +217069,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/minimal_wolf_hair_v1.02.zip",
       "dateAdded": 1756187526,
       "boothSearch": "https://booth.pm/en/items/6949025",
-      "trend": 30.75,
+      "trend": 30.85,
       "autoTags": [
         "glasses",
         "bow",
@@ -217057,7 +217117,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Mio_Bob.zip",
       "dateAdded": 1791818474,
       "boothSearch": "https://booth.pm/en/items/8953754",
-      "trend": 64.86,
+      "trend": 64.84,
       "autoTags": [
         "hairband",
         "ahoge",
@@ -217080,7 +217140,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/MirageWolfHair_v1.1.0.zip",
       "dateAdded": 1791819489,
       "boothSearch": "https://booth.pm/en/items/8889087",
-      "trend": 65.61,
+      "trend": 65.59,
       "autoTags": [
         "pointy_ears",
         "choker",
@@ -217110,7 +217170,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Misty Puff Bob.zip",
       "dateAdded": 1794972748,
       "boothSearch": "https://booth.pm/en/items/8556767",
-      "trend": 16.8,
+      "trend": 16.92,
       "autoTags": [
         "bow",
         "shirt",
@@ -217167,7 +217227,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/mitsuami shy.zip",
       "dateAdded": 1795064596,
       "boothSearch": "https://booth.pm/en/items/8646558",
-      "trend": 21.34,
+      "trend": 21.88,
       "autoTags": [
         "braid",
         "twin_braids",
@@ -217308,7 +217368,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Moodful Half-Up Hair.zip",
       "dateAdded": 1796122583,
       "boothSearch": "https://booth.pm/en/items/9133654",
-      "trend": 138.93,
+      "trend": 138.85,
       "autoTags": [
         "necktie",
         "shirt",
@@ -217379,7 +217439,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Moonlit_Charm_Hair.zip",
       "dateAdded": 1791815092,
       "boothSearch": "https://booth.pm/en/items/8956997",
-      "trend": 92.98,
+      "trend": 92.95,
       "autoTags": [
         "breasts",
         "pantyhose",
@@ -217508,7 +217568,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Muffin_Hair.ver1.0.zip",
       "dateAdded": 1731913386,
       "boothSearch": "https://booth.pm/en/items/6193199",
-      "trend": 11.31,
+      "trend": 11.3,
       "autoTags": [
         "hat",
         "twintails",
@@ -217532,7 +217592,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/MugenNoiZ timadebi.zip",
       "dateAdded": 1792061490,
       "boothSearch": "https://booth.pm/en/items/8690446",
-      "trend": 6.58,
+      "trend": 6.57,
       "autoTags": [
         "horns",
         "animal_ears",
@@ -217555,7 +217615,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Multi Look Short Hair ver 1.0.zip",
       "dateAdded": 1792666814,
       "boothSearch": "https://booth.pm/en/items/8374593",
-      "trend": 25.44,
+      "trend": 25.43,
       "autoTags": [
         "necktie",
         "headphones_around_neck",
@@ -217581,7 +217641,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Muse Low Bun.zip",
       "dateAdded": 1794906769,
       "boothSearch": "https://booth.pm/en/items/9036746",
-      "trend": 33.18,
+      "trend": 33.16,
       "autoTags": [
         "hair_ornament",
         "breasts",
@@ -217623,7 +217683,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Muted Bob Hair.zip",
       "dateAdded": 1795064781,
       "boothSearch": "https://booth.pm/en/items/8744244",
-      "trend": 13.31,
+      "trend": 13.3,
       "autoTags": [
         "hat",
         "heart_hands",
@@ -217718,7 +217778,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/MyHalftwin_All.zip",
       "dateAdded": 1791816425,
       "boothSearch": "https://booth.pm/en/items/8848224",
-      "trend": 81.45,
+      "trend": 81.43,
       "autoTags": [
         "long_hair",
         "two_side_up",
@@ -217878,7 +217938,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/N1_Simple_Bob_Hair.zip",
       "dateAdded": 1791816433,
       "boothSearch": "https://booth.pm/en/items/8937812",
-      "trend": 45.53,
+      "trend": 45.52,
       "autoTags": [
         "jewelry",
         "necklace",
@@ -217958,7 +218018,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Natural Feather Hair.zip",
       "dateAdded": 1794906502,
       "boothSearch": "https://booth.pm/en/items/8851755",
-      "trend": 32.39,
+      "trend": 32.38,
       "autoTags": [
         "male_focus",
         "necktie",
@@ -218007,7 +218067,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Natural Mushroom Hair.zip",
       "dateAdded": 1796819116,
       "boothSearch": "https://booth.pm/en/items/8356045",
-      "trend": 22.81,
+      "trend": 22.8,
       "autoTags": [
         "short_hair",
         "turtleneck",
@@ -218097,7 +218157,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/NaturalGazeHair029.zip",
       "dateAdded": 1792639847,
       "boothSearch": "https://booth.pm/en/items/9002322",
-      "trend": 25.97,
+      "trend": 25.96,
       "autoTags": [
         "long_hair",
         "skirt",
@@ -218121,7 +218181,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/NaturalGazeHair030.zip",
       "dateAdded": 1796819111,
       "boothSearch": "https://booth.pm/en/items/9080779",
-      "trend": 8.13,
+      "trend": 8.12,
       "autoTags": [
         "jacket",
         "hairband",
@@ -218144,7 +218204,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/NaturalGazeHair031.zip",
       "dateAdded": 1796819522,
       "boothSearch": "https://booth.pm/en/items/9129098",
-      "trend": 24.11,
+      "trend": 24.1,
       "autoTags": [
         "long_hair",
         "dress",
@@ -218220,7 +218280,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Neko Tied Bob hair v1.0.3.zip",
       "dateAdded": 1792035632,
       "boothSearch": "https://booth.pm/en/items/7977491",
-      "trend": 63.98,
+      "trend": 63.97,
       "autoTags": [
         "breasts",
         "animal_ears",
@@ -218351,7 +218411,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/nemu hair.zip",
       "dateAdded": 1791953484,
       "boothSearch": "https://booth.pm/en/items/8823060",
-      "trend": 48.08,
+      "trend": 48.07,
       "autoTags": [
         "breasts",
         "animal_ears",
@@ -218387,7 +218447,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Nene Long Hair.zip",
       "dateAdded": 1794906900,
       "boothSearch": "https://booth.pm/en/items/9131659",
-      "trend": 65.59,
+      "trend": 65.56,
       "autoTags": [
         "animal_ears",
         "long_hair",
@@ -218487,7 +218547,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Neru_Hair.zip",
       "dateAdded": 1791964695,
       "boothSearch": "https://booth.pm/en/items/8637749",
-      "trend": 71.69,
+      "trend": 71.68,
       "autoTags": [
         "animal_ears",
         "shirt",
@@ -218601,7 +218661,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Noctis Short Wolf.zip",
       "dateAdded": 1795064564,
       "boothSearch": "https://booth.pm/en/items/8525507",
-      "trend": 25.4,
+      "trend": 25.39,
       "autoTags": [
         "headphones",
         "shirt",
@@ -218645,7 +218705,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/NocturnalTwin_v1.0.1.zip",
       "dateAdded": 1763875176,
       "boothSearch": "https://booth.pm/en/items/7585197",
-      "trend": 36.0,
+      "trend": 35.99,
       "autoTags": [
         "long_hair",
         "twintails",
@@ -218698,7 +218758,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Noelle Braided Hair.zip",
       "dateAdded": 1798464881,
       "boothSearch": "https://booth.pm/en/items/9421084",
-      "trend": 21.5,
+      "trend": 21.46,
       "autoTags": [
         "breasts",
         "christmas_ornaments",
@@ -218725,7 +218785,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Noelle Hair.zip",
       "dateAdded": 1798036126,
       "boothSearch": "https://booth.pm/en/items/9319824",
-      "trend": 51.13,
+      "trend": 51.07,
       "autoTags": [
         "dress",
         "breasts",
@@ -218754,7 +218814,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Noir Devil Hair.zip",
       "dateAdded": 1794906883,
       "boothSearch": "https://booth.pm/en/items/9121885",
-      "trend": 34.66,
+      "trend": 34.64,
       "autoTags": [
         "horns",
         "detached_sleeves",
@@ -218847,7 +218907,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Noxie Hair v1.0.zip",
       "dateAdded": 1791981218,
       "boothSearch": "https://booth.pm/en/items/8761680",
-      "trend": 38.85,
+      "trend": 38.84,
       "autoTags": [
         "horns",
         "ahoge",
@@ -218938,7 +218998,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/NUA 07 Koinu Hinata Fullset 1.0.0.zip",
       "dateAdded": 1792639855,
       "boothSearch": "https://booth.pm/en/items/8993166",
-      "trend": 25.27,
+      "trend": 25.26,
       "autoTags": [
         "long_hair",
         "animal_ears",
@@ -219189,7 +219249,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/On Sale MaouMao Hair.zip",
       "dateAdded": 1795442719,
       "boothSearch": "https://booth.pm/en/items/9182237",
-      "trend": 68.35,
+      "trend": 68.31,
       "autoTags": [
         "breasts",
         "horns",
@@ -219255,7 +219315,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Oni Hair.zip",
       "dateAdded": 1794906875,
       "boothSearch": "https://booth.pm/en/items/9114409",
-      "trend": 10.52,
+      "trend": 10.51,
       "autoTags": [
         "spider_lily",
         "flower",
@@ -219274,7 +219334,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Onyx Hair.zip",
       "dateAdded": 1794906762,
       "boothSearch": "https://booth.pm/en/items/9029260",
-      "trend": 47.89,
+      "trend": 47.87,
       "autoTags": [
         "breasts",
         "animal_ears",
@@ -219363,7 +219423,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Origami Fox Hair.rar",
       "dateAdded": 1796819113,
       "boothSearch": "https://booth.pm/en/items/8378709",
-      "trend": 11.75,
+      "trend": 11.74,
       "autoTags": [
         "animal_ears",
         "necktie",
@@ -219535,7 +219595,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Papillon Twin VRChat Avatar Suit V21.zip",
       "dateAdded": 1796121036,
       "boothSearch": "https://booth.pm/en/items/9227225",
-      "trend": 80.79,
+      "trend": 80.74,
       "autoTags": [
         "butterfly",
         "bug",
@@ -219566,7 +219626,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Patapata Wolf.zip",
       "dateAdded": 1794906785,
       "boothSearch": "https://booth.pm/en/items/9063978",
-      "trend": 48.8,
+      "trend": 48.78,
       "autoTags": [
         "animal_ears",
         "shirt",
@@ -219686,7 +219746,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Peach Edge Bob.zip",
       "dateAdded": 1793776622,
       "boothSearch": "https://booth.pm/en/items/7727374",
-      "trend": 24.44,
+      "trend": 24.43,
       "autoTags": [
         "jewelry",
         "short_hair",
@@ -219708,7 +219768,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Peach Edge Medium layer.zip",
       "dateAdded": 1792058912,
       "boothSearch": "https://booth.pm/en/items/8689245",
-      "trend": 38.32,
+      "trend": 38.31,
       "autoTags": [
         "jewelry",
         "necklace",
@@ -219905,7 +219965,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Pipine Hair.zip",
       "dateAdded": 1795455515,
       "boothSearch": "https://booth.pm/en/items/7882397",
-      "trend": 9.12,
+      "trend": 9.11,
       "autoTags": [
         "eyepatch",
         "multicolored_hair",
@@ -219937,7 +219997,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Pippipmeow full.zip",
       "dateAdded": 1791819435,
       "boothSearch": "https://booth.pm/en/items/8883506",
-      "trend": 74.6,
+      "trend": 74.58,
       "autoTags": [
         "animal_ears",
         "braid",
@@ -219971,7 +220031,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Plait Hair.zip",
       "dateAdded": 1792056094,
       "boothSearch": "https://booth.pm/en/items/8355584",
-      "trend": 51.59,
+      "trend": 51.58,
       "autoTags": [
         "necktie",
         "gloves",
@@ -220116,7 +220176,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/POOP HAIR 16.zip",
       "dateAdded": 1795072550,
       "boothSearch": "https://booth.pm/en/items/8592868",
-      "trend": 11.31,
+      "trend": 11.3,
       "autoTags": [
         "mouth_hold",
         "long_hair",
@@ -220136,7 +220196,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/POOP Hair 19.zip",
       "dateAdded": 1794906577,
       "boothSearch": "https://booth.pm/en/items/9000037",
-      "trend": 22.81,
+      "trend": 22.8,
       "autoTags": [
         "choker",
         "long_hair",
@@ -220170,7 +220230,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/POOP_HAIR_18.zip",
       "dateAdded": 1791820237,
       "boothSearch": "https://booth.pm/en/items/8852118",
-      "trend": 52.03,
+      "trend": 52.02,
       "autoTags": [
         "long_hair",
         "breasts",
@@ -220253,7 +220313,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/PoP.Hair 01.zip",
       "dateAdded": 1705645317,
       "boothSearch": "https://booth.pm/en/items/5418355",
-      "trend": 6.34,
+      "trend": 6.33,
       "autoTags": [
         "fangs",
         "braid",
@@ -220407,7 +220467,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Project Zero NO.20 [FULLSET].zip",
       "dateAdded": 1791952923,
       "boothSearch": "https://booth.pm/en/items/8734991",
-      "trend": 58.79,
+      "trend": 58.78,
       "autoTags": [
         "cuffs",
         "ahoge",
@@ -220434,7 +220494,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Puffy Hair.zip",
       "dateAdded": 1794906793,
       "boothSearch": "https://booth.pm/en/items/9069526",
-      "trend": 155.46,
+      "trend": 155.4,
       "autoTags": [
         "breasts",
         "long_hair",
@@ -220537,7 +220597,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Pure Dewy Long 11 Avatar Suit.zip",
       "dateAdded": 1795448937,
       "boothSearch": "https://booth.pm/en/items/7647502",
-      "trend": 10.41,
+      "trend": 10.4,
       "autoTags": [
         "long_hair",
         "bracelet",
@@ -220584,7 +220644,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Pure Muse Long.zip",
       "dateAdded": 1798464682,
       "boothSearch": "https://booth.pm/en/items/9463370",
-      "trend": 130.7,
+      "trend": 130.4,
       "autoTags": [
         "choker",
         "long_hair",
@@ -220639,7 +220699,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Pure Short Hair and Kemo Mimi Set.zip",
       "dateAdded": 1797964205,
       "boothSearch": "https://booth.pm/en/items/9347582",
-      "trend": 142.43,
+      "trend": 142.23,
       "autoTags": [
         "animal_ears",
         "short_hair",
@@ -220677,7 +220737,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Pure Twintail.zip",
       "dateAdded": 1794906909,
       "boothSearch": "https://booth.pm/en/items/9139146",
-      "trend": 88.68,
+      "trend": 88.64,
       "autoTags": [
         "skirt",
         "v",
@@ -220846,7 +220906,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Rabby Longhair ver.1.1.zip",
       "dateAdded": 1791970011,
       "boothSearch": "https://booth.pm/en/items/8713582",
-      "trend": 58.94,
+      "trend": 58.93,
       "autoTags": [
         "animal_ears",
         "rabbit_ears",
@@ -220869,7 +220929,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Ram Bob Hair PB.zip",
       "dateAdded": 1796814706,
       "boothSearch": "https://booth.pm/en/items/8647664",
-      "trend": 5.99,
+      "trend": 5.98,
       "autoTags": [
         "horns",
         "sailor_collar",
@@ -220969,7 +221029,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Ribbon Angel hair ver1.2.zip",
       "dateAdded": 1792574136,
       "boothSearch": "https://booth.pm/en/items/8566423",
-      "trend": 23.76,
+      "trend": 23.75,
       "autoTags": [
         "long_hair",
         "neck_bell",
@@ -221047,7 +221107,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Ribbon Ponytail Hair.zip",
       "dateAdded": 1794906754,
       "boothSearch": "https://booth.pm/en/items/9021850",
-      "trend": 88.04,
+      "trend": 88.01,
       "autoTags": [
         "animal_ears",
         "breasts",
@@ -221080,7 +221140,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Ribony TwinHair.zip",
       "dateAdded": 1794906801,
       "boothSearch": "https://booth.pm/en/items/9097632",
-      "trend": 39.04,
+      "trend": 39.02,
       "autoTags": [
         "animal_ears",
         "cat_ears",
@@ -221189,7 +221249,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Roman Bob.zip",
       "dateAdded": 1795075124,
       "boothSearch": "https://booth.pm/en/items/7758136",
-      "trend": 11.3,
+      "trend": 11.29,
       "autoTags": [
         "kimono",
         "japanese_clothes",
@@ -221215,7 +221275,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/RosalieTwin.zip",
       "dateAdded": 1792591598,
       "boothSearch": "https://booth.pm/en/items/8496340",
-      "trend": 25.61,
+      "trend": 25.6,
       "autoTags": [
         "heterochromia",
         "heart",
@@ -221649,7 +221709,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Ruffle_Bob_Hair.zip",
       "dateAdded": 1791948980,
       "boothSearch": "https://booth.pm/en/items/8961587",
-      "trend": 24.35,
+      "trend": 24.34,
       "autoTags": [
         "animal_ears",
         "tongue",
@@ -221782,7 +221842,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Sale 18 Avatar Compatible Ohimesama Set.zip",
       "dateAdded": 1795658360,
       "boothSearch": "https://booth.pm/en/items/8988427",
-      "trend": 80.22,
+      "trend": 80.19,
       "autoTags": [
         "animal_ears",
         "hair_ornament",
@@ -221806,7 +221866,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SALE 22 avatars VRC Hair SP-012.zip",
       "dateAdded": 1796724638,
       "boothSearch": "https://booth.pm/en/items/9282692",
-      "trend": 60.39,
+      "trend": 60.34,
       "autoTags": [
         "cow_print",
         "animal_print",
@@ -221854,7 +221914,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Sale Downer Wolf Hair VRChat.zip",
       "dateAdded": 1796121651,
       "boothSearch": "https://booth.pm/en/items/9201570",
-      "trend": 133.83,
+      "trend": 133.74,
       "autoTags": [
         "choker",
         "necklace",
@@ -221969,7 +222029,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Sassy Neko.ver1.1.zip",
       "dateAdded": 1791980770,
       "boothSearch": "https://booth.pm/en/items/8599360",
-      "trend": 58.83,
+      "trend": 58.82,
       "autoTags": [
         "eyewear_on_head",
         "animal_ears",
@@ -222209,7 +222269,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Seiso Hime Cut.zip",
       "dateAdded": 1795069491,
       "boothSearch": "https://booth.pm/en/items/8239984",
-      "trend": 12.47,
+      "trend": 12.46,
       "autoTags": [
         "long_hair",
         "two_side_up",
@@ -222290,7 +222350,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Sena_Hair.ver1.0.zip",
       "dateAdded": 1765001208,
       "boothSearch": "https://booth.pm/en/items/7680720",
-      "trend": 30.25,
+      "trend": 30.24,
       "autoTags": [
         "hat",
         "hair_over_one_eye",
@@ -222393,7 +222453,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Sharp Edge.ver1.0.zip",
       "dateAdded": 1792639110,
       "boothSearch": "https://booth.pm/en/items/8997892",
-      "trend": 61.81,
+      "trend": 61.79,
       "autoTags": [
         "gloves",
         "elbow_gloves",
@@ -222628,7 +222688,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Side-Half-Up__支援版.zip",
       "dateAdded": 1791818226,
       "boothSearch": "https://booth.pm/en/items/8902627",
-      "trend": 56.99,
+      "trend": 56.98,
       "autoTags": [
         "v",
         "choker",
@@ -222729,7 +222789,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Silky wolf.zip",
       "dateAdded": 1795063847,
       "boothSearch": "https://booth.pm/en/items/8485411",
-      "trend": 12.93,
+      "trend": 12.92,
       "autoTags": [
         "jewelry",
         "earrings",
@@ -222852,7 +222912,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Sion Bob Hair.zip",
       "dateAdded": 1797438698,
       "boothSearch": "https://booth.pm/en/items/8998217",
-      "trend": 41.01,
+      "trend": 40.99,
       "autoTags": [
         "chewing_gum",
         "sailor_collar",
@@ -222919,7 +222979,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Slumber Wolf Hair.zip",
       "dateAdded": 1794972422,
       "boothSearch": "https://booth.pm/en/items/7934440",
-      "trend": 15.21,
+      "trend": 15.2,
       "autoTags": [
         "long_hair",
         "hair_between_eyes",
@@ -223026,7 +223086,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Snow Bunny Layered Hair.zip",
       "dateAdded": 1798464804,
       "boothSearch": "https://booth.pm/en/items/9296259",
-      "trend": 31.8,
+      "trend": 31.77,
       "autoTags": [
         "tongue",
         "braid",
@@ -223052,7 +223112,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Snowflake Hair.zip",
       "dateAdded": 1798464715,
       "boothSearch": "https://booth.pm/en/items/9422233",
-      "trend": 106.79,
+      "trend": 106.61,
       "autoTags": [
         "twintails",
         "long_hair",
@@ -223192,7 +223252,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Soft Kitty Hood Long Hair.zip",
       "dateAdded": 1794906518,
       "boothSearch": "https://booth.pm/en/items/8972076",
-      "trend": 64.71,
+      "trend": 64.69,
       "autoTags": [
         "long_hair",
         "sleeveless",
@@ -223249,7 +223309,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SOFTTWINTAILHAIR KILLNYA.zip",
       "dateAdded": 1791980648,
       "boothSearch": "https://booth.pm/en/items/8797146",
-      "trend": 44.8,
+      "trend": 44.79,
       "autoTags": [
         "long_hair",
         "shirt",
@@ -223327,7 +223387,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SP-006 v1.0.zip",
       "dateAdded": 1792639402,
       "boothSearch": "https://booth.pm/en/items/8973680",
-      "trend": 34.8,
+      "trend": 34.79,
       "autoTags": [
         "jewelry",
         "breasts",
@@ -223349,7 +223409,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SP-007.zip",
       "dateAdded": 1794906746,
       "boothSearch": "https://booth.pm/en/items/9014210",
-      "trend": 28.85,
+      "trend": 28.84,
       "autoTags": [
         "animal_ears",
         "breasts",
@@ -223371,7 +223431,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SP-008.zip",
       "dateAdded": 1794906777,
       "boothSearch": "https://booth.pm/en/items/9053400",
-      "trend": 50.21,
+      "trend": 50.19,
       "autoTags": [
         "long_hair",
         "maid_headdress",
@@ -223393,7 +223453,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SP-009.zip",
       "dateAdded": 1794906824,
       "boothSearch": "https://booth.pm/en/items/9106593",
-      "trend": 39.17,
+      "trend": 39.15,
       "autoTags": [
         "bird",
         "owl",
@@ -223417,7 +223477,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SP-010.zip",
       "dateAdded": 1794906891,
       "boothSearch": "https://booth.pm/en/items/9123315",
-      "trend": 21.9,
+      "trend": 21.89,
       "autoTags": [
         "long_hair",
         "very_long_hair",
@@ -223449,7 +223509,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SP-011 Hair.zip",
       "dateAdded": 1796992514,
       "boothSearch": "https://booth.pm/en/items/9183564",
-      "trend": 24.28,
+      "trend": 24.26,
       "autoTags": [
         "mask",
         "hair_ornament",
@@ -223473,7 +223533,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SP-013.zip",
       "dateAdded": 1797964222,
       "boothSearch": "https://booth.pm/en/items/9332410",
-      "trend": 75.31,
+      "trend": 75.2,
       "autoTags": [
         "halo",
         "long_hair",
@@ -223544,7 +223604,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Spire Cut.zip",
       "dateAdded": 1795069484,
       "boothSearch": "https://booth.pm/en/items/7595986",
-      "trend": 13.06,
+      "trend": 13.05,
       "autoTags": [
         "jewelry",
         "ring",
@@ -223719,7 +223779,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Stellar_Kitty_hair_Ver1.00.zip",
       "dateAdded": 1791959464,
       "boothSearch": "https://booth.pm/en/items/8806438",
-      "trend": 42.45,
+      "trend": 42.44,
       "autoTags": [
         "animal_ears",
         "tail",
@@ -223914,7 +223974,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Super Sale 9 Avatar Compatible Antena Chibi Twin Set.zip",
       "dateAdded": 1795443554,
       "boothSearch": "https://booth.pm/en/items/9148631",
-      "trend": 23.73,
+      "trend": 23.72,
       "autoTags": [
         "hair_ornament",
         "glasses",
@@ -223948,7 +224008,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SuperLongHair.rar",
       "dateAdded": 1791818463,
       "boothSearch": "https://booth.pm/en/items/8957413",
-      "trend": 28.94,
+      "trend": 28.93,
       "autoTags": [
         "eyepatch",
         "collar",
@@ -223970,7 +224030,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/SuzukazeLong Ver.1.01.zip",
       "dateAdded": 1792579707,
       "boothSearch": "https://booth.pm/en/items/8528011",
-      "trend": 24.25,
+      "trend": 24.24,
       "autoTags": [
         "long_hair",
         "breasts",
@@ -224020,7 +224080,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Sweet Layered bob Hair.zip",
       "dateAdded": 1795073430,
       "boothSearch": "https://booth.pm/en/items/8170300",
-      "trend": 10.99,
+      "trend": 10.98,
       "autoTags": [
         "hair_ornament",
         "x_hair_ornament",
@@ -224409,7 +224469,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Tulle Twin.zip",
       "dateAdded": 1791981273,
       "boothSearch": "https://booth.pm/en/items/8711174",
-      "trend": 47.89,
+      "trend": 47.88,
       "autoTags": [
         "dress",
         "gloves",
@@ -224580,7 +224640,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Twin Rose Hair.zip",
       "dateAdded": 1794906561,
       "boothSearch": "https://booth.pm/en/items/8983475",
-      "trend": 36.46,
+      "trend": 36.45,
       "autoTags": [
         "multicolored_hair",
         "choker",
@@ -224620,7 +224680,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Twin_Braid_Hair_1.0.1.zip",
       "dateAdded": 1772253635,
       "boothSearch": "https://booth.pm/en/items/6706451",
-      "trend": 3.6,
+      "trend": 3.59,
       "autoTags": [
         "horns",
         "braid",
@@ -225239,7 +225299,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/Varsity_Hair_v1.0.zip",
       "dateAdded": 1763874698,
       "boothSearch": "https://booth.pm/en/items/7571453",
-      "trend": 18.71,
+      "trend": 18.7,
       "autoTags": [
         "necktie",
         "breasts",
@@ -225487,7 +225547,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/volumehalfuptail.zip",
       "dateAdded": 1705191528,
       "boothSearch": "https://booth.pm/en/items/5382856",
-      "trend": 7.33,
+      "trend": 7.32,
       "autoTags": [
         "long_hair",
         "thighhighs",
@@ -225505,7 +225565,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/VRC Hair .exe 004 Cherimell Hair.7z",
       "dateAdded": 1791818452,
       "boothSearch": "https://booth.pm/en/items/8914549",
-      "trend": 44.65,
+      "trend": 44.64,
       "autoTags": [
         "animal_ears",
         "skirt",
@@ -225542,7 +225602,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/VRC Hair Angel Puff Hair.zip",
       "dateAdded": 1792055695,
       "boothSearch": "https://booth.pm/en/items/8805453",
-      "trend": 32.45,
+      "trend": 32.44,
       "autoTags": [
         "long_hair",
         "breasts",
@@ -225869,7 +225929,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/VRC HAIR Vail Wolf (12Avatars).zip",
       "dateAdded": 1796726233,
       "boothSearch": "https://booth.pm/en/items/9143261",
-      "trend": 8.02,
+      "trend": 8.01,
       "autoTags": [
         "hair_over_one_eye",
         "portrait",
@@ -226957,7 +227017,7 @@ const AVATAR_DATA = {
       "sourceFile": "Hair/YunLongPonite.zip",
       "dateAdded": 1748827641,
       "boothSearch": "https://booth.pm/en/items/6947751",
-      "trend": 13.16,
+      "trend": 13.15,
       "autoTags": [
         "long_hair",
         "gloves",
@@ -227525,7 +227585,7 @@ const AVATAR_DATA = {
         "SiuSiu"
       ],
       "boothSearch": "https://booth.pm/en/items/9182764",
-      "trend": 71.86,
+      "trend": 71.81,
       "autoTags": [
         "animal_ears",
         "claws",
@@ -227626,7 +227686,7 @@ const AVATAR_DATA = {
         "Kipfel"
       ],
       "boothSearch": "https://booth.pm/en/items/8895261",
-      "trend": 35.73,
+      "trend": 35.72,
       "autoTags": [
         "animal_ears",
         "shirt",
@@ -227830,7 +227890,7 @@ const AVATAR_DATA = {
         "Shinra"
       ],
       "boothSearch": "https://booth.pm/en/items/8804558",
-      "trend": 7.54,
+      "trend": 7.53,
       "autoTags": [
         "jewelry",
         "dress",
@@ -228301,7 +228361,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/8973051 accs RegaliaHorns Aconite v1.0.0.zip",
       "dateAdded": 1792664457,
       "boothSearch": "https://booth.pm/en/items/8973051",
-      "trend": 6.13,
+      "trend": 6.12,
       "autoTags": [
         "horns",
         "hair_ornament",
@@ -229110,7 +229170,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Abyssal Vulpes Fox Mask.zip",
       "dateAdded": 1793776643,
       "boothSearch": "https://booth.pm/en/items/8493531",
-      "trend": 32.15,
+      "trend": 32.14,
       "autoTags": [
         "fox",
         "mask",
@@ -229562,7 +229622,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Archive halo system Ver.1.0.0.zip",
       "dateAdded": 1792060976,
       "boothSearch": "https://booth.pm/en/items/8864944",
-      "trend": 16.11,
+      "trend": 16.1,
       "autoTags": [
         "necktie",
         "jacket",
@@ -230289,7 +230349,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Bonbon Motion.zip",
       "dateAdded": 1794906928,
       "boothSearch": "https://booth.pm/en/items/9051835",
-      "trend": 48.24,
+      "trend": 48.22,
       "autoTags": [
         "gloves",
         "fingerless_gloves",
@@ -230394,7 +230454,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/BoumBoum Earrings.zip",
       "dateAdded": 1797438225,
       "boothSearch": "https://booth.pm/en/items/9329977",
-      "trend": 58.77,
+      "trend": 58.7,
       "autoTags": [
         "jewelry",
         "earrings",
@@ -231086,7 +231146,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/chokercollar_v1_0.zip",
       "dateAdded": 1691580579,
       "boothSearch": "https://booth.pm/en/items/4464017",
-      "trend": 1.03,
+      "trend": 1.02,
       "autoTags": [
         "bell",
         "collar",
@@ -231192,7 +231252,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Classy Muffler.zip",
       "dateAdded": 1796992451,
       "boothSearch": "https://booth.pm/en/items/9298646",
-      "trend": 87.63,
+      "trend": 87.55,
       "autoTags": [
         "scarf",
         "long_hair",
@@ -231883,7 +231943,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Devil Wings.zip",
       "dateAdded": 1794906919,
       "boothSearch": "https://booth.pm/en/items/9018806",
-      "trend": 92.08,
+      "trend": 92.05,
       "autoTags": [
         "wings",
         "animal_ears",
@@ -231998,7 +232058,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/digicat accessory.zip",
       "dateAdded": 1796727535,
       "boothSearch": "https://booth.pm/en/items/9313574",
-      "trend": 34.07,
+      "trend": 34.04,
       "autoTags": [
         "wings",
         "chain",
@@ -232170,7 +232230,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/DropGlass.zip",
       "dateAdded": 1791946351,
       "boothSearch": "https://booth.pm/en/items/8952718",
-      "trend": 27.39,
+      "trend": 27.38,
       "autoTags": [
         "portrait",
         "purple-tinted_eyewear",
@@ -232864,7 +232924,7 @@ const AVATAR_DATA = {
         "saneko"
       ],
       "boothSearch": "https://booth.pm/en/items/9118920",
-      "trend": 42.46,
+      "trend": 42.44,
       "autoTags": [
         "science_fiction",
         "box_art",
@@ -233055,7 +233115,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Fox Spirit set.zip",
       "dateAdded": 1796818166,
       "boothSearch": "https://booth.pm/en/items/9188745",
-      "trend": 5.25,
+      "trend": 5.24,
       "autoTags": [
         "fox_tail",
         "tail",
@@ -233688,7 +233748,7 @@ const AVATAR_DATA = {
         "ririka"
       ],
       "boothSearch": "https://booth.pm/en/items/9070950",
-      "trend": 51.39,
+      "trend": 51.37,
       "autoTags": [
         "twintails",
         "bow",
@@ -234045,7 +234105,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/HALOFEED Bio-Luminal Halo VRChat Asset.zip",
       "dateAdded": 1795656636,
       "boothSearch": "https://booth.pm/en/items/8252391",
-      "trend": 12.72,
+      "trend": 12.71,
       "autoTags": [
         "halo",
         "dress",
@@ -234130,7 +234190,7 @@ const AVATAR_DATA = {
         "Sio"
       ],
       "boothSearch": "https://booth.pm/en/items/9212392",
-      "trend": 12.62,
+      "trend": 12.61,
       "autoTags": [
         "still_life",
         "barcode",
@@ -234656,7 +234716,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Hoshikagami Halo.zip",
       "dateAdded": 1797964041,
       "boothSearch": "https://booth.pm/en/items/9398180",
-      "trend": 87.54,
+      "trend": 87.41,
       "autoTags": [
         "maid_headdress",
         "ahoge",
@@ -234820,7 +234880,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/IceHalo.zip",
       "dateAdded": 1794972039,
       "boothSearch": "https://booth.pm/en/items/9086868",
-      "trend": 5.32,
+      "trend": 5.31,
       "autoTags": [
         "hair_ornament",
         "animal_ears",
@@ -235139,7 +235199,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Kaburipants.zip",
       "dateAdded": 1785570284,
       "boothSearch": "https://booth.pm/en/items/8274988",
-      "trend": 10.13,
+      "trend": 10.12,
       "autoTags": [
         "object_on_head",
         "animal_ears",
@@ -235933,7 +235993,7 @@ const AVATAR_DATA = {
         "ririka"
       ],
       "boothSearch": "https://booth.pm/en/items/7901408",
-      "trend": 13.84,
+      "trend": 13.83,
       "autoTags": [
         "underwear",
         "panties",
@@ -236512,7 +236572,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/MeLo Nail 5.zip",
       "dateAdded": 1796992828,
       "boothSearch": "https://booth.pm/en/items/9024950",
-      "trend": 4.57,
+      "trend": 4.56,
       "autoTags": [
         "twintails",
         "long_hair",
@@ -236767,7 +236827,7 @@ const AVATAR_DATA = {
         "Shinano"
       ],
       "boothSearch": "https://booth.pm/en/items/9128275",
-      "trend": 5.62,
+      "trend": 5.61,
       "autoTags": [
         "thighhighs",
         "panties",
@@ -237047,7 +237107,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Moving Eye Hairpin.zip",
       "dateAdded": 1797437503,
       "boothSearch": "https://booth.pm/en/items/9211893",
-      "trend": 11.9,
+      "trend": 11.89,
       "autoTags": [
         "extra_eyes",
         "horror_(theme)",
@@ -237147,7 +237207,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Mworks MochiFrame.zip",
       "dateAdded": 1791980911,
       "boothSearch": "https://booth.pm/en/items/8855342",
-      "trend": 23.9,
+      "trend": 23.89,
       "autoTags": [
         "glasses",
         "heart",
@@ -237289,7 +237349,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/NightMare Nail.zip",
       "dateAdded": 1796992721,
       "boothSearch": "https://booth.pm/en/items/8995351",
-      "trend": 7.59,
+      "trend": 7.58,
       "autoTags": [
         "nail_art",
         "ring",
@@ -237642,7 +237702,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Outdoor Phone Case.unitypackage",
       "dateAdded": 1796176446,
       "boothSearch": "https://booth.pm/en/items/8159755",
-      "trend": 3.56,
+      "trend": 3.55,
       "autoTags": [
         "phone",
         "cellphone",
@@ -237770,7 +237830,7 @@ const AVATAR_DATA = {
         "ririka"
       ],
       "boothSearch": "https://booth.pm/en/items/8842903",
-      "trend": 37.99,
+      "trend": 37.98,
       "autoTags": [
         "album_cover",
         "cover",
@@ -237787,7 +237847,7 @@ const AVATAR_DATA = {
         "Shinano"
       ],
       "boothSearch": "https://booth.pm/en/items/8129465",
-      "trend": 5.13,
+      "trend": 5.12,
       "autoTags": [
         "platform_footwear",
         "sandals",
@@ -237969,7 +238029,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Plump tentacles_Ver1.0.zip",
       "dateAdded": 1791949018,
       "boothSearch": "https://booth.pm/en/items/8779712",
-      "trend": 61.24,
+      "trend": 61.23,
       "autoTags": [
         "halo",
         "barefoot",
@@ -239155,7 +239215,7 @@ const AVATAR_DATA = {
         "Rurune"
       ],
       "boothSearch": "https://booth.pm/en/items/9287772",
-      "trend": 12.28,
+      "trend": 12.27,
       "autoTags": [
         "gloves",
         "fingerless_gloves",
@@ -239182,7 +239242,7 @@ const AVATAR_DATA = {
         "Rurune"
       ],
       "boothSearch": "https://booth.pm/en/items/9221903",
-      "trend": 14.56,
+      "trend": 14.55,
       "autoTags": [
         "long_hair",
         "skirt",
@@ -239282,7 +239342,7 @@ const AVATAR_DATA = {
         "Salt"
       ],
       "boothSearch": "https://booth.pm/en/items/9093104",
-      "trend": 2.43,
+      "trend": 2.42,
       "autoTags": [
         "animal_ears",
         "cat_ears",
@@ -239395,7 +239455,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Secret Message Tattoos.zip",
       "dateAdded": 1797964051,
       "boothSearch": "https://booth.pm/en/items/8830536",
-      "trend": 34.21,
+      "trend": 34.2,
       "autoTags": [
         "choker",
         "hair_between_eyes",
@@ -239480,7 +239540,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Shaking! Soluna Face Accessory Limited Edition Item for 2000 Followers Milestone.zip",
       "dateAdded": 1795444277,
       "boothSearch": "https://booth.pm/en/items/8927947",
-      "trend": 22.05,
+      "trend": 22.04,
       "autoTags": [
         "gem",
         "jewelry",
@@ -240155,7 +240215,7 @@ const AVATAR_DATA = {
         "Lapwing"
       ],
       "boothSearch": "https://booth.pm/en/items/9232546",
-      "trend": 21.71,
+      "trend": 21.7,
       "autoTags": [
         "tongue",
         "piercing",
@@ -240365,7 +240425,7 @@ const AVATAR_DATA = {
         "Mamehinata"
       ],
       "boothSearch": "https://booth.pm/en/items/9098299",
-      "trend": 27.43,
+      "trend": 27.42,
       "autoTags": [
         "animal_ears",
         "tail",
@@ -240623,7 +240683,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/sugar usa 1.0.zip",
       "dateAdded": 1792072006,
       "boothSearch": "https://booth.pm/en/items/8799661",
-      "trend": 16.79,
+      "trend": 16.78,
       "autoTags": [
         "hair_ornament",
         "animal_ears",
@@ -240820,7 +240880,7 @@ const AVATAR_DATA = {
         "Mafuyu"
       ],
       "boothSearch": "https://booth.pm/en/items/9075440",
-      "trend": 13.44,
+      "trend": 13.43,
       "autoTags": [
         "cross",
         "animal_focus",
@@ -241371,7 +241431,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/unicorn.zip",
       "dateAdded": 1792639957,
       "boothSearch": "https://booth.pm/en/items/8958908",
-      "trend": 12.23,
+      "trend": 12.22,
       "autoTags": [
         "pointy_ears",
         "long_hair",
@@ -242585,7 +242645,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/X'mas HairPin.zip",
       "dateAdded": 1796819103,
       "boothSearch": "https://booth.pm/en/items/9282285",
-      "trend": 57.96,
+      "trend": 57.91,
       "autoTags": [
         "animal_ears",
         "closed_eyes",
@@ -242745,7 +242805,7 @@ const AVATAR_DATA = {
       "sourceFile": "Accessories/Yayoi Hat.zip",
       "dateAdded": 1797964154,
       "boothSearch": "https://booth.pm/en/items/9318129",
-      "trend": 55.47,
+      "trend": 55.41,
       "autoTags": [
         "male_focus",
         "veil",
@@ -243055,7 +243115,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/3-Point Leg Movement Ashi Ugokashi Foot Petting Step Shooting Pose.zip",
       "dateAdded": 1796318256,
       "boothSearch": "https://booth.pm/en/items/8331815",
-      "trend": 34.57,
+      "trend": 34.56,
       "autoTags": [
         "breasts",
         "animal_ears",
@@ -243345,7 +243405,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/88mm Flak Gun.zip",
       "dateAdded": 1797964349,
       "boothSearch": "https://booth.pm/en/items/8817131",
-      "trend": 14.73,
+      "trend": 14.72,
       "autoTags": [
         "military_vehicle",
         "tank",
@@ -243393,7 +243453,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/[MA Compatible Weapon Gimmick] In the Name of Love and Hate.zip",
       "dateAdded": 1796315719,
       "boothSearch": "https://booth.pm/en/items/8969682",
-      "trend": 7.99,
+      "trend": 7.98,
       "autoTags": [
         "wings",
         "heart",
@@ -243557,7 +243617,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/AK74M.zip",
       "dateAdded": 1798464781,
       "boothSearch": "https://booth.pm/en/items/9489371",
-      "trend": 59.64,
+      "trend": 59.47,
       "autoTags": [
         "weapon",
         "gun",
@@ -243623,7 +243683,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Ankle Shackle Restraint.zip",
       "dateAdded": 1798464747,
       "boothSearch": "https://booth.pm/en/items/9496157",
-      "trend": 70.17,
+      "trend": 69.96,
       "autoTags": [
         "long_hair",
         "braid",
@@ -243702,7 +243762,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Arm Blades.zip",
       "dateAdded": 1797963475,
       "boothSearch": "https://booth.pm/en/items/9399702",
-      "trend": 62.96,
+      "trend": 62.86,
       "autoTags": [
         "breasts",
         "horns",
@@ -243806,7 +243866,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Autumn Flowers Footprint Particles.zip",
       "dateAdded": 1796819622,
       "boothSearch": "https://booth.pm/en/items/8918208",
-      "trend": 8.62,
+      "trend": 8.61,
       "autoTags": [
         "leaf",
         "tail",
@@ -243849,7 +243909,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Avatar Gimmick Shadow Field Effect Shadow Shader.zip",
       "dateAdded": 1796318043,
       "boothSearch": "https://booth.pm/en/items/7958380",
-      "trend": 34.35,
+      "trend": 34.34,
       "autoTags": [
         "animal_ears",
         "double_v",
@@ -243885,7 +243945,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Avatar Gimmick Stretchy Wavy Silly DX Tentacle Shader Ver1.0.zip",
       "dateAdded": 1796318284,
       "boothSearch": "https://booth.pm/en/items/9099314",
-      "trend": 22.42,
+      "trend": 22.41,
       "autoTags": [
         "thighhighs",
         "long_hair",
@@ -244021,7 +244081,7 @@ const AVATAR_DATA = {
         "Kaguya"
       ],
       "boothSearch": "https://booth.pm/en/items/9271724",
-      "trend": 35.21,
+      "trend": 35.18,
       "autoTags": [
         "spikes",
         "long_hair",
@@ -244115,17 +244175,10 @@ const AVATAR_DATA = {
       "compatibleAvatars": [
         "Airi",
         "Chocolat",
-        "Ichigo",
         "KUMALY",
         "Lumina",
-        "MAYO",
         "Manuka",
-        "Milfy",
         "Milltina",
-        "Misaki",
-        "Moe",
-        "Rurune",
-        "Selestia",
         "Shinano"
       ],
       "boothSearch": "https://booth.pm/en/items/8338827",
@@ -244159,7 +244212,7 @@ const AVATAR_DATA = {
         "Yuri"
       ],
       "boothSearch": "https://booth.pm/en/items/8199081",
-      "trend": 7.47,
+      "trend": 7.46,
       "autoTags": [
         "male_focus",
         "jewelry",
@@ -244346,7 +244399,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Cherry Blossom Fox Mask.zip",
       "dateAdded": 1798465008,
       "boothSearch": "https://booth.pm/en/items/9364684",
-      "trend": 13.19,
+      "trend": 13.17,
       "autoTags": [
         "mask",
         "horns",
@@ -244454,7 +244507,7 @@ const AVATAR_DATA = {
         "Kaguya"
       ],
       "boothSearch": "https://booth.pm/en/items/9247460",
-      "trend": 34.27,
+      "trend": 34.25,
       "autoTags": [
         "animal_ears",
         "long_hair",
@@ -244673,7 +244726,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Contract Collar VRChat Avatar Pair Gimmick (Universal).zip",
       "dateAdded": 1796317099,
       "boothSearch": "https://booth.pm/en/items/7744452",
-      "trend": 3.91,
+      "trend": 3.9,
       "autoTags": [
         "flower",
         "hair_flower",
@@ -244722,7 +244775,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Crystal Tail and Ears with VFX.rar",
       "dateAdded": 1798464890,
       "boothSearch": "https://booth.pm/en/items/9334740",
-      "trend": 26.56,
+      "trend": 26.48,
       "autoTags": [
         "crystal",
         "gem",
@@ -244767,7 +244820,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Cyber Glitch.zip",
       "dateAdded": 1796317213,
       "boothSearch": "https://booth.pm/en/items/8968102",
-      "trend": 18.27,
+      "trend": 18.26,
       "autoTags": [
         "glitch",
         "animal_ears",
@@ -244793,7 +244846,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Cyber Ogre Blade.zip",
       "dateAdded": 1796244943,
       "boothSearch": "https://booth.pm/en/items/8416055",
-      "trend": 11.92,
+      "trend": 11.91,
       "autoTags": [
         "animal_ears",
         "thighhighs",
@@ -244880,7 +244933,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Dawn Office Rep.zip",
       "dateAdded": 1797438711,
       "boothSearch": "https://booth.pm/en/items/9355693",
-      "trend": 17.34,
+      "trend": 17.32,
       "autoTags": [
         "weapon",
         "sword",
@@ -244911,7 +244964,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Demon Sword - Ghostly Ember - Sword with Mechanic Feature.zip",
       "dateAdded": 1796317433,
       "boothSearch": "https://booth.pm/en/items/9042142",
-      "trend": 18.54,
+      "trend": 18.53,
       "autoTags": [
         "sword",
         "weapon",
@@ -245009,16 +245062,18 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/DriftGuard Stick Drift Stopper.zip",
       "dateAdded": 1798464811,
       "boothSearch": "https://booth.pm/en/items/9229701",
-      "trend": 29.37,
+      "trend": 29.35,
       "autoTags": [
         "controller",
         "game_controller",
-        "arrow_(symbol)",
         "holding",
+        "arrow_(symbol)",
+        "video_game",
+        "game_console",
         "how_to",
-        "1other",
-        "holding_controller",
-        "tile_floor"
+        "playing_games",
+        "playstation_controller",
+        "holding_controller"
       ]
     },
     {
@@ -245027,7 +245082,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Drooly Mouth Lock.zip",
       "dateAdded": 1797964272,
       "boothSearch": "https://booth.pm/en/items/9251081",
-      "trend": 41.57,
+      "trend": 41.54,
       "autoTags": [
         "ball_gag",
         "wiffle_gag",
@@ -245207,7 +245262,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Eat Eat Rice Cooker Bag.zip",
       "dateAdded": 1796819592,
       "boothSearch": "https://booth.pm/en/items/9030253",
-      "trend": 9.4,
+      "trend": 9.39,
       "autoTags": [
         ":3",
         ">_o",
@@ -245328,6 +245383,9 @@ const AVATAR_DATA = {
       "preview": "images/ของมีลูกเล่น_Eno3D_INH3_Door_Breaching_Det_Stick_DLC.jpg",
       "sourceFile": "ของมีลูกเล่น/Eno3D INH3 Door Breaching Det Stick DLC.zip",
       "dateAdded": 1796314109,
+      "compatibleAvatars": [
+        "Eno3D"
+      ],
       "boothSearch": "https://booth.pm/en/items/8506873",
       "trend": 1.69,
       "autoTags": [
@@ -245432,7 +245490,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Fake Flame.zip",
       "dateAdded": 1794906937,
       "boothSearch": "https://booth.pm/en/items/9053214",
-      "trend": 37.73,
+      "trend": 37.72,
       "autoTags": [
         "fire",
         "facial_mark",
@@ -245491,7 +245549,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Flying Stars! Star Cigarettes - Little Sky - On Sale.zip",
       "dateAdded": 1796318791,
       "boothSearch": "https://booth.pm/en/items/8958612",
-      "trend": 69.59,
+      "trend": 69.57,
       "autoTags": [
         "still_life",
         "star_(sky)"
@@ -245521,7 +245579,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/FREE Skin Touch for Poiyomi Toon Pro, VRChat.zip",
       "dateAdded": 1796318957,
       "boothSearch": "https://booth.pm/en/items/9045187",
-      "trend": 107.79,
+      "trend": 107.75,
       "autoTags": [
         "hetero",
         "ass",
@@ -245547,7 +245605,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Free Version Available Yanikasu & Shikemoku Pickup Mechanic.zip",
       "dateAdded": 1796318136,
       "boothSearch": "https://booth.pm/en/items/8743698",
-      "trend": 29.56,
+      "trend": 29.55,
       "autoTags": [
         "animal_ears",
         "cigarette",
@@ -245583,7 +245641,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Free Version Available, Mischievous Cat VRChat.zip",
       "dateAdded": 1796318841,
       "boothSearch": "https://booth.pm/en/items/8304642",
-      "trend": 7.83,
+      "trend": 7.82,
       "autoTags": [
         "animal_ears",
         "long_hair",
@@ -245651,7 +245709,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Gachizuri Real Gachi Addon.zip",
       "dateAdded": 1797964232,
       "boothSearch": "https://booth.pm/en/items/9380023",
-      "trend": 54.22,
+      "trend": 54.14,
       "autoTags": [
         "swimsuit",
         "bikini",
@@ -245689,7 +245747,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/GhostFlow Avatar Afterimage Gimmick.zip",
       "dateAdded": 1796819118,
       "boothSearch": "https://booth.pm/en/items/8878395",
-      "trend": 35.57,
+      "trend": 35.56,
       "autoTags": [
         "animal_ears",
         ">_<",
@@ -246174,7 +246232,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Hadaato Skin Marking.zip",
       "dateAdded": 1798464748,
       "boothSearch": "https://booth.pm/en/items/9439201",
-      "trend": 89.95,
+      "trend": 89.62,
       "autoTags": [
         "hair_ornament",
         "animal_ears",
@@ -246275,7 +246333,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Hanging Drop Tool - Honey Drop.zip",
       "dateAdded": 1796317442,
       "boothSearch": "https://booth.pm/en/items/8963438",
-      "trend": 20.22,
+      "trend": 20.21,
       "autoTags": [
         "tongue",
         "tongue_out",
@@ -246404,7 +246462,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Heart Kiss - blow a heart, friend.zip",
       "dateAdded": 1796819602,
       "boothSearch": "https://booth.pm/en/items/9304873",
-      "trend": 41.16,
+      "trend": 41.12,
       "autoTags": [
         "hair_ornament",
         "multicolored_hair",
@@ -246664,7 +246722,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/IRIS SYSTEM -05-.zip",
       "dateAdded": 1797964297,
       "boothSearch": "https://booth.pm/en/items/8669270",
-      "trend": 19.31,
+      "trend": 19.3,
       "autoTags": [
         "portrait",
         "straight-on",
@@ -246719,7 +246777,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/JINRAI.zip",
       "dateAdded": 1796819594,
       "boothSearch": "https://booth.pm/en/items/8598042",
-      "trend": 6.62,
+      "trend": 6.61,
       "autoTags": [
         "motor_vehicle",
         "motorcycle",
@@ -246824,7 +246882,7 @@ const AVATAR_DATA = {
         "Shinano"
       ],
       "boothSearch": "https://booth.pm/en/items/8865942",
-      "trend": 31.45,
+      "trend": 31.44,
       "autoTags": [
         "jewelry",
         "necklace",
@@ -246951,7 +247009,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/KOI Connect.zip",
       "dateAdded": 1797437724,
       "boothSearch": "https://booth.pm/en/items/9315784",
-      "trend": 305.54,
+      "trend": 305.18,
       "autoTags": [
         "holding_hands",
         "head_out_of_frame",
@@ -247057,7 +247115,7 @@ const AVATAR_DATA = {
         "Kuroki"
       ],
       "boothSearch": "https://booth.pm/en/items/8824790",
-      "trend": 25.47,
+      "trend": 25.46,
       "autoTags": [
         "breasts",
         "animal_ears",
@@ -247121,7 +247179,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Lightning Sorcery.zip",
       "dateAdded": 1796819029,
       "boothSearch": "https://booth.pm/en/items/8735464",
-      "trend": 2.48,
+      "trend": 2.47,
       "autoTags": [
         "electricity",
         "pokemon_(creature)"
@@ -247186,7 +247244,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Limited-Time Free Distribution! Avatar-Compatible Toilet Animation Set.zip",
       "dateAdded": 1796318816,
       "boothSearch": "https://booth.pm/en/items/9230048",
-      "trend": 28.18,
+      "trend": 28.16,
       "autoTags": [
         "animal_ears",
         "closed_eyes",
@@ -247250,7 +247308,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Liquid Strands SPS String Gimmick.7z",
       "dateAdded": 1796819137,
       "boothSearch": "https://booth.pm/en/items/9269282",
-      "trend": 29.94,
+      "trend": 29.91,
       "autoTags": [
         "pussy_juice",
         "pussy_juice_trail",
@@ -247286,7 +247344,7 @@ const AVATAR_DATA = {
         "Shinano"
       ],
       "boothSearch": "https://booth.pm/en/items/8831687",
-      "trend": 6.56,
+      "trend": 6.55,
       "autoTags": [
         "cum_pool",
         "cum",
@@ -247381,7 +247439,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/MA Compatible Battle Water Gun V1.0 (VRC Prop Gun Gimmick).zip",
       "dateAdded": 1796317877,
       "boothSearch": "https://booth.pm/en/items/8523095",
-      "trend": 4.3,
+      "trend": 4.29,
       "autoTags": [
         "weapon",
         "gun",
@@ -247764,7 +247822,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/MA Compatible Weapon Gimmick] Dihui Star's Blade.zip",
       "dateAdded": 1796317748,
       "boothSearch": "https://booth.pm/en/items/8523579",
-      "trend": 4.43,
+      "trend": 4.42,
       "autoTags": [
         "weapon",
         "sword",
@@ -248097,7 +248155,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Magic Gimmick Dispel Star.zip",
       "dateAdded": 1796819561,
       "boothSearch": "https://booth.pm/en/items/8645889",
-      "trend": 15.62,
+      "trend": 15.61,
       "autoTags": [
         "animal_ears",
         "arm_up",
@@ -248210,7 +248268,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Mana Arms Six-Form Transforming Weapon.zip",
       "dateAdded": 1796819093,
       "boothSearch": "https://booth.pm/en/items/9019876",
-      "trend": 7.02,
+      "trend": 7.01,
       "autoTags": [
         "weapon",
         "sword",
@@ -248322,7 +248380,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/METOME Camera Gaze.zip",
       "dateAdded": 1797438722,
       "boothSearch": "https://booth.pm/en/items/8951341",
-      "trend": 37.05,
+      "trend": 37.04,
       "autoTags": [
         "visor_cap",
         "portrait",
@@ -248471,7 +248529,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/ModularAvatar Escape Mechanic.zip",
       "dateAdded": 1796310121,
       "boothSearch": "https://booth.pm/en/items/8830652",
-      "trend": 7.59,
+      "trend": 7.58,
       "autoTags": [
         "animal_ears",
         "apron",
@@ -248590,7 +248648,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Moving Dark Magic Eye Shadow Eye.zip",
       "dateAdded": 1796819600,
       "boothSearch": "https://booth.pm/en/items/8879286",
-      "trend": 7.46,
+      "trend": 7.45,
       "autoTags": [
         "mirror",
         "eye_focus",
@@ -248610,7 +248668,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Muchio_MA_v1.6.2.zip",
       "dateAdded": 1796244965,
       "boothSearch": "https://booth.pm/en/items/8657397",
-      "trend": 124.16,
+      "trend": 124.14,
       "autoTags": [
         ":3",
         "standing",
@@ -248783,7 +248841,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/New Product Launch Special! 50 Off! Interdimensional Zipper Wind-Guided Mechanism That Fits Inside a Zipper for VRChat.zip",
       "dateAdded": 1796318346,
       "boothSearch": "https://booth.pm/en/items/9053481",
-      "trend": 24.25,
+      "trend": 24.24,
       "autoTags": [
         "night",
         "hair_ornament"
@@ -248811,7 +248869,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Noise Eye Glitch Gimmick.zip",
       "dateAdded": 1796819121,
       "boothSearch": "https://booth.pm/en/items/9252686",
-      "trend": 30.47,
+      "trend": 30.44,
       "autoTags": [
         "eye_focus",
         "hair_between_eyes",
@@ -248849,7 +248907,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Octo Legs Procedural Walking Legs for VRChat.zip",
       "dateAdded": 1796318381,
       "boothSearch": "https://booth.pm/en/items/9127259",
-      "trend": 28.43,
+      "trend": 28.42,
       "autoTags": [
         "maid",
         "breasts",
@@ -248913,7 +248971,7 @@ const AVATAR_DATA = {
         "usasaki"
       ],
       "boothSearch": "https://booth.pm/en/items/7889178",
-      "trend": 8.24,
+      "trend": 8.28,
       "autoTags": [
         "sitting",
         "long_hair",
@@ -248957,7 +249015,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/OLD-100X.zip",
       "dateAdded": 1796311529,
       "boothSearch": "https://booth.pm/en/items/8476612",
-      "trend": 8.75,
+      "trend": 8.76,
       "autoTags": [
         "phone"
       ]
@@ -248968,7 +249026,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Onahole Dildo (SPS2, SPS, DPS).zip",
       "dateAdded": 1796308880,
       "boothSearch": "https://booth.pm/en/items/8766721",
-      "trend": 1.39,
+      "trend": 1.41,
       "autoTags": [
         "carrot",
         "food_focus",
@@ -248982,7 +249040,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Oni Lantern Light Gimmick + Flame Particles.zip",
       "dateAdded": 1796310187,
       "boothSearch": "https://booth.pm/en/items/8198263",
-      "trend": 8.59,
+      "trend": 8.63,
       "autoTags": [
         "braid",
         "holding",
@@ -249027,7 +249085,7 @@ const AVATAR_DATA = {
         "ririka"
       ],
       "boothSearch": "https://booth.pm/en/items/7536972",
-      "trend": 11.42,
+      "trend": 11.51,
       "autoTags": [
         "pee",
         "peeing",
@@ -249044,7 +249102,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Original 3D Model Executioner - Executioner - Coffin VRChat Compatible with Particles and Gimmicks Magic Weapon Subarm D.zip",
       "dateAdded": 1796318364,
       "boothSearch": "https://booth.pm/en/items/9032982",
-      "trend": 28.0,
+      "trend": 27.99,
       "autoTags": [
         "cross",
         "colored_skin"
@@ -249230,7 +249288,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Peace Pop! Potato Appears! To-Go Fries VRChat Avatar Gadget.zip",
       "dateAdded": 1796318188,
       "boothSearch": "https://booth.pm/en/items/8866823",
-      "trend": 27.05,
+      "trend": 27.04,
       "autoTags": [
         "box",
         "long_sleeves",
@@ -249289,12 +249347,49 @@ const AVATAR_DATA = {
       ]
     },
     {
+      "name": "Penetration Contact System PCS",
+      "preview": "images/ของมีลูกเล่น_Penetration_Contact_System_PCS.jpg",
+      "sourceFile": "ของมีลูกเล่น/Penetration Contact System PCS.zip",
+      "dateAdded": 1798771112,
+      "boothSearch": "https://booth.pm/en/items/5001027",
+      "trend": 13.83,
+      "autoTags": [
+        "glasses",
+        "pointy_ears",
+        "bandaid",
+        "multicolored_hair",
+        "tattoo",
+        "collar",
+        "short_hair",
+        "hair_ornament",
+        "jewelry",
+        "spikes",
+        "barcode",
+        "bandaid_on_nose",
+        "bandaid_on_face",
+        "spiked_collar",
+        "fake_magazine_cover",
+        "necklace",
+        "round_eyewear",
+        "cover",
+        "tail",
+        "streaked_hair",
+        "two-tone_hair",
+        "hairclip",
+        "spiked_choker",
+        "cross",
+        "tank_top",
+        "breasts",
+        "album_cover"
+      ]
+    },
+    {
       "name": "Pet Duckling",
       "preview": "images/ของมีลูกเล่น_Pet_Duckling.jpg",
       "sourceFile": "ของมีลูกเล่น/Pet Duckling.zip",
       "dateAdded": 1798464948,
       "boothSearch": "https://booth.pm/en/items/9318967",
-      "trend": 16.43,
+      "trend": 16.41,
       "autoTags": [
         "emphasis_lines",
         "pokemon_(creature)",
@@ -249444,7 +249539,7 @@ const AVATAR_DATA = {
         "Milltina"
       ],
       "boothSearch": "https://booth.pm/en/items/8569726",
-      "trend": 3.73,
+      "trend": 3.72,
       "autoTags": [
         "barefoot",
         "feet",
@@ -249481,7 +249576,7 @@ const AVATAR_DATA = {
         "Shinano"
       ],
       "boothSearch": "https://booth.pm/en/items/9039039",
-      "trend": 7.43,
+      "trend": 7.42,
       "autoTags": [
         "anal_beads",
         "sex_toy",
@@ -249510,7 +249605,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Prismatic Spire.zip",
       "dateAdded": 1797438637,
       "boothSearch": "https://booth.pm/en/items/9356637",
-      "trend": 20.87,
+      "trend": 20.84,
       "autoTags": [
         "animal_ears",
         "dress",
@@ -249545,7 +249640,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Projectile Launcher Cyberware Arm Cannon for VRChat.zip",
       "dateAdded": 1796727080,
       "boothSearch": "https://booth.pm/en/items/9300416",
-      "trend": 37.2,
+      "trend": 37.17,
       "autoTags": [
         "hair_between_eyes",
         "cover",
@@ -249595,7 +249690,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Puripuri Wiener SPS.zip",
       "dateAdded": 1796245009,
       "boothSearch": "https://booth.pm/en/items/8941746",
-      "trend": 17.5,
+      "trend": 17.49,
       "autoTags": [
         "testicles",
         "penis"
@@ -249607,7 +249702,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/PyokopyokoHat.zip",
       "dateAdded": 1796819615,
       "boothSearch": "https://booth.pm/en/items/9299410",
-      "trend": 237.26,
+      "trend": 237.04,
       "autoTags": [
         "school_uniform",
         "long_hair",
@@ -249636,7 +249731,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Quick Hack Cyberware Hacking Gimmick for VRChat Launch SALE.zip",
       "dateAdded": 1796318706,
       "boothSearch": "https://booth.pm/en/items/9153292",
-      "trend": 46.16,
+      "trend": 46.13,
       "autoTags": [
         "glitch",
         "maid_headdress",
@@ -249932,7 +250027,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Real Sweat System Universal Avatar Compatible Set.zip",
       "dateAdded": 1796318446,
       "boothSearch": "https://booth.pm/en/items/8645678",
-      "trend": 61.63,
+      "trend": 61.62,
       "autoTags": [
         "breasts",
         "pants",
@@ -250047,7 +250142,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/RELIC RNG-01 SUISEN.zip",
       "dateAdded": 1797963849,
       "boothSearch": "https://booth.pm/en/items/9419604",
-      "trend": 59.26,
+      "trend": 59.16,
       "autoTags": [
         "weapon",
         "holding_weapon",
@@ -250124,7 +250219,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Restraint Gimmick HandCuff + LegCuff Set.zip",
       "dateAdded": 1796315490,
       "boothSearch": "https://booth.pm/en/items/9127855",
-      "trend": 11.61,
+      "trend": 11.6,
       "autoTags": [
         "cuffs",
         "chain",
@@ -250292,7 +250387,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/SALE Vampirism System VRChat Avatar Gadget (Universal).zip",
       "dateAdded": 1796318824,
       "boothSearch": "https://booth.pm/en/items/9206210",
-      "trend": 37.99,
+      "trend": 37.97,
       "autoTags": [
         "hair_ornament",
         "bat_hair_ornament",
@@ -250489,7 +250584,7 @@ const AVATAR_DATA = {
         "Manuka"
       ],
       "boothSearch": "https://booth.pm/en/items/8752098",
-      "trend": 2.91,
+      "trend": 3.0,
       "autoTags": [
         "animal_ears",
         "tail",
@@ -250517,7 +250612,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/SF Halo Gimmick.unitypackage",
       "dateAdded": 1796819136,
       "boothSearch": "https://booth.pm/en/items/9013095",
-      "trend": 10.91,
+      "trend": 11.12,
       "autoTags": [
         "animal_ears",
         "thighhighs",
@@ -250629,7 +250724,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Shinpu Fuujin Cyber Katana.zip",
       "dateAdded": 1797964304,
       "boothSearch": "https://booth.pm/en/items/8599152",
-      "trend": 12.05,
+      "trend": 12.04,
       "autoTags": [
         "holding",
         "weapon",
@@ -250808,7 +250903,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Slimy Tongue Gimmick.zip",
       "dateAdded": 1796819553,
       "boothSearch": "https://booth.pm/en/items/9100556",
-      "trend": 37.53,
+      "trend": 37.52,
       "autoTags": [
         "tongue",
         "tongue_out",
@@ -250829,7 +250924,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Snappi PCVR Exclusive VRC Camera Gimmick.zip",
       "dateAdded": 1796318356,
       "boothSearch": "https://booth.pm/en/items/8326877",
-      "trend": 5.52,
+      "trend": 5.51,
       "autoTags": [
         "outline",
         "notice_lines",
@@ -251059,7 +251154,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Syringe and TestTube Gimmick.zip",
       "dateAdded": 1797963433,
       "boothSearch": "https://booth.pm/en/items/9426874",
-      "trend": 69.91,
+      "trend": 69.79,
       "autoTags": [
         "holding",
         "head_out_of_frame",
@@ -251074,7 +251169,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Tabacco Gimmick Heart Smoke VRChat.zip",
       "dateAdded": 1796317247,
       "boothSearch": "https://booth.pm/en/items/9045719",
-      "trend": 15.34,
+      "trend": 15.33,
       "autoTags": [
         "holding",
         "cigarette",
@@ -251102,7 +251197,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Tentacle System.zip",
       "dateAdded": 1797963864,
       "boothSearch": "https://booth.pm/en/items/9346096",
-      "trend": 89.67,
+      "trend": 89.56,
       "autoTags": [
         "dress",
         "head_out_of_frame",
@@ -251266,7 +251361,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/TKB+ nipple touch effect.zip",
       "dateAdded": 1796318263,
       "boothSearch": "https://booth.pm/en/items/8686155",
-      "trend": 32.82,
+      "trend": 32.81,
       "autoTags": [
         "breasts",
         "nipples",
@@ -251290,7 +251385,7 @@ const AVATAR_DATA = {
         "Salt"
       ],
       "boothSearch": "https://booth.pm/en/items/9220550",
-      "trend": 11.18,
+      "trend": 11.17,
       "autoTags": [
         "toes",
         "barefoot",
@@ -251411,7 +251506,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Tongue Movement Lollipop Bone Auto-Insertion Lick Animation Universal Tool.zip",
       "dateAdded": 1796318530,
       "boothSearch": "https://booth.pm/en/items/8727797",
-      "trend": 59.15,
+      "trend": 59.14,
       "autoTags": [
         "tongue",
         "heart",
@@ -251432,7 +251527,7 @@ const AVATAR_DATA = {
         "Chocolat"
       ],
       "boothSearch": "https://booth.pm/en/items/9389367",
-      "trend": 34.51,
+      "trend": 34.39,
       "autoTags": [
         "hair_ornament",
         "hairclip",
@@ -251460,7 +251555,7 @@ const AVATAR_DATA = {
         "Salt"
       ],
       "boothSearch": "https://booth.pm/en/items/9194014",
-      "trend": 17.46,
+      "trend": 17.45,
       "autoTags": [
         "heart",
         "tearing_up",
@@ -251505,7 +251600,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Transparent Chair + Dildo X-ray Gimmick with Sound.zip",
       "dateAdded": 1796819623,
       "boothSearch": "https://booth.pm/en/items/9254846",
-      "trend": 24.17,
+      "trend": 24.15,
       "autoTags": [
         "nude",
         "sex_toy",
@@ -251708,7 +251803,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/Vanishing Body Mechanic Transparent Mantle.zip",
       "dateAdded": 1796318783,
       "boothSearch": "https://booth.pm/en/items/9189265",
-      "trend": 22.57,
+      "trend": 22.56,
       "autoTags": [
         "animal_ears",
         "long_hair",
@@ -251794,6 +251889,31 @@ const AVATAR_DATA = {
       ]
     },
     {
+      "name": "VirtualLens2 VR Camera",
+      "preview": "images/ของมีลูกเล่น_VirtualLens2_VR_Camera.jpg",
+      "sourceFile": "ของมีลูกเล่น/VirtualLens2 VR Camera.zip",
+      "dateAdded": 1798771083,
+      "boothSearch": "https://booth.pm/en/items/2280136",
+      "trend": 17.39,
+      "autoTags": [
+        "hair_over_one_eye",
+        "track_jacket",
+        "hair_ornament",
+        "track_suit",
+        "holding",
+        "hairclip",
+        "jacket",
+        "animal_ears",
+        "ribbon",
+        "sitting",
+        "maid_headdress",
+        "knees_up",
+        "pants",
+        "fake_screenshot",
+        "maid"
+      ]
+    },
+    {
       "name": "VitalHalo 1-0-0",
       "preview": "images/ของมีลูกเล่น_VitalHalo_1-0-0.jpg",
       "sourceFile": "ของมีลูกเล่น/VitalHalo_1-0-0.zip",
@@ -251838,7 +251958,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/VR Goggles Real Collider Ignore.zip",
       "dateAdded": 1796819580,
       "boothSearch": "https://booth.pm/en/items/8789919",
-      "trend": 54.14,
+      "trend": 54.13,
       "autoTags": [
         "gloves",
         "animal_ears",
@@ -251919,7 +252039,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/VRC Compatible MouthGimmicks Quest-Ready Avatar Gimmick MA Assumed.zip",
       "dateAdded": 1796317740,
       "boothSearch": "https://booth.pm/en/items/6971987",
-      "trend": 4.52,
+      "trend": 4.51,
       "autoTags": [
         "tongue",
         "tongue_out",
@@ -252287,7 +252407,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/VRChat Realistic Smartphone Gimmick - BloomPhone 3 Modular Avatar Compatible.zip",
       "dateAdded": 1796318522,
       "boothSearch": "https://booth.pm/en/items/8391751",
-      "trend": 55.97,
+      "trend": 55.96,
       "autoTags": [
         "phone",
         "cellphone",
@@ -252344,7 +252464,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/W.A.R.D.zip",
       "dateAdded": 1796244980,
       "boothSearch": "https://booth.pm/en/items/8937643",
-      "trend": 36.15,
+      "trend": 36.14,
       "autoTags": [
         "animal_ears",
         "necktie",
@@ -252489,7 +252609,7 @@ const AVATAR_DATA = {
       "sourceFile": "ของมีลูกเล่น/ØV3RDR1V3 VRChat.zip",
       "dateAdded": 1796727545,
       "boothSearch": "https://booth.pm/en/items/9229943",
-      "trend": 46.5,
+      "trend": 46.47,
       "autoTags": [
         "glowing",
         "eye_focus",
