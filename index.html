@@ -81,6 +81,7 @@ a{color:var(--teal)}
 .badge-new{background:transparent;color:var(--green);border:1px solid rgba(99,211,155,.5)}
 .badge-warn{background:transparent;color:var(--orange);border:1px solid rgba(255,140,66,.5)}
 .badge-unknown{background:transparent;color:var(--red);border:1px solid rgba(255,107,107,.5)}
+.badge-addon{font-size:.75rem;text-transform:none;letter-spacing:0;line-height:1.45;overflow-wrap:anywhere}
 .booth-link{position:absolute;top:6px;right:6px;width:24px;height:24px;border-radius:3px;background:rgba(5,5,5,.78);color:var(--text);font-size:.65rem;font-weight:700;display:flex;align-items:center;justify-content:center;text-decoration:none;line-height:1;opacity:.85;transition:opacity .15s,background .15s,color .15s;z-index:3;border:1px solid var(--border)}
 .booth-link:hover{opacity:1;background:var(--teal);color:#050505}
 
@@ -181,8 +182,10 @@ a{color:var(--teal)}
 .tab .opt-price{margin-left:5px;letter-spacing:0}
 
 /* ===== Warnings ===== */
-.warning{background:transparent;border:1px solid var(--orange);border-left:3px solid var(--orange);border-radius:var(--radius);padding:12px 16px;margin:12px 0;font-size:.85rem}
+.warning{background:transparent;border:1px solid var(--orange);border-left:3px solid var(--orange);border-radius:var(--radius);padding:12px 16px;margin:12px 0;font-size:.85rem;overflow-wrap:anywhere}
 .warning strong{color:var(--orange)}
+.warning .btn-secondary{display:block;margin-top:10px;padding:8px 16px;font-size:.82rem}
+.ql-addon{padding:6px 12px 9px;color:var(--orange);font-size:.82rem;line-height:1.4;overflow-wrap:anywhere}
 .counter{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:var(--radius);font-weight:700;font-size:.82rem;background:transparent;border:1px solid}
 .counter.ok{color:var(--green);border-color:rgba(99,211,155,.45)}
 .counter.warn{color:var(--red);border-color:rgba(255,107,107,.55)}
@@ -321,7 +324,7 @@ a{color:var(--teal)}
 .card:hover .card-zoom{opacity:.9}
 .card-zoom:hover{opacity:1;background:var(--teal);color:#050505}
 @media (hover:none){.card-zoom{opacity:.9;width:36px;height:36px}.booth-link{width:36px;height:36px;font-size:.75rem}}
-.ql-overlay{position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:1200;display:flex;align-items:center;justify-content:center;padding:16px}
+.ql-overlay{position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:1400;display:flex;align-items:center;justify-content:center;padding:16px}
 .ql-sheet{background:var(--surface-raised);border:1px solid var(--border);border-radius:var(--radius-lg);max-width:420px;width:100%;max-height:90vh;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
 .ql-sheet img{width:100%;max-height:62vh;object-fit:contain;background:var(--bg)}
 .ql-name{padding:10px 12px 0;font-size:.95rem;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
@@ -473,6 +476,11 @@ const T = {
     pieceCount: "จำนวนชิ้น",
     maxWarning: "VRChat จำกัด Physbone 256 transforms แนะนำให้เลือกผม+ชุดรวมกันไม่เกิน 8 ชิ้น หากเกินแนะนำให้สั่งแยกเป็น 2 ตัว",
     hairClipWarning: "เลือกกิ๊บ/เครื่องประดับติดผม แต่มีหลายทรงผม อาจปรับให้พอดีกับทุกทรงได้ยาก",
+    addonNeeds: "ส่วนเสริม: ต้องใช้คู่กับ {base}",
+    addonMissing: "\"{item}\" เป็นส่วนเสริม ใช้เดี่ยวๆ ไม่ได้ ต้องมี \"{base}\" ด้วย",
+    addonMissingExisting: "\"{item}\" เป็นส่วนเสริม ใช้เดี่ยวๆ ไม่ได้ ตัวเดิมต้องมี \"{base}\" อยู่แล้ว ถ้ายังไม่มีให้เพิ่มด้วย",
+    addonAdd: "เพิ่มด้วย",
+    addonOrder: "ต้องใช้คู่กับ: {base}",
     unknownCompat: "ไม่ทราบว่าใช้กับอวตาร์ตัวไหน กรุณาสอบถามทางร้าน",
     hideUnknown: "ซ่อนชุดที่ไม่ทราบว่าใช้ได้กับอวตาร์ไหน",
     showUnverified: "+{n} ชุดที่ซ่อนอยู่ (ไม่ทราบว่าใช้กับอวตาร์ตัวไหน) — กดเพื่อแสดง",
@@ -579,6 +587,11 @@ const T = {
     pieceCount: "Pieces",
     maxWarning: "VRChat limits to 256 Physbone transforms. Recommended: max 8 hair+cloth pieces combined. If exceeded, consider splitting into 2 avatars.",
     hairClipWarning: "Hair clips/accessories selected with multiple hairstyles. Fit may be inconsistent across different styles.",
+    addonNeeds: "Add-on: needs {base}",
+    addonMissing: "\"{item}\" is an add-on and doesn't work by itself. It needs \"{base}\".",
+    addonMissingExisting: "\"{item}\" is an add-on and doesn't work by itself. Make sure your avatar already has \"{base}\", or add it too.",
+    addonAdd: "Add it",
+    addonOrder: "needs: {base}",
     unknownCompat: "Compatibility unknown - please verify with shop",
     hideUnknown: "Hide unknown compatibility",
     showUnverified: "+{n} hidden (unknown compatibility) — click to show",
@@ -879,6 +892,51 @@ function isOverLimit() { return pieceCount() > LIMITS.maxPieces; }
 function hasHairClipConflict() {
   return state.selections.hairs.length > 1 &&
     state.selections.accessories.some(a => /(^|[^a-z])clips?([^a-z]|$)|hair\s?clip|hairpin|กิ๊บ/i.test(a.name));  // not "Eclipse"
+}
+
+// The { item, cat } an add-on does nothing without, or null. Picked items are copies, so `requires` comes from the catalog.
+function baseOf(item) {
+  var found = findItem(itemKey(item));
+  return found && found.item.requires ? findItem(found.item.requires) : null;
+}
+
+function addonText(key, item, base) {
+  return t(key).replace(/\{(item|base)\}/g, function(_, what) { return what === 'item' ? item.name : base.name; });
+}
+
+// Picked add-ons whose base isn't picked. canAdd: false when an old link has an add-on this avatar isn't offered any more.
+function missingBases() {
+  var sel = state.selections;
+  var picked = new Set([].concat(sel.hairs, sel.textures, sel.clothes, sel.accessories, sel.props).map(itemKey));
+  return sel.accessories.concat(sel.props).flatMap(function(addon) {
+    var found = baseOf(addon);
+    var key = found && itemKey(found.item);
+    if (!found || picked.has(key)) return [];
+    return [{ addon: addon, base: found.item, cat: found.cat, canAdd: itemsForTab(found.cat).some(function(i) { return itemKey(i) === key; }) }];
+  });
+}
+
+function addonMissingText(m) {
+  return addonText(state.selections.isNewAvatar === false ? 'addonMissingExisting' : 'addonMissing', m.addon, m.base);
+}
+
+function addonWarning() {
+  return missingBases().map(function(m) {
+    return '<div class="warning"><strong>!</strong> ' + escapeHTML(addonMissingText(m)) +
+      (m.canAdd ? '<button class="btn-secondary" type="button" data-base="' + escapeHTML(itemKey(m.base)) + '" onclick="addBase(this.dataset.base)">' + t('addonAdd') + '</button>' : '') + '</div>';
+  }).join('');
+}
+
+// Only while it's still missing: the toast's button can outlive the add-on, or the whole build.
+function addBase(key) {
+  var m = missingBases().find(function(x) { return x.canAdd && itemKey(x.base) === key; });
+  if (!m) return;
+  toggleSelection(m.cat, m.base);
+  if (state.page !== 'customize') { render(); return; }
+  var grid = currentMain.querySelector('#customGrid'), top = grid.getBoundingClientRect().top;
+  markSelectedCards();
+  renderSelectedStrip();
+  window.scrollBy(0, grid.getBoundingClientRect().top - top);  // the warning above it is gone
 }
 
 // Whole number 0-5: the DPS fields take typed text, and a link can hold anything.
@@ -1615,11 +1673,13 @@ function openQuickLook(item) {
     document.body.appendChild(qlOverlay);
   }
   var tags = tagLabels(item);
+  var base = baseOf(item);
   var name = item.name ? String(item.name) : '';
   qlOverlay.innerHTML =
     '<div class="ql-sheet" role="dialog" aria-modal="true"' + (name ? ' aria-labelledby="quickLookTitle"' : '') + '>' +
       '<img src="' + imgSrc(item.preview) + '" alt="">' +
       (name ? '<div class="ql-name" id="quickLookTitle">' + escapeHTML(name) + '</div>' : '') +
+      (base ? '<div class="ql-addon">' + escapeHTML(addonText('addonNeeds', item, base.item)) + '</div>' : '') +
       (tags.length ? '<div class="ql-tags">' + tags.map(function(x){return '<span class="ql-tag">' + escapeHTML(x) + '</span>';}).join('') + '</div>' : '') +
       '<button class="ql-close" type="button">' + t('quickLookClose') + '</button>' +
     '</div>';
@@ -2541,6 +2601,7 @@ function renderCustomize(main) {
     </div>
     <div class="warning" id="overWarn" hidden><strong>!</strong> ${t('maxWarning')}</div>
     <div class="warning" id="clipWarn" hidden><strong>!</strong> ${t('hairClipWarning')}</div>
+    <div id="addonWarn"></div>
 
     <button class="adv-toggle" type="button" id="advToggle" onclick="toggleAdvancedOptions()">${t('moreOptions')} <span id="advCaret">▾</span></button>
     <div id="advOptions" class="${isTouchDevice ? 'collapsed' : ''}">
@@ -2782,6 +2843,7 @@ function renderSelectedStrip() {
   }
   (currentMain || document).querySelector('#overWarn').hidden = !isOverLimit();
   (currentMain || document).querySelector('#clipWarn').hidden = !hasHairClipConflict();
+  (currentMain || document).querySelector('#addonWarn').innerHTML = addonWarning();
   var priceText = t('estTotal').replace('{n}', calculatePrice().total);
   (currentMain || document).querySelectorAll('#priceEst, #saPrice').forEach(function(el) { el.textContent = priceText; });
   var tabs = (currentMain || document).querySelectorAll('.tab .count');
@@ -3263,6 +3325,8 @@ function renderCustomTabList() {
     if (customTab === 'clothes' && item.compatibleAvatars && item.compatibleAvatars.length === 0) {
       badges.push({text: t('unknownCompat'), cls: 'badge-unknown'});
     }
+    const base = baseOf(item);
+    if (base) badges.push({text: addonText('addonNeeds', item, base.item), cls: 'badge-warn badge-addon'});
 
     const card = renderCard(item, (clicked) => {
       // Only the card and the build list change; on phones the list sits above the grid, so keep the card under the finger.
@@ -3271,6 +3335,8 @@ function renderCustomTabList() {
       markSelectedCards();
       renderSelectedStrip();
       window.scrollBy(0, grid.getBoundingClientRect().top - top);
+      const missing = missingBases().find(m => itemKey(m.addon) === itemKey(clicked));
+      if (missing) showToast(addonMissingText(missing), { label: t('addonAdd'), onClick: function() { addBase(itemKey(missing.base)); } }, 6000);
     }, badges);
     card.dataset.key = itemKey(item);
 
@@ -3589,6 +3655,7 @@ function renderSummary(main) {
   `;
 
   const content = main.querySelector('#summaryContent');
+  content.innerHTML = addonWarning() + (isOverLimit() ? '<div class="warning"><strong>!</strong> ' + t('maxWarning') + '</div>' : '');
 
   // Visual cards
   const sections = [
@@ -3780,6 +3847,11 @@ function orderName(tab, item) {
 
 function generateSummaryText(withLink = true) {
   const lines = [];
+  const missing = missingBases();
+  const needs = function(item) {
+    const m = missing.find(x => x.addon === item);
+    return m ? ' (' + addonText('addonOrder', item, m.base) + ')' : '';
+  };
   const av = avatarById(state.selectedAvatar);
 
   if (state.selections.isNewAvatar === false) {
@@ -3854,13 +3926,13 @@ function generateSummaryText(withLink = true) {
   for (const acc of state.selections.accessories) {
     var aline = (lang==='th' ? '- เครื่องประดับ' : '- Accessory:') + ' ' + orderName('accessories', acc);
     if (acc.note) aline += ' [' + (lang==='th' ? 'โน้ต' : 'note') + ': ' + acc.note + ']';
-    lines.push(aline);
+    lines.push(aline + needs(acc));
   }
 
   for (const gim of state.selections.props) {
     var gline = (lang==='th' ? '- ของมีลูกเล่น' : '- Gimmick:') + ' ' + orderName('props', gim);
     if (gim.note) gline += ' [' + (lang==='th' ? 'โน้ต' : 'note') + ': ' + gim.note + ']';
-    lines.push(gline);
+    lines.push(gline + needs(gim));
   }
 
 
@@ -3947,7 +4019,7 @@ function boot() {
 }
 </script>
 <!-- Exact tag: scanner/hidden_store.py render_deploy_html() adds the cache-busting ?v= hash. -->
-<script src="data.js?v=c6bed21cf3f4"></script>
+<script src="data.js?v=2848b7f42a4b"></script>
 <script>boot();</script>
 </body>
 </html>
